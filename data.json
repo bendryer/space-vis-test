@@ -3201,7 +3201,7 @@
       "note": "This resource would not exist without AI. Its content was largely written and reviewed by OU researchers, with LLMs helping to pull it all together and check it against published sources. The app itself was built in tandem with an LLM coding assistant, and some of the spacecraft and small-body models were made by a generative 3D AI from public reference images. People guided and checked every step."
     },
     "name": "Credits",
-    "intro": "OUniverse is built from images, maps and 3D models shared by space agencies, scientists and artists. Thank you to all of them.",
+    "intro": "Open Orbits is built from images, maps and 3D models shared by space agencies, scientists and artists. Thank you to all of them.",
     "footer": "Spotted a missing or incorrect credit? Please let us know.",
     "sections": [
       {

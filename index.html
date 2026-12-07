@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>OUniverse</title>
+    <title>Open Orbits</title>
     <!-- The astrobiology edition is a page of its own (src/apps/edition.js). -->
     <!-- Also a build whose default is astrobiology (VITE_EDITION, put in by Vite; left as written when unset). -->
     <script>(function () { var asked = new URLSearchParams(location.search).get('edition') || ''; if (/^astrobiology$/i.test(asked)) location.replace('astrobiology.html' + location.search); })();</script>
@@ -11,17 +11,19 @@
     <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cdefs%3E%3CclipPath id='f'%3E%3Crect x='0' y='16' width='32' height='16'/%3E%3C/clipPath%3E%3C/defs%3E%3Crect width='32' height='32' rx='7' fill='%23060645'/%3E%3Cg transform='rotate(-18 16 16)'%3E%3Cellipse cx='16' cy='16' rx='13' ry='5' fill='none' stroke='%2366EEFA' stroke-width='1.6'/%3E%3C/g%3E%3Ccircle cx='16' cy='16' r='8' fill='%231C46C0'/%3E%3Cg transform='rotate(-18 16 16)'%3E%3Cellipse cx='16' cy='16' rx='13' ry='5' fill='none' stroke='%2366EEFA' stroke-width='1.6' clip-path='url(%23f)'/%3E%3C/g%3E%3C/svg%3E" />
     <!-- Start this in parallel with the JS bundle instead of after it runs -->
     <link rel="preload" href="./data.json" as="fetch" crossorigin="anonymous" />
-    <script type="module" crossorigin src="/space-vis-test/assets/main-D7zm63Q0.js"></script>
-    <link rel="modulepreload" crossorigin href="/space-vis-test/assets/markers-CBHQhO9q.js">
-    <link rel="modulepreload" crossorigin href="/space-vis-test/assets/engine-CCXVYltT.js">
+    <script type="module" crossorigin src="/space-vis-test/assets/main-BoX3hvYs.js"></script>
+    <link rel="modulepreload" crossorigin href="/space-vis-test/assets/base-DXIg1LsL.js">
+    <link rel="modulepreload" crossorigin href="/space-vis-test/assets/engine-BIhVuxrs.js">
     <link rel="modulepreload" crossorigin href="/space-vis-test/assets/edition-Ck_mpJZh.js">
-    <link rel="stylesheet" crossorigin href="/space-vis-test/assets/markers-DPKYwzur.css">
+    <link rel="modulepreload" crossorigin href="/space-vis-test/assets/markers-pdD6po7F.js">
+    <link rel="stylesheet" crossorigin href="/space-vis-test/assets/base-BEi-0xxC.css">
+    <link rel="stylesheet" crossorigin href="/space-vis-test/assets/markers-4dWPxCCN.css">
     <link rel="stylesheet" crossorigin href="/space-vis-test/assets/main-C8ait0Cx.css">
   </head>
   <body>
     <div id="app"></div>
 
-    <!-- Splash: introduces OUniverse while the scene loads, then hands over to it. -->
+    <!-- Splash: introduces Open Orbits while the scene loads, then hands over to it. -->
     <section id="loading-overlay" class="splash" aria-labelledby="splash-title">
       <div class="splash-art" aria-hidden="true">
       <!-- Cropped to the drawing so it centres truly. The orbit and craft are drawn twice:
@@ -62,9 +64,9 @@
       </div>
 
       <div class="splash-copy">
-        <h1 id="splash-title">Explore the OUniverse</h1>
+        <h1 id="splash-title">Explore with Open Orbits</h1>
         <p class="splash-lede">Since Colin Pillinger’s appointment in 1983, the Open University’s School of Physical Sciences has built a heritage in space instrumentation and science.</p>
-        <p class="splash-facts">From rovers and landers on other worlds to telescopes imaging distant planets, stars and galaxies, and satellites monitoring our Earth, the OU has played a part in a wide range of spacecraft. <strong id="splash-explore" hidden>Explore <span id="splash-count"></span> of them in the OUniverse.</strong></p>
+        <p class="splash-facts">From rovers and landers on other worlds to telescopes imaging distant planets, stars and galaxies, and satellites monitoring our Earth, the OU has played a part in a wide range of spacecraft. <strong id="splash-explore" hidden>Explore <span id="splash-count"></span> of them with Open Orbits.</strong></p>
         <p class="splash-together"><strong>It takes a planet to explore the Solar System.</strong> Each mission is the shared work of thousands of brilliant people at space agencies, universities and companies around the world, and we’re proud and grateful to explore alongside every one of them.</p>
 
         <div class="splash-start">
@@ -85,7 +87,7 @@
     <!-- The app's landmarks: the page's main content, its header, the Explore nav, the controls. -->
     <main id="ui-layer" class="is-waiting" inert>
       <header id="header">
-        <h1>Explore the OUniverse</h1>
+        <h1>Explore with Open Orbits</h1>
         <p id="clock-line"><span class="clock-label">Simulated time</span> · <span id="clock">…</span></p>
       </header>
 
