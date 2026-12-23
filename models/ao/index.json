@@ -1,0 +1,642 @@
+{
+ "cassini": {
+  "vertices": 27432,
+  "rays": 48,
+  "reach": 0.12
+ },
+ "cassini-low": {
+  "vertices": 17035,
+  "rays": 48,
+  "reach": 0.12
+ },
+ "perseverance-low": {
+  "vertices": 41371,
+  "rays": 48,
+  "reach": 0.12
+ },
+ "bepicolombo": {
+  "vertices": 76916,
+  "rays": 48,
+  "reach": 0.12
+ },
+ "bepicolombo-low": {
+  "vertices": 23917,
+  "rays": 48,
+  "reach": 0.12
+ },
+ "iss": {
+  "vertices": 309162,
+  "rays": 48,
+  "reach": 0.12
+ },
+ "iss-low": {
+  "vertices": 205206,
+  "rays": 48,
+  "reach": 0.12
+ },
+ "hubble": {
+  "vertices": 19033,
+  "rays": 48,
+  "reach": 0.12
+ },
+ "hubble-low": {
+  "vertices": 10022,
+  "rays": 48,
+  "reach": 0.12
+ },
+ "sentinel4": {
+  "vertices": 27459,
+  "rays": 48,
+  "reach": 0.12
+ },
+ "sentinel4-low": {
+  "vertices": 15580,
+  "rays": 48,
+  "reach": 0.12
+ },
+ "castor": {
+  "vertices": 76176,
+  "rays": 48,
+  "reach": 0.12
+ },
+ "castor-low": {
+  "vertices": 20912,
+  "rays": 48,
+  "reach": 0.12
+ },
+ "spektr_uv": {
+  "vertices": 80807,
+  "rays": 48,
+  "reach": 0.12
+ },
+ "spektr_uv-low": {
+  "vertices": 20317,
+  "rays": 48,
+  "reach": 0.12
+ },
+ "truths": {
+  "vertices": 35585,
+  "rays": 48,
+  "reach": 0.12
+ },
+ "truths-low": {
+  "vertices": 13980,
+  "rays": 48,
+  "reach": 0.12
+ },
+ "smile": {
+  "vertices": 23188,
+  "rays": 48,
+  "reach": 0.12
+ },
+ "smile-low": {
+  "vertices": 14908,
+  "rays": 48,
+  "reach": 0.12
+ },
+ "swift": {
+  "vertices": 53693,
+  "rays": 48,
+  "reach": 0.12
+ },
+ "swift-low": {
+  "vertices": 45442,
+  "rays": 48,
+  "reach": 0.12
+ },
+ "ukube": {
+  "vertices": 59815,
+  "rays": 48,
+  "reach": 0.12
+ },
+ "ukube-low": {
+  "vertices": 19340,
+  "rays": 48,
+  "reach": 0.12
+ },
+ "cubesat": {
+  "vertices": 80632,
+  "rays": 48,
+  "reach": 0.12
+ },
+ "cubesat-low": {
+  "vertices": 72496,
+  "rays": 48,
+  "reach": 0.12
+ },
+ "chandrayaan1": {
+  "vertices": 34936,
+  "rays": 48,
+  "reach": 0.12
+ },
+ "chandrayaan1-low": {
+  "vertices": 11905,
+  "rays": 48,
+  "reach": 0.12
+ },
+ "chandrayaan2": {
+  "vertices": 50541,
+  "rays": 48,
+  "reach": 0.12
+ },
+ "chandrayaan2-low": {
+  "vertices": 21744,
+  "rays": 48,
+  "reach": 0.12
+ },
+ "change5": {
+  "vertices": 89291,
+  "rays": 48,
+  "reach": 0.12
+ },
+ "change5-low": {
+  "vertices": 33463,
+  "rays": 48,
+  "reach": 0.12
+ },
+ "luna27": {
+  "vertices": 169333,
+  "rays": 48,
+  "reach": 0.12
+ },
+ "luna27-low": {
+  "vertices": 72060,
+  "rays": 48,
+  "reach": 0.12
+ },
+ "lupex": {
+  "vertices": 110895,
+  "rays": 48,
+  "reach": 0.12
+ },
+ "lupex-low": {
+  "vertices": 40995,
+  "rays": 48,
+  "reach": 0.12
+ },
+ "magpie": {
+  "vertices": 94881,
+  "rays": 48,
+  "reach": 0.12
+ },
+ "magpie-low": {
+  "vertices": 33392,
+  "rays": 48,
+  "reach": 0.12
+ },
+ "shackleton": {
+  "vertices": 41158,
+  "rays": 48,
+  "reach": 0.12
+ },
+ "shackleton-low": {
+  "vertices": 19551,
+  "rays": 48,
+  "reach": 0.12
+ },
+ "jwst": {
+  "vertices": 189991,
+  "rays": 48,
+  "reach": 0.12
+ },
+ "jwst-low": {
+  "vertices": 186437,
+  "rays": 48,
+  "reach": 0.12
+ },
+ "gaia": {
+  "vertices": 38023,
+  "rays": 48,
+  "reach": 0.12
+ },
+ "gaia-low": {
+  "vertices": 20868,
+  "rays": 48,
+  "reach": 0.12
+ },
+ "euclid": {
+  "vertices": 160627,
+  "rays": 48,
+  "reach": 0.12
+ },
+ "euclid-low": {
+  "vertices": 125848,
+  "rays": 48,
+  "reach": 0.12
+ },
+ "athena": {
+  "vertices": 11199,
+  "rays": 48,
+  "reach": 0.12
+ },
+ "athena-low": {
+  "vertices": 12365,
+  "rays": 48,
+  "reach": 0.12
+ },
+ "hwo": {
+  "vertices": 66909,
+  "rays": 48,
+  "reach": 0.12
+ },
+ "hwo-low": {
+  "vertices": 26102,
+  "rays": 48,
+  "reach": 0.12
+ },
+ "plato": {
+  "vertices": 41984,
+  "rays": 48,
+  "reach": 0.12
+ },
+ "plato-low": {
+  "vertices": 24008,
+  "rays": 48,
+  "reach": 0.12
+ },
+ "roman": {
+  "vertices": 454797,
+  "rays": 48,
+  "reach": 0.12
+ },
+ "roman-low": {
+  "vertices": 389636,
+  "rays": 48,
+  "reach": 0.12
+ },
+ "tgo": {
+  "vertices": 9685,
+  "rays": 48,
+  "reach": 0.12
+ },
+ "tgo-low": {
+  "vertices": 4978,
+  "rays": 48,
+  "reach": 0.12
+ },
+ "schiaparelli": {
+  "vertices": 6129,
+  "rays": 48,
+  "reach": 0.12
+ },
+ "schiaparelli-low": {
+  "vertices": 5644,
+  "rays": 48,
+  "reach": 0.12
+ },
+ "imim": {
+  "vertices": 25414,
+  "rays": 48,
+  "reach": 0.12
+ },
+ "imim-low": {
+  "vertices": 13742,
+  "rays": 48,
+  "reach": 0.12
+ },
+ "beagle2": {
+  "vertices": 85010,
+  "rays": 48,
+  "reach": 0.12
+ },
+ "beagle2-low": {
+  "vertices": 30474,
+  "rays": 48,
+  "reach": 0.12
+ },
+ "perseverance": {
+  "vertices": 136702,
+  "rays": 48,
+  "reach": 0.12
+ },
+ "exomars_rover": {
+  "vertices": 129732,
+  "rays": 48,
+  "reach": 0.12
+ },
+ "exomars_rover-low": {
+  "vertices": 45866,
+  "rays": 48,
+  "reach": 0.12
+ },
+ "curiosity": {
+  "vertices": 65614,
+  "rays": 48,
+  "reach": 0.12
+ },
+ "curiosity-low": {
+  "vertices": 39467,
+  "rays": 48,
+  "reach": 0.12
+ },
+ "juice": {
+  "vertices": 17411,
+  "rays": 48,
+  "reach": 0.12
+ },
+ "juice-low": {
+  "vertices": 7438,
+  "rays": 48,
+  "reach": 0.12
+ },
+ "europa_clipper": {
+  "vertices": 138929,
+  "rays": 48,
+  "reach": 0.12
+ },
+ "europa_clipper-low": {
+  "vertices": 39050,
+  "rays": 48,
+  "reach": 0.12
+ },
+ "huygens": {
+  "vertices": 47564,
+  "rays": 48,
+  "reach": 0.12
+ },
+ "huygens-low": {
+  "vertices": 17192,
+  "rays": 48,
+  "reach": 0.12
+ },
+ "rosetta": {
+  "vertices": 160957,
+  "rays": 48,
+  "reach": 0.12
+ },
+ "rosetta-low": {
+  "vertices": 154487,
+  "rays": 48,
+  "reach": 0.12
+ },
+ "philae": {
+  "vertices": 31540,
+  "rays": 48,
+  "reach": 0.12
+ },
+ "philae-low": {
+  "vertices": 25251,
+  "rays": 48,
+  "reach": 0.12
+ },
+ "hera": {
+  "vertices": 22060,
+  "rays": 48,
+  "reach": 0.12
+ },
+ "hera-low": {
+  "vertices": 13298,
+  "rays": 48,
+  "reach": 0.12
+ },
+ "dart": {
+  "vertices": 38672,
+  "rays": 48,
+  "reach": 0.12
+ },
+ "dart-low": {
+  "vertices": 23650,
+  "rays": 48,
+  "reach": 0.12
+ },
+ "akari": {
+  "vertices": 79497,
+  "rays": 48,
+  "reach": 0.12
+ },
+ "akari-low": {
+  "vertices": 26660,
+  "rays": 48,
+  "reach": 0.12
+ },
+ "hitomi": {
+  "vertices": 44470,
+  "rays": 48,
+  "reach": 0.12
+ },
+ "hitomi-low": {
+  "vertices": 21815,
+  "rays": 48,
+  "reach": 0.12
+ },
+ "xmm": {
+  "vertices": 13064,
+  "rays": 48,
+  "reach": 0.12
+ },
+ "xmm-low": {
+  "vertices": 5570,
+  "rays": 48,
+  "reach": 0.12
+ },
+ "spitzer": {
+  "vertices": 40836,
+  "rays": 48,
+  "reach": 0.12
+ },
+ "spitzer-low": {
+  "vertices": 14797,
+  "rays": 48,
+  "reach": 0.12
+ },
+ "herschel": {
+  "vertices": 21514,
+  "rays": 48,
+  "reach": 0.12
+ },
+ "herschel-low": {
+  "vertices": 21155,
+  "rays": 48,
+  "reach": 0.12
+ },
+ "planck": {
+  "vertices": 12272,
+  "rays": 48,
+  "reach": 0.12
+ },
+ "planck-low": {
+  "vertices": 10584,
+  "rays": 48,
+  "reach": 0.12
+ },
+ "peregrine": {
+  "vertices": 183332,
+  "rays": 48,
+  "reach": 0.12
+ },
+ "peregrine-low": {
+  "vertices": 75306,
+  "rays": 48,
+  "reach": 0.12
+ },
+ "comet_interceptor": {
+  "vertices": 110356,
+  "rays": 48,
+  "reach": 0.12
+ },
+ "comet_interceptor-low": {
+  "vertices": 36186,
+  "rays": 48,
+  "reach": 0.12
+ },
+ "envision": {
+  "vertices": 24894,
+  "rays": 48,
+  "reach": 0.12
+ },
+ "envision-low": {
+  "vertices": 15681,
+  "rays": 48,
+  "reach": 0.12
+ },
+ "veritas": {
+  "vertices": 5376,
+  "rays": 48,
+  "reach": 0.12
+ },
+ "veritas-low": {
+  "vertices": 5376,
+  "rays": 48,
+  "reach": 0.12
+ },
+ "davinci": {
+  "vertices": 8172,
+  "rays": 48,
+  "reach": 0.12
+ },
+ "davinci-low": {
+  "vertices": 8172,
+  "rays": 48,
+  "reach": 0.12
+ },
+ "lightship1": {
+  "vertices": 27683,
+  "rays": 48,
+  "reach": 0.12
+ },
+ "lightship1-low": {
+  "vertices": 11936,
+  "rays": 48,
+  "reach": 0.12
+ },
+ "mmx": {
+  "vertices": 26247,
+  "rays": 48,
+  "reach": 0.12
+ },
+ "mmx-low": {
+  "vertices": 14105,
+  "rays": 48,
+  "reach": 0.12
+ },
+ "ogre": {
+  "vertices": 26754,
+  "rays": 48,
+  "reach": 0.12
+ },
+ "ogre-low": {
+  "vertices": 6863,
+  "rays": 48,
+  "reach": 0.12
+ },
+ "hayabusa2": {
+  "vertices": 51675,
+  "rays": 48,
+  "reach": 0.12
+ },
+ "hayabusa2-low": {
+  "vertices": 19125,
+  "rays": 48,
+  "reach": 0.12
+ },
+ "osiris_rex": {
+  "vertices": 553221,
+  "rays": 48,
+  "reach": 0.12
+ },
+ "osiris_rex-low": {
+  "vertices": 332083,
+  "rays": 48,
+  "reach": 0.12
+ },
+ "stardust": {
+  "vertices": 18292,
+  "rays": 48,
+  "reach": 0.12
+ },
+ "stardust-low": {
+  "vertices": 14609,
+  "rays": 48,
+  "reach": 0.12
+ },
+ "destinyplus": {
+  "vertices": 38770,
+  "rays": 48,
+  "reach": 0.12
+ },
+ "destinyplus-low": {
+  "vertices": 16337,
+  "rays": 48,
+  "reach": 0.12
+ },
+ "hayabusa": {
+  "vertices": 24428,
+  "rays": 48,
+  "reach": 0.12
+ },
+ "hayabusa-low": {
+  "vertices": 16287,
+  "rays": 48,
+  "reach": 0.12
+ },
+ "genesis": {
+  "vertices": 38190,
+  "rays": 48,
+  "reach": 0.12
+ },
+ "genesis-low": {
+  "vertices": 11400,
+  "rays": 48,
+  "reach": 0.12
+ },
+ "ariel": {
+  "vertices": 110312,
+  "rays": 48,
+  "reach": 0.12
+ },
+ "ariel-low": {
+  "vertices": 27812,
+  "rays": 48,
+  "reach": 0.12
+ },
+ "pirate": {
+  "vertices": 27887,
+  "rays": 48,
+  "reach": 0.12
+ },
+ "pirate-low": {
+  "vertices": 8926,
+  "rays": 48,
+  "reach": 0.12
+ },
+ "marsyard": {
+  "vertices": 65614,
+  "rays": 48,
+  "reach": 0.12
+ },
+ "marsyard-low": {
+  "vertices": 39467,
+  "rays": 48,
+  "reach": 0.12
+ },
+ "ou_campus": {
+  "vertices": 133822,
+  "rays": 48,
+  "reach": 0.12
+ },
+ "ou_campus-low": {
+  "vertices": 12331,
+  "rays": 48,
+  "reach": 0.12
+ }
+}
