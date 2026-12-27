@@ -630,12 +630,12 @@
   "reach": 0.12
  },
  "ou_campus": {
-  "vertices": 133822,
+  "vertices": 13426,
   "rays": 48,
   "reach": 0.12
  },
  "ou_campus-low": {
-  "vertices": 12331,
+  "vertices": 6896,
   "rays": 48,
   "reach": 0.12
  }

@@ -1,0 +1,12 @@
+{
+ "lat": -4.5905,
+ "lon": 137.4395,
+ "radius_m": 3389500.0,
+ "n_az": 720,
+ "n_r": 942,
+ "r_in": 76.0,
+ "ratio": 1.0087266462599715,
+ "height_unit": 0.25,
+ "site_mola_m": -4502.0,
+ "source": "MGS MOLA MEGDR 128 px/deg (megt00n090hb), NASA/GSFC, PDS Geosciences Node; colour from the engine's Mars map"
+}

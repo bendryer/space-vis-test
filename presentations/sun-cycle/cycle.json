@@ -1,0 +1,20 @@
+{
+  "note": "Made by tools/make-sun-cycle.mjs from src/engine/sun-cycle-model.js: illustrative, built from each cycle's real dates and size.",
+  "map": "/presentations/sun-cycle/field.png",
+  "years": [
+    1944,
+    2032
+  ],
+  "chart": {
+    "image": "/presentations/sun-cycle/chart.png",
+    "years": [
+      1970,
+      2030
+    ],
+    "plot": [
+      0,
+      1
+    ]
+  },
+  "regions": 8969
+}

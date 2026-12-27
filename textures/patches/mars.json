@@ -1,0 +1,296 @@
+{
+ "body": "Mars",
+ "radius_km": 3389.5,
+ "px": 1024,
+ "mid": 128,
+ "per_octave": 48.0,
+ "colour": false,
+ "sigma_km": 6.759,
+ "smooth_texel_km": 10.3989,
+ "about": "log2 of each picture over itself blurred, on the plane touching the body at the site (x east, y north, km): tools/surface-patches.py",
+ "sites": [
+  {
+   "id": "schiaparelli",
+   "lat": -2.07,
+   "lon": -6.21,
+   "file": "/textures/patches/mars/schiaparelli.webp",
+   "shift_km": [
+    0.0,
+    0.0
+   ],
+   "levels": [
+    {
+     "x_km": 0.0,
+     "y_km": 0.0,
+     "size_km": 640.0,
+     "source": "CTX_beta01_uncontrolled_5m_Caltech",
+     "zoom": 7,
+     "source_m": 162.48,
+     "landers": [
+      "Schiaparelli"
+     ]
+    },
+    {
+     "x_km": -0.0,
+     "y_km": 0.0,
+     "size_km": 160.0,
+     "source": "CTX_beta01_uncontrolled_5m_Caltech",
+     "zoom": 9,
+     "source_m": 40.62,
+     "landers": [
+      "Schiaparelli"
+     ]
+    },
+    {
+     "x_km": -0.0,
+     "y_km": 0.0,
+     "size_km": 40.0,
+     "source": "CTX_beta01_uncontrolled_5m_Caltech",
+     "zoom": 11,
+     "source_m": 10.16,
+     "landers": [
+      "Schiaparelli"
+     ]
+    },
+    {
+     "x_km": -0.0,
+     "y_km": 0.0,
+     "size_km": 10.0,
+     "source": "CTX_beta01_uncontrolled_5m_Caltech",
+     "zoom": 12,
+     "source_m": 5.08,
+     "landers": [
+      "Schiaparelli"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "beagle-2",
+   "lat": 11.52,
+   "lon": 90.43,
+   "file": "/textures/patches/mars/beagle-2.webp",
+   "shift_km": [
+    0.0,
+    0.0
+   ],
+   "levels": [
+    {
+     "x_km": 0.0,
+     "y_km": 0.0,
+     "size_km": 640.0,
+     "source": "CTX_beta01_uncontrolled_5m_Caltech",
+     "zoom": 7,
+     "source_m": 162.48,
+     "landers": [
+      "Beagle 2"
+     ]
+    },
+    {
+     "x_km": -0.0,
+     "y_km": 0.0,
+     "size_km": 160.0,
+     "source": "CTX_beta01_uncontrolled_5m_Caltech",
+     "zoom": 9,
+     "source_m": 40.62,
+     "landers": [
+      "Beagle 2"
+     ]
+    },
+    {
+     "x_km": -0.0,
+     "y_km": 0.0,
+     "size_km": 40.0,
+     "source": "CTX_beta01_uncontrolled_5m_Caltech",
+     "zoom": 11,
+     "source_m": 10.16,
+     "landers": [
+      "Beagle 2"
+     ]
+    },
+    {
+     "x_km": -0.0,
+     "y_km": 0.0,
+     "size_km": 10.0,
+     "source": "CTX_beta01_uncontrolled_5m_Caltech",
+     "zoom": 12,
+     "source_m": 5.08,
+     "landers": [
+      "Beagle 2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "perseverance",
+   "lat": 18.4,
+   "lon": 77.5,
+   "file": "/textures/patches/mars/perseverance.webp",
+   "shift_km": [
+    0.0,
+    0.0
+   ],
+   "levels": [
+    {
+     "x_km": 0.0,
+     "y_km": 0.0,
+     "size_km": 640.0,
+     "source": "CTX_beta01_uncontrolled_5m_Caltech",
+     "zoom": 7,
+     "source_m": 162.48,
+     "landers": [
+      "Perseverance"
+     ]
+    },
+    {
+     "x_km": 0.0,
+     "y_km": -0.0,
+     "size_km": 160.0,
+     "source": "CTX_beta01_uncontrolled_5m_Caltech",
+     "zoom": 9,
+     "source_m": 40.62,
+     "landers": [
+      "Perseverance"
+     ]
+    },
+    {
+     "x_km": 0.0,
+     "y_km": -0.0,
+     "size_km": 40.0,
+     "source": "CTX_beta01_uncontrolled_5m_Caltech",
+     "zoom": 11,
+     "source_m": 10.16,
+     "landers": [
+      "Perseverance"
+     ]
+    },
+    {
+     "x_km": 0.0,
+     "y_km": -0.0,
+     "size_km": 10.0,
+     "source": "CTX_beta01_uncontrolled_5m_Caltech",
+     "zoom": 12,
+     "source_m": 5.08,
+     "landers": [
+      "Perseverance"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "exomars-rosalind-franklin",
+   "lat": 18.1,
+   "lon": -24.3,
+   "file": "/textures/patches/mars/exomars-rosalind-franklin.webp",
+   "shift_km": [
+    0.0,
+    0.0
+   ],
+   "levels": [
+    {
+     "x_km": 0.0,
+     "y_km": 0.0,
+     "size_km": 640.0,
+     "source": "CTX_beta01_uncontrolled_5m_Caltech",
+     "zoom": 7,
+     "source_m": 162.48,
+     "landers": [
+      "ExoMars Rosalind Franklin"
+     ]
+    },
+    {
+     "x_km": 0.0,
+     "y_km": -0.0,
+     "size_km": 160.0,
+     "source": "CTX_beta01_uncontrolled_5m_Caltech",
+     "zoom": 9,
+     "source_m": 40.62,
+     "landers": [
+      "ExoMars Rosalind Franklin"
+     ]
+    },
+    {
+     "x_km": 0.0,
+     "y_km": -0.0,
+     "size_km": 40.0,
+     "source": "CTX_beta01_uncontrolled_5m_Caltech",
+     "zoom": 11,
+     "source_m": 10.16,
+     "landers": [
+      "ExoMars Rosalind Franklin"
+     ]
+    },
+    {
+     "x_km": 0.0,
+     "y_km": -0.0,
+     "size_km": 10.0,
+     "source": "CTX_beta01_uncontrolled_5m_Caltech",
+     "zoom": 12,
+     "source_m": 5.08,
+     "landers": [
+      "ExoMars Rosalind Franklin"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "msl-curiosity",
+   "lat": -4.6,
+   "lon": 137.4,
+   "file": "/textures/patches/mars/msl-curiosity.webp",
+   "shift_km": [
+    0.0,
+    0.0
+   ],
+   "levels": [
+    {
+     "x_km": 0.0,
+     "y_km": 0.0,
+     "size_km": 640.0,
+     "source": "CTX_beta01_uncontrolled_5m_Caltech",
+     "zoom": 7,
+     "source_m": 162.48,
+     "landers": [
+      "MSL Curiosity"
+     ]
+    },
+    {
+     "x_km": 0.0,
+     "y_km": 0.0,
+     "size_km": 160.0,
+     "source": "CTX_beta01_uncontrolled_5m_Caltech",
+     "zoom": 9,
+     "source_m": 40.62,
+     "landers": [
+      "MSL Curiosity"
+     ]
+    },
+    {
+     "x_km": 0.0,
+     "y_km": 0.0,
+     "size_km": 40.0,
+     "source": "CTX_beta01_uncontrolled_5m_Caltech",
+     "zoom": 11,
+     "source_m": 10.16,
+     "landers": [
+      "MSL Curiosity"
+     ]
+    },
+    {
+     "x_km": 0.0,
+     "y_km": 0.0,
+     "size_km": 10.0,
+     "source": "CTX_beta01_uncontrolled_5m_Caltech",
+     "zoom": 12,
+     "source_m": 5.08,
+     "landers": [
+      "MSL Curiosity"
+     ]
+    }
+   ]
+  }
+ ],
+ "credits": [
+  "MRO CTX global mosaic, NASA/JPL-Caltech/MSSS and the Caltech Murray Lab, via Esri OnMars"
+ ]
+}

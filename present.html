@@ -6,16 +6,19 @@
     <title>Open Orbits presentation</title>
     <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cdefs%3E%3CclipPath id='f'%3E%3Crect x='0' y='16' width='32' height='16'/%3E%3C/clipPath%3E%3C/defs%3E%3Crect width='32' height='32' rx='7' fill='%23060645'/%3E%3Cg transform='rotate(-18 16 16)'%3E%3Cellipse cx='16' cy='16' rx='13' ry='5' fill='none' stroke='%2366EEFA' stroke-width='1.6'/%3E%3C/g%3E%3Ccircle cx='16' cy='16' r='8' fill='%231C46C0'/%3E%3Cg transform='rotate(-18 16 16)'%3E%3Cellipse cx='16' cy='16' rx='13' ry='5' fill='none' stroke='%2366EEFA' stroke-width='1.6' clip-path='url(%23f)'/%3E%3C/g%3E%3C/svg%3E" />
     <link rel="preload" href="./data.json" as="fetch" crossorigin="anonymous" />
-    <script type="module" crossorigin src="/space-vis-test/assets/present-BTP_7sby.js"></script>
+    <script type="module" crossorigin src="/space-vis-test/assets/present-DkV-e5TE.js"></script>
     <link rel="modulepreload" crossorigin href="/space-vis-test/assets/base-DXIg1LsL.js">
-    <link rel="modulepreload" crossorigin href="/space-vis-test/assets/engine-DbY8TQu9.js">
-    <link rel="modulepreload" crossorigin href="/space-vis-test/assets/edition-Ck_mpJZh.js">
-    <link rel="modulepreload" crossorigin href="/space-vis-test/assets/markers-CjY7kZ4K.js">
-    <link rel="modulepreload" crossorigin href="/space-vis-test/assets/callouts-DKgI-M2B.js">
+    <link rel="modulepreload" crossorigin href="/space-vis-test/assets/engine-DylN9hsO.js">
+    <link rel="modulepreload" crossorigin href="/space-vis-test/assets/edition-BpweE2kJ.js">
+    <link rel="modulepreload" crossorigin href="/space-vis-test/assets/markers-D0IWmXJb.js">
+    <link rel="modulepreload" crossorigin href="/space-vis-test/assets/callouts-CKshquV3.js">
+    <link rel="modulepreload" crossorigin href="/space-vis-test/assets/image-sizes-BKDPaFV0.js">
+    <link rel="modulepreload" crossorigin href="/space-vis-test/assets/panel-Df6DZM0n.js">
     <link rel="stylesheet" crossorigin href="/space-vis-test/assets/base-BEi-0xxC.css">
     <link rel="stylesheet" crossorigin href="/space-vis-test/assets/markers-4dWPxCCN.css">
     <link rel="stylesheet" crossorigin href="/space-vis-test/assets/callouts-x3NkAOwc.css">
-    <link rel="stylesheet" crossorigin href="/space-vis-test/assets/present-BbHmQUUN.css">
+    <link rel="stylesheet" crossorigin href="/space-vis-test/assets/panel-CI43vvsl.css">
+    <link rel="stylesheet" crossorigin href="/space-vis-test/assets/present-MpiUpO7l.css">
     <script>window.umamiBeforeSend=function(t,p){var k=new URLSearchParams(location.search).get('kiosk');return k!==null&&k!=='0'?false:p}</script>
     <script defer src="https://skylab.taildac5dc.ts.net/stats.js" data-website-id="fc71b7fd-3be6-45c8-82d8-e06d8087311b" data-domains="bendryer.github.io" data-do-not-track="true" data-before-send="umamiBeforeSend"></script>
   </head>
@@ -78,6 +81,12 @@
       <h2 id="present-card-heading" class="present-card-heading"></h2>
       <ul id="present-card-points" class="present-card-points"></ul>
     </aside>
+
+    <!-- What the colours on show mean: the keys of the builds on show (a build's "key"), top left. -->
+    <aside id="present-keys" class="present-keys" aria-label="Colour key"></aside>
+
+    <!-- Small print over the bar: what isn't to scale (the presentation's "note"). -->
+    <p id="present-note" class="present-note" hidden></p>
 
     <!-- The simulated date, while a step sets the clock. -->
     <aside id="present-clock" class="present-clock" aria-hidden="true" hidden>

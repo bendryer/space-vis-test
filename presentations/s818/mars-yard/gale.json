@@ -1,0 +1,61 @@
+{
+ "lat": -4.5905,
+ "lon": 137.4395,
+ "px": 2048,
+ "mid": 128,
+ "per_octave": 48.0,
+ "site_octaves": 0.4063,
+ "levels": [
+  {
+   "name": "themis",
+   "centre_m": [
+    0,
+    0
+   ],
+   "size_m": 540000.0,
+   "credit": "NASA/JPL-Caltech/ASU (Mars Odyssey THEMIS day IR mosaic)",
+   "source": "NASA Mars Trek, THEMIS_DayIR_ControlledMosaics_100m_v2_oct2018 (zoom 7)"
+  },
+  {
+   "name": "ctx0",
+   "centre_m": [
+    0,
+    0
+   ],
+   "size_m": 200000.0,
+   "credit": "NASA/JPL-Caltech/MSSS (MRO CTX Gale crater mosaic)",
+   "source": "NASA Mars Trek, Gale_CTX_BlockAdj_dd (zoom 9)"
+  },
+  {
+   "name": "ctx1",
+   "centre_m": [
+    12000.0,
+    14000.0
+   ],
+   "size_m": 64000.0,
+   "credit": "NASA/JPL-Caltech/MSSS (MRO CTX Gale crater mosaic)",
+   "source": "NASA Mars Trek, Gale_CTX_BlockAdj_dd (zoom 11)"
+  },
+  {
+   "name": "hirise0",
+   "centre_m": [
+    0,
+    0
+   ],
+   "size_m": 12000.0,
+   "credit": "NASA/JPL-Caltech/University of Arizona (MRO HiRISE Curiosity roving site mosaic)",
+   "source": "NASA Mars Trek, curiosity_hirise_mosaic (zoom 13)"
+  },
+  {
+   "name": "hirise1",
+   "centre_m": [
+    0,
+    0
+   ],
+   "size_m": 2500.0,
+   "credit": "NASA/JPL-Caltech/University of Arizona (MRO HiRISE Curiosity roving site mosaic)",
+   "source": "NASA Mars Trek, curiosity_hirise_mosaic (zoom 15)"
+  }
+ ],
+ "about": "log2 of each picture over itself blurred to 2.6 km (the engine map's detail), x east and z south of the site: tools/s818-data/gale_maps.py"
+}

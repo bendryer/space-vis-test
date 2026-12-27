@@ -1,0 +1,1176 @@
+{
+ "description": "Moon south polar region for the S818 water-ice / ISRU / Artemis slide: overlay of permanently shadowed regions (PSRs) and (illustrative) surface-ice dots, plus named features, the Artemis III candidate landing regions, the LCROSS impact point and the sample-return sites.",
+ "image": "moon-south-psr.png",
+ "projection": {
+  "type": "polar stereographic (spherical), south pole",
+  "sphere_radius_km": 1737.4,
+  "size_px": [
+   2048,
+   2048
+  ],
+  "centre_px": [
+   1024.0,
+   1024.0
+  ],
+  "pixel_centres": "pixel (i, j) has its centre at (i + 0.5, j + 0.5); x right, y down",
+  "orientation": "longitude 0 points up (to the image top), 90°E to the right, as seen from outside the Moon (not mirrored); the PDS/LOLA polar convention",
+  "scale": "r_px = tan(c/2) / tan(5°) × 1024, c = colatitude from the pole; the 80°S circle touches the middle of each edge (corners reach ~75.9°S)",
+  "metres_per_px_at_pole": 296.88,
+  "forward": "c = (90° + lat); r = tan(c/2)/tan(5°)·1024; x = 1024 + r·sin(lon); y = 1024 − r·cos(lon)",
+  "inverse": "dx = x − 1024; dy = 1024 − y; lon = atan2(dx, dy); lat = −90° + 2·atan(hypot(dx, dy)/1024·tan(5°))",
+  "latitudes": "planetocentric; longitudes east-positive, −180..180"
+ },
+ "legend": {
+  "psr_fill": "#2B4FD6 at 70% alpha",
+  "psr_edge": "#7FA2FF, 1.5 px, 90% alpha, just inside the boundary, drawn round PSRs of 5 km² or more",
+  "ice_dot": "#66EEFA, 3.5 px, opaque, with a 1 px dark halo"
+ },
+ "sources": [
+  {
+   "what": "Permanently shadowed regions",
+   "credit": "NASA/GSFC/MIT LOLA team; Mazarico et al. (2011)",
+   "short_credit": "NASA/GSFC LOLA (Mazarico et al. 2011)",
+   "product": "LPSR_75S_120M_201608 (LRO-L-LOLA-4-GDR-V1.0), 120 m/px polar stereographic, binary PSR flag",
+   "url": "https://pgda.gsfc.nasa.gov/data/MoonIllumination/LPSR_75S_120M_201608.TIF",
+   "landing_page": "https://pgda.gsfc.nasa.gov/products/69",
+   "reference": "Mazarico, E., Neumann, G.A., Smith, D.E., Zuber, M.T., Torrence, M.H. (2011) Illumination conditions of the lunar polar regions using LOLA topography. Icarus 211, 1066-1081, doi:10.1016/j.icarus.2010.10.030",
+   "licence": "NASA data, public domain"
+  },
+  {
+   "what": "Relief (check image only)",
+   "credit": "NASA/GSFC LOLA team",
+   "product": "LDEM_75S_240M (LRO-L-LOLA-4-GDR-V1.0)",
+   "url": "https://pds-geosciences.wustl.edu/lro/lro-l-lola-3-rdr-v1/lrolol_1xxx/data/lola_gdr/polar/img/ldem_75s_240m.img"
+  },
+  {
+   "what": "Feature names and positions",
+   "credit": "IAU WGPSN / USGS Astrogeology",
+   "product": "Gazetteer of Planetary Nomenclature, MOON_nomenclature_center_pts",
+   "url": "https://asc-planetarynames-data.s3.us-west-2.amazonaws.com/MOON_nomenclature_center_pts.zip"
+  },
+  {
+   "what": "Artemis III candidate regions",
+   "credit": "NASA/GSFC/ASU/JSC/AGDT (map, 28 Oct 2024)",
+   "url": "https://www.nasa.gov/wp-content/uploads/2024/10/artemis-iii-landing-region-candidates.jpg",
+   "announcement": "https://www.nasa.gov/news-release/nasa-provides-update-on-artemis-iii-moon-landing-regions/"
+  },
+  {
+   "what": "Lunar landing-site coordinates",
+   "credit": "LROC team (ASU), 2016 coordinate tables",
+   "url": [
+    "https://www.lroc.asu.edu/data/support/downloads/2016_LROC_Coordinates_of_Human_Features.pdf",
+    "https://www.lroc.asu.edu/data/support/downloads/2016_LROC_Coordinates_of_Robotic_Spacecraft.pdf"
+   ]
+  }
+ ],
+ "psr_method": "The published LOLA permanent-shadow map (LPSR_75S_120M_201608, Mazarico et al. 2011: horizon models from LOLA topography, the Sun followed over an 18.6-year precession cycle; a pixel is PSR if never lit) resampled from its own polar stereographic grid (same sphere, same orientation, 120 m/px) to this frame. Components smaller than 0.3 km² (under ~1.5 px across here) were dropped as speckle (they are 6.1% of the PSR area in the frame); the boundary is drawn from a lightly smoothed signed-distance field, rendered at 2× and box-filtered down for anti-aliased edges.",
+ "ice_method": "ILLUSTRATIVE, not measured positions. No public table of the Li et al. (2018, PNAS 115, 8907, doi:10.1073/pnas.1802345115) Moon Mineralogy Mapper surface-ice detections was found, so the 150 cyan dots are placed by a fixed-seed Poisson-disc draw (at least 2 km apart) inside PSRs of 4 km² or more, at least 600 m in from their edges and weighted towards their deep (coldest) interiors. This reflects the paper's finding that exposed ice sits in the coldest permanently shadowed ground (mostly where the annual maximum temperature is below ~110 K), clustered in the large south-polar craters, but the individual dots are not detections.",
+ "ice_dots_illustrative": true,
+ "ice_dots": [
+  [
+   -81.197,
+   -15.817
+  ],
+  [
+   -81.747,
+   -55.926
+  ],
+  [
+   -87.042,
+   1.111
+  ],
+  [
+   -88.44,
+   -150.931
+  ],
+  [
+   -88.065,
+   49.812
+  ],
+  [
+   -89.485,
+   134.689
+  ],
+  [
+   -87.015,
+   78.571
+  ],
+  [
+   -87.375,
+   0.13
+  ],
+  [
+   -87.869,
+   1.011
+  ],
+  [
+   -83.493,
+   93.152
+  ],
+  [
+   -82.267,
+   11.241
+  ],
+  [
+   -87.33,
+   85.198
+  ],
+  [
+   -88.421,
+   -86.768
+  ],
+  [
+   -81.856,
+   25.316
+  ],
+  [
+   -80.914,
+   86.474
+  ],
+  [
+   -85.239,
+   -176.452
+  ],
+  [
+   -87.762,
+   48.8
+  ],
+  [
+   -88.095,
+   113.183
+  ],
+  [
+   -87.753,
+   2.17
+  ],
+  [
+   -87.738,
+   46.631
+  ],
+  [
+   -83.376,
+   176.459
+  ],
+  [
+   -84.582,
+   61.892
+  ],
+  [
+   -81.399,
+   71.707
+  ],
+  [
+   -88.369,
+   -140.808
+  ],
+  [
+   -88.163,
+   54.204
+  ],
+  [
+   -87.665,
+   46.854
+  ],
+  [
+   -81.111,
+   -80.757
+  ],
+  [
+   -82.192,
+   9.245
+  ],
+  [
+   -87.931,
+   37.933
+  ],
+  [
+   -80.714,
+   17.125
+  ],
+  [
+   -87.892,
+   50.559
+  ],
+  [
+   -85.435,
+   50.026
+  ],
+  [
+   -88.558,
+   48.895
+  ],
+  [
+   -80.183,
+   55.949
+  ],
+  [
+   -88.377,
+   -148.15
+  ],
+  [
+   -86.833,
+   90.394
+  ],
+  [
+   -88.128,
+   108.933
+  ],
+  [
+   -88.287,
+   -150.444
+  ],
+  [
+   -88.699,
+   167.972
+  ],
+  [
+   -80.897,
+   88.62
+  ],
+  [
+   -87.96,
+   49.248
+  ],
+  [
+   -86.408,
+   29.459
+  ],
+  [
+   -87.102,
+   90.43
+  ],
+  [
+   -88.514,
+   -147.728
+  ],
+  [
+   -83.962,
+   117.178
+  ],
+  [
+   -82.015,
+   25.139
+  ],
+  [
+   -87.493,
+   -0.859
+  ],
+  [
+   -83.625,
+   92.221
+  ],
+  [
+   -87.631,
+   -1.196
+  ],
+  [
+   -88.228,
+   -92.367
+  ],
+  [
+   -86.865,
+   82.494
+  ],
+  [
+   -82.189,
+   11.6
+  ],
+  [
+   -88.307,
+   -138.505
+  ],
+  [
+   -83.824,
+   117.508
+  ],
+  [
+   -89.815,
+   145.46
+  ],
+  [
+   -87.217,
+   -2.73
+  ],
+  [
+   -87.94,
+   46.945
+  ],
+  [
+   -87.391,
+   2.912
+  ],
+  [
+   -87.224,
+   84.562
+  ],
+  [
+   -86.91,
+   108.551
+  ],
+  [
+   -87.716,
+   43.245
+  ],
+  [
+   -87.543,
+   -13.645
+  ],
+  [
+   -81.993,
+   11.282
+  ],
+  [
+   -87.477,
+   -12.543
+  ],
+  [
+   -87.578,
+   -4.262
+  ],
+  [
+   -88.267,
+   38.323
+  ],
+  [
+   -84.327,
+   55.939
+  ],
+  [
+   -83.612,
+   88.741
+  ],
+  [
+   -84.541,
+   -47.231
+  ],
+  [
+   -83.909,
+   162.141
+  ],
+  [
+   -83.858,
+   116.887
+  ],
+  [
+   -86.949,
+   48.839
+  ],
+  [
+   -87.136,
+   75.397
+  ],
+  [
+   -87.829,
+   29.065
+  ],
+  [
+   -82.997,
+   8.029
+  ],
+  [
+   -87.795,
+   44.491
+  ],
+  [
+   -79.966,
+   31.111
+  ],
+  [
+   -87.992,
+   52.283
+  ],
+  [
+   -81.163,
+   -32.571
+  ],
+  [
+   -83.929,
+   118.493
+  ],
+  [
+   -88.079,
+   37.047
+  ],
+  [
+   -87.034,
+   83.297
+  ],
+  [
+   -88.165,
+   -147.595
+  ],
+  [
+   -88.306,
+   42.917
+  ],
+  [
+   -84.268,
+   -45.196
+  ],
+  [
+   -84.915,
+   -177.392
+  ],
+  [
+   -88.091,
+   56.755
+  ],
+  [
+   -83.683,
+   93.211
+  ],
+  [
+   -84.279,
+   -134.916
+  ],
+  [
+   -88.027,
+   54.222
+  ],
+  [
+   -81.789,
+   -53.767
+  ],
+  [
+   -87.578,
+   -11.163
+  ],
+  [
+   -85.232,
+   -179.881
+  ],
+  [
+   -85.132,
+   -177.369
+  ],
+  [
+   -83.867,
+   118.093
+  ],
+  [
+   -87.971,
+   -147.906
+  ],
+  [
+   -87.687,
+   -8.906
+  ],
+  [
+   -87.605,
+   44.933
+  ],
+  [
+   -87.274,
+   77.809
+  ],
+  [
+   -87.453,
+   -6.645
+  ],
+  [
+   -87.75,
+   40.65
+  ],
+  [
+   -88.133,
+   -92.126
+  ],
+  [
+   -87.27,
+   80.449
+  ],
+  [
+   -81.461,
+   -43.482
+  ],
+  [
+   -87.185,
+   83.18
+  ],
+  [
+   -87.114,
+   5.941
+  ],
+  [
+   -86.349,
+   30.942
+  ],
+  [
+   -83.966,
+   116.523
+  ],
+  [
+   -89.653,
+   113.199
+  ],
+  [
+   -86.469,
+   49.179
+  ],
+  [
+   -87.456,
+   81.819
+  ],
+  [
+   -82.262,
+   10.162
+  ],
+  [
+   -88.24,
+   44.636
+  ],
+  [
+   -79.778,
+   -37.58
+  ],
+  [
+   -88.193,
+   -145.527
+  ],
+  [
+   -87.926,
+   53.535
+  ],
+  [
+   -81.058,
+   36.27
+  ],
+  [
+   -87.934,
+   2.58
+  ],
+  [
+   -80.783,
+   86.401
+  ],
+  [
+   -81.561,
+   -55.161
+  ],
+  [
+   -84.606,
+   -44.941
+  ],
+  [
+   -80.692,
+   17.643
+  ],
+  [
+   -83.129,
+   66.126
+  ],
+  [
+   -81.923,
+   -69.154
+  ],
+  [
+   -87.569,
+   -47.573
+  ],
+  [
+   -86.919,
+   81.173
+  ],
+  [
+   -80.279,
+   41.312
+  ],
+  [
+   -87.521,
+   -7.289
+  ],
+  [
+   -81.903,
+   135.731
+  ],
+  [
+   -82.213,
+   10.865
+  ],
+  [
+   -80.895,
+   35.61
+  ],
+  [
+   -84.323,
+   -46.213
+  ],
+  [
+   -87.306,
+   -4.676
+  ],
+  [
+   -86.825,
+   85.82
+  ],
+  [
+   -88.261,
+   -86.021
+  ],
+  [
+   -87.145,
+   77.88
+  ],
+  [
+   -88.046,
+   40.318
+  ],
+  [
+   -87.235,
+   4.801
+  ],
+  [
+   -84.22,
+   5.713
+  ],
+  [
+   -81.474,
+   -43.968
+  ],
+  [
+   -88.318,
+   -96.147
+  ],
+  [
+   -87.452,
+   84.072
+  ],
+  [
+   -86.868,
+   79.925
+  ],
+  [
+   -86.407,
+   47.856
+  ],
+  [
+   -87.569,
+   0.42
+  ],
+  [
+   -82.044,
+   10.891
+  ],
+  [
+   -83.349,
+   90.766
+  ],
+  [
+   -80.979,
+   34.765
+  ],
+  [
+   -78.434,
+   -40.547
+  ],
+  [
+   -84.471,
+   33.832
+  ]
+ ],
+ "craters_note": "Centres and diameters from the IAU/USGS Gazetteer (longitudes converted to −180..180). psr: true where at least 5 km² of the LOLA PSR map lies inside the rim (psr_area_km2 and psr_fraction give the amounts; the crater floors' PSRs are often off-centre, e.g. Cabeus's on its southern floor). Mountains (type mons) are flagged false.",
+ "craters": [
+  {
+   "name": "Shackleton",
+   "type": "crater",
+   "lat": -89.67,
+   "lon": 129.78,
+   "diameter_km": 20.9,
+   "psr": true,
+   "psr_area_km2": 234.6,
+   "psr_fraction": 0.68,
+   "source": "USGS/IAU Gazetteer of Planetary Nomenclature (MOON_nomenclature_center_pts, downloaded 2026-12-24); http://planetarynames.wr.usgs.gov/Feature/5450"
+  },
+  {
+   "name": "Haworth",
+   "type": "crater",
+   "lat": -87.45,
+   "lon": -5.17,
+   "diameter_km": 51.4,
+   "psr": true,
+   "psr_area_km2": 1021.2,
+   "psr_fraction": 0.49,
+   "source": "USGS/IAU Gazetteer of Planetary Nomenclature (MOON_nomenclature_center_pts, downloaded 2026-12-24); http://planetarynames.wr.usgs.gov/Feature/14502"
+  },
+  {
+   "name": "Shoemaker",
+   "type": "crater",
+   "lat": -88.137,
+   "lon": 45.911,
+   "diameter_km": 51.8,
+   "psr": true,
+   "psr_area_km2": 1077.1,
+   "psr_fraction": 0.51,
+   "source": "USGS/IAU Gazetteer of Planetary Nomenclature (MOON_nomenclature_center_pts, downloaded 2026-12-24); http://planetarynames.wr.usgs.gov/Feature/5494"
+  },
+  {
+   "name": "Faustini",
+   "type": "crater",
+   "lat": -87.183,
+   "lon": 84.31,
+   "diameter_km": 42.5,
+   "psr": true,
+   "psr_area_km2": 663.4,
+   "psr_fraction": 0.47,
+   "source": "USGS/IAU Gazetteer of Planetary Nomenclature (MOON_nomenclature_center_pts, downloaded 2026-12-24); http://planetarynames.wr.usgs.gov/Feature/1919"
+  },
+  {
+   "name": "de Gerlache",
+   "type": "crater",
+   "lat": -88.485,
+   "lon": -88.345,
+   "diameter_km": 32.7,
+   "psr": true,
+   "psr_area_km2": 247.6,
+   "psr_fraction": 0.29,
+   "source": "USGS/IAU Gazetteer of Planetary Nomenclature (MOON_nomenclature_center_pts, downloaded 2026-12-24); http://planetarynames.wr.usgs.gov/Feature/1439"
+  },
+  {
+   "name": "Sverdrup",
+   "type": "crater",
+   "lat": -88.321,
+   "lon": -153.387,
+   "diameter_km": 32.8,
+   "psr": true,
+   "psr_area_km2": 412.0,
+   "psr_fraction": 0.49,
+   "source": "USGS/IAU Gazetteer of Planetary Nomenclature (MOON_nomenclature_center_pts, downloaded 2026-12-24); http://planetarynames.wr.usgs.gov/Feature/5782"
+  },
+  {
+   "name": "Slater",
+   "type": "crater",
+   "lat": -88.079,
+   "lon": 111.288,
+   "diameter_km": 25.1,
+   "psr": true,
+   "psr_area_km2": 180.3,
+   "psr_fraction": 0.36,
+   "source": "USGS/IAU Gazetteer of Planetary Nomenclature (MOON_nomenclature_center_pts, downloaded 2026-12-24); http://planetarynames.wr.usgs.gov/Feature/15325"
+  },
+  {
+   "name": "Cabeus",
+   "type": "crater",
+   "lat": -85.33,
+   "lon": -42.133,
+   "diameter_km": 100.6,
+   "psr": true,
+   "psr_area_km2": 956.0,
+   "psr_fraction": 0.12,
+   "source": "USGS/IAU Gazetteer of Planetary Nomenclature (MOON_nomenclature_center_pts, downloaded 2026-12-24); http://planetarynames.wr.usgs.gov/Feature/953"
+  },
+  {
+   "name": "Nobile",
+   "type": "crater",
+   "lat": -85.275,
+   "lon": 53.273,
+   "diameter_km": 79.3,
+   "psr": true,
+   "psr_area_km2": 705.4,
+   "psr_fraction": 0.14,
+   "source": "USGS/IAU Gazetteer of Planetary Nomenclature (MOON_nomenclature_center_pts, downloaded 2026-12-24); http://planetarynames.wr.usgs.gov/Feature/4321"
+  },
+  {
+   "name": "Amundsen",
+   "type": "crater",
+   "lat": -84.44,
+   "lon": 83.069,
+   "diameter_km": 103.4,
+   "psr": true,
+   "psr_area_km2": 931.4,
+   "psr_fraction": 0.11,
+   "source": "USGS/IAU Gazetteer of Planetary Nomenclature (MOON_nomenclature_center_pts, downloaded 2026-12-24); http://planetarynames.wr.usgs.gov/Feature/247"
+  },
+  {
+   "name": "Malapert massif (Mons Malapert)",
+   "type": "mons",
+   "lat": -85.98,
+   "lon": -1.67,
+   "diameter_km": 67.0,
+   "psr": false,
+   "psr_area_km2": 167.4,
+   "psr_fraction": 0.05,
+   "source": "USGS/IAU Gazetteer of Planetary Nomenclature (MOON_nomenclature_center_pts, downloaded 2026-12-24); http://planetarynames.wr.usgs.gov/Feature/16338"
+  },
+  {
+   "name": "Malapert (crater)",
+   "type": "crater",
+   "lat": -85.0,
+   "lon": 11.403,
+   "diameter_km": 72.4,
+   "psr": true,
+   "psr_area_km2": 323.0,
+   "psr_fraction": 0.08,
+   "source": "USGS/IAU Gazetteer of Planetary Nomenclature (MOON_nomenclature_center_pts, downloaded 2026-12-24); http://planetarynames.wr.usgs.gov/Feature/3603"
+  },
+  {
+   "name": "Mons Mouton (formerly Leibnitz β)",
+   "type": "mons",
+   "lat": -84.6,
+   "lon": 31.0,
+   "diameter_km": 130.0,
+   "psr": false,
+   "psr_area_km2": 661.2,
+   "psr_fraction": 0.05,
+   "source": "USGS/IAU Gazetteer of Planetary Nomenclature (MOON_nomenclature_center_pts, downloaded 2026-12-24); http://planetarynames.wr.usgs.gov/Feature/16070"
+  },
+  {
+   "name": "Wiechert",
+   "type": "crater",
+   "lat": -84.033,
+   "lon": 164.701,
+   "diameter_km": 40.8,
+   "psr": true,
+   "psr_area_km2": 236.2,
+   "psr_fraction": 0.18,
+   "source": "USGS/IAU Gazetteer of Planetary Nomenclature (MOON_nomenclature_center_pts, downloaded 2026-12-24); http://planetarynames.wr.usgs.gov/Feature/6541"
+  },
+  {
+   "name": "Idel'son",
+   "type": "crater",
+   "lat": -81.348,
+   "lon": 112.694,
+   "diameter_km": 59.8,
+   "psr": true,
+   "psr_area_km2": 88.6,
+   "psr_fraction": 0.03,
+   "source": "USGS/IAU Gazetteer of Planetary Nomenclature (MOON_nomenclature_center_pts, downloaded 2026-12-24); http://planetarynames.wr.usgs.gov/Feature/2650"
+  },
+  {
+   "name": "Henson",
+   "type": "crater",
+   "lat": -88.57,
+   "lon": -130.63,
+   "diameter_km": 43.0,
+   "psr": true,
+   "psr_area_km2": 421.2,
+   "psr_fraction": 0.29,
+   "source": "USGS/IAU Gazetteer of Planetary Nomenclature (MOON_nomenclature_center_pts, downloaded 2026-12-24); http://planetarynames.wr.usgs.gov/Feature/16004"
+  },
+  {
+   "name": "Kocher",
+   "type": "crater",
+   "lat": -84.467,
+   "lon": -134.024,
+   "diameter_km": 24.0,
+   "psr": true,
+   "psr_area_km2": 80.9,
+   "psr_fraction": 0.18,
+   "source": "USGS/IAU Gazetteer of Planetary Nomenclature (MOON_nomenclature_center_pts, downloaded 2026-12-24); http://planetarynames.wr.usgs.gov/Feature/14535"
+  },
+  {
+   "name": "Scott",
+   "type": "crater",
+   "lat": -82.353,
+   "lon": 48.515,
+   "diameter_km": 107.8,
+   "psr": true,
+   "psr_area_km2": 334.5,
+   "psr_fraction": 0.04,
+   "source": "USGS/IAU Gazetteer of Planetary Nomenclature (MOON_nomenclature_center_pts, downloaded 2026-12-24); http://planetarynames.wr.usgs.gov/Feature/5395"
+  },
+  {
+   "name": "Hédervári",
+   "type": "crater",
+   "lat": -81.772,
+   "lon": 85.601,
+   "diameter_km": 74.1,
+   "psr": true,
+   "psr_area_km2": 334.4,
+   "psr_fraction": 0.08,
+   "source": "USGS/IAU Gazetteer of Planetary Nomenclature (MOON_nomenclature_center_pts, downloaded 2026-12-24); http://planetarynames.wr.usgs.gov/Feature/2620"
+  },
+  {
+   "name": "Spudis",
+   "type": "crater",
+   "lat": -89.51,
+   "lon": -84.61,
+   "diameter_km": 13.0,
+   "psr": true,
+   "psr_area_km2": 53.4,
+   "psr_fraction": 0.4,
+   "source": "USGS/IAU Gazetteer of Planetary Nomenclature (MOON_nomenclature_center_pts, downloaded 2026-12-24); http://planetarynames.wr.usgs.gov/Feature/16007"
+  },
+  {
+   "name": "Marvin",
+   "type": "crater",
+   "lat": -89.13,
+   "lon": -87.78,
+   "diameter_km": 4.6,
+   "psr": true,
+   "psr_area_km2": 6.3,
+   "psr_fraction": 0.38,
+   "source": "USGS/IAU Gazetteer of Planetary Nomenclature (MOON_nomenclature_center_pts, downloaded 2026-12-24); http://planetarynames.wr.usgs.gov/Feature/16008"
+  },
+  {
+   "name": "Brill",
+   "type": "crater",
+   "lat": -88.27,
+   "lon": -93.41,
+   "diameter_km": 17.0,
+   "psr": true,
+   "psr_area_km2": 188.7,
+   "psr_fraction": 0.83,
+   "source": "USGS/IAU Gazetteer of Planetary Nomenclature (MOON_nomenclature_center_pts, downloaded 2026-12-24); http://planetarynames.wr.usgs.gov/Feature/16195"
+  },
+  {
+   "name": "Haynes",
+   "type": "crater",
+   "lat": -88.75,
+   "lon": 167.39,
+   "diameter_km": 17.0,
+   "psr": true,
+   "psr_area_km2": 87.5,
+   "psr_fraction": 0.39,
+   "source": "USGS/IAU Gazetteer of Planetary Nomenclature (MOON_nomenclature_center_pts, downloaded 2026-12-24); http://planetarynames.wr.usgs.gov/Feature/16418"
+  },
+  {
+   "name": "Ibn Bajja",
+   "type": "crater",
+   "lat": -86.296,
+   "lon": -75.036,
+   "diameter_km": 12.0,
+   "psr": true,
+   "psr_area_km2": 56.9,
+   "psr_fraction": 0.51,
+   "source": "USGS/IAU Gazetteer of Planetary Nomenclature (MOON_nomenclature_center_pts, downloaded 2026-12-24); http://planetarynames.wr.usgs.gov/Feature/14534"
+  },
+  {
+   "name": "Cabeus B",
+   "type": "crater",
+   "lat": -82.259,
+   "lon": -54.585,
+   "diameter_km": 59.6,
+   "psr": true,
+   "psr_area_km2": 417.4,
+   "psr_fraction": 0.15,
+   "source": "USGS/IAU Gazetteer of Planetary Nomenclature (MOON_nomenclature_center_pts, downloaded 2026-12-24); http://planetarynames.wr.usgs.gov/Feature/8058"
+  },
+  {
+   "name": "Wapowski",
+   "type": "crater",
+   "lat": -83.078,
+   "lon": 53.789,
+   "diameter_km": 11.5,
+   "psr": true,
+   "psr_area_km2": 22.1,
+   "psr_fraction": 0.21,
+   "source": "USGS/IAU Gazetteer of Planetary Nomenclature (MOON_nomenclature_center_pts, downloaded 2026-12-24); http://planetarynames.wr.usgs.gov/Feature/14541"
+  },
+  {
+   "name": "Burbidge",
+   "type": "crater",
+   "lat": -86.35,
+   "lon": 48.6,
+   "diameter_km": 21.0,
+   "psr": true,
+   "psr_area_km2": 131.5,
+   "psr_fraction": 0.38,
+   "source": "USGS/IAU Gazetteer of Planetary Nomenclature (MOON_nomenclature_center_pts, downloaded 2026-12-24); http://planetarynames.wr.usgs.gov/Feature/16250"
+  }
+ ],
+ "artemis_regions_note": "NASA released the nine regions (28 Oct 2024, no priority order) only as outlines on a map, without coordinates. Centres here are measured from that map: its South Pole marker and 50 km scale bar gave a first frame, refined (scale ×1.0052, turn 0.00°, shift -180, -180 m) by registering the map's dark ground against the LOLA PSR map; each box centre was carried through the fit. Agreement with an independent digitisation (lunar-lookout analysis points, within 4 km of each centre) is within ~0.1° of latitude. box_km is the drawn box size; NASA describes each region as about 15 km × 15 km (Mons Mouton Plateau is drawn much larger).",
+ "artemis_regions": [
+  {
+   "name": "Peak near Cabeus B",
+   "lat": -83.64,
+   "lon": -68.73,
+   "box_km": [
+    20.9,
+    20.9
+   ],
+   "approximate": true
+  },
+  {
+   "name": "Haworth",
+   "lat": -86.76,
+   "lon": -22.76,
+   "box_km": [
+    20.9,
+    20.9
+   ],
+   "approximate": true
+  },
+  {
+   "name": "Malapert Massif",
+   "lat": -85.99,
+   "lon": -0.19,
+   "box_km": [
+    20.9,
+    20.9
+   ],
+   "approximate": true
+  },
+  {
+   "name": "Mons Mouton Plateau",
+   "lat": -84.34,
+   "lon": 30.56,
+   "box_km": [
+    77.9,
+    58.9
+   ],
+   "approximate": true
+  },
+  {
+   "name": "Mons Mouton",
+   "lat": -85.42,
+   "lon": 31.72,
+   "box_km": [
+    16.8,
+    17.0
+   ],
+   "approximate": true
+  },
+  {
+   "name": "Nobile Rim 1",
+   "lat": -85.44,
+   "lon": 37.44,
+   "box_km": [
+    20.9,
+    20.9
+   ],
+   "approximate": true
+  },
+  {
+   "name": "Nobile Rim 2",
+   "lat": -83.95,
+   "lon": 58.8,
+   "box_km": [
+    20.9,
+    20.9
+   ],
+   "approximate": true
+  },
+  {
+   "name": "de Gerlache Rim 2",
+   "lat": -88.23,
+   "lon": -64.53,
+   "box_km": [
+    20.9,
+    20.9
+   ],
+   "approximate": true
+  },
+  {
+   "name": "Slater Plain",
+   "lat": -87.16,
+   "lon": 125.55,
+   "box_km": [
+    20.9,
+    20.9
+   ],
+   "approximate": true
+  }
+ ],
+ "lcross": {
+  "name": "LCROSS Centaur impact",
+  "date": "2009-10-09T11:31:19.5Z",
+  "crater": "Cabeus",
+  "lat": -84.6796,
+  "lon": -48.7093,
+  "note": "Weighted average of four methods; 1σ ~115 m in latitude, 44 m in longitude. The ejecta plume showed ~5.6 ± 2.9% water ice by mass (Colaprete et al. 2010, Science 330, 463).",
+  "source": "NASA NTRS 20140005563 (LCROSS impact-site determination); ESA pre-impact target 84.675°S, 311.275°E (sci.esa.int/web/smart-1/-/45692) agrees"
+ },
+ "sample_sites": [
+  {
+   "name": "Apollo 11",
+   "lat": 0.67416,
+   "lon": 23.47314,
+   "date": "1969-07-20",
+   "sample_kg": 21.55,
+   "where": "Mare Tranquillitatis",
+   "source": "LROC 2016 coordinates (LM); mass NASA JSC curation"
+  },
+  {
+   "name": "Apollo 12",
+   "lat": -3.0128,
+   "lon": -23.4219,
+   "date": "1969-11-19",
+   "sample_kg": 34.3,
+   "where": "Oceanus Procellarum",
+   "source": "LROC 2016 coordinates (LM, 336.5781E); mass NASA JSC curation"
+  },
+  {
+   "name": "Apollo 14",
+   "lat": -3.64589,
+   "lon": -17.47194,
+   "date": "1971-02-05",
+   "sample_kg": 42.28,
+   "where": "Fra Mauro",
+   "source": "LROC 2016 coordinates (LM, 342.52806E); mass NASA JSC curation (some sources give 42.8 kg)"
+  },
+  {
+   "name": "Apollo 15",
+   "lat": 26.13239,
+   "lon": 3.6333,
+   "date": "1971-07-30",
+   "sample_kg": 77.31,
+   "where": "Hadley-Apennine",
+   "source": "LROC 2016 coordinates (LM); mass NASA JSC curation"
+  },
+  {
+   "name": "Apollo 16",
+   "lat": -8.9734,
+   "lon": 15.5011,
+   "date": "1972-04-21",
+   "sample_kg": 95.71,
+   "where": "Descartes highlands",
+   "source": "LROC 2016 coordinates (LM); mass NASA JSC curation"
+  },
+  {
+   "name": "Apollo 17",
+   "lat": 20.1911,
+   "lon": 30.7723,
+   "date": "1972-12-11",
+   "sample_kg": 110.52,
+   "where": "Taurus-Littrow",
+   "source": "LROC 2016 coordinates (LM); mass NASA JSC curation"
+  },
+  {
+   "name": "Luna 16",
+   "lat": -0.5137,
+   "lon": 56.3638,
+   "date": "1970-09-20",
+   "sample_kg": 0.101,
+   "where": "Mare Fecunditatis",
+   "source": "LROC 2016 coordinates; mass NASA NSSDCA / Smithsonian NASM"
+  },
+  {
+   "name": "Luna 20",
+   "lat": 3.7863,
+   "lon": 56.6242,
+   "date": "1972-02-21",
+   "sample_kg": 0.055,
+   "where": "Apollonius highlands",
+   "source": "LROC 2016 coordinates; mass Smithsonian NASM (some tables give 30 g)"
+  },
+  {
+   "name": "Luna 24",
+   "lat": 12.7142,
+   "lon": 62.2129,
+   "date": "1976-08-18",
+   "sample_kg": 0.1701,
+   "where": "Mare Crisium",
+   "source": "LROC 2016 coordinates; mass NASA NSSDCA"
+  },
+  {
+   "name": "Chang'e-5",
+   "lat": 43.06,
+   "lon": -51.92,
+   "date": "2020-12-01",
+   "sample_kg": 1.731,
+   "where": "Oceanus Procellarum (near Mons Rümker)",
+   "source": "CNSA via Li et al. / HKU (43.06°N, 51.92°W); mass 1731 g (CNSA)"
+  },
+  {
+   "name": "Chang'e-6",
+   "lat": -41.6385,
+   "lon": -153.9852,
+   "date": "2024-06-01",
+   "sample_kg": 1.9353,
+   "where": "Apollo basin, South Pole-Aitken (far side)",
+   "source": "Landing point as commonly cited from CNSA/LROC positioning (NASA LRO: ~42°S, 206°E); mass 1935.3 g (CNSA)",
+   "approximate": true
+  }
+ ],
+ "generated_by": "tools/s818-data/moon_south.py (artemis centres from tools/s818-data/artemis_regions.py)"
+}

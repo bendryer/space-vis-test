@@ -1,0 +1,178 @@
+{
+ "body": "Earth",
+ "radius_km": 6371.0,
+ "px": 1024,
+ "mid": 128,
+ "per_octave": 32.0,
+ "colour": true,
+ "sigma_km": 12.705,
+ "smooth_texel_km": 19.546,
+ "about": "log2 of each picture over itself blurred, on the plane touching the body at the site (x east, y north, km): tools/surface-patches.py",
+ "sites": [
+  {
+   "id": "open-science-observatories",
+   "lat": 28.3,
+   "lon": -16.5,
+   "file": "/textures/patches/earth/open-science-observatories.webp",
+   "shift_km": [
+    0.0,
+    0.0
+   ],
+   "levels": [
+    {
+     "x_km": 0.0,
+     "y_km": 0.0,
+     "size_km": 1024.0,
+     "source": "s2cloudless-2020",
+     "zoom": 8,
+     "source_m": 305.41,
+     "landers": [
+      "Open Science Observatories"
+     ]
+    },
+    {
+     "x_km": 0.0,
+     "y_km": -0.0,
+     "size_km": 256.0,
+     "source": "s2cloudless-2020",
+     "zoom": 10,
+     "source_m": 76.35,
+     "landers": [
+      "Open Science Observatories"
+     ]
+    },
+    {
+     "x_km": 0.0,
+     "y_km": -0.0,
+     "size_km": 64.0,
+     "source": "s2cloudless-2020",
+     "zoom": 12,
+     "source_m": 19.09,
+     "landers": [
+      "Open Science Observatories"
+     ]
+    },
+    {
+     "x_km": 0.0,
+     "y_km": -0.0,
+     "size_km": 16.0,
+     "source": "s2cloudless-2020",
+     "zoom": 13,
+     "source_m": 9.54,
+     "landers": [
+      "Open Science Observatories"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mars-yard",
+   "lat": 52.46752,
+   "lon": -1.14881,
+   "file": "/textures/patches/earth/mars-yard.webp",
+   "shift_km": [
+    0.0,
+    0.0
+   ],
+   "levels": [
+    {
+     "x_km": 0.0,
+     "y_km": 0.0,
+     "size_km": 1024.0,
+     "source": "s2cloudless-2020",
+     "zoom": 8,
+     "source_m": 305.41,
+     "landers": [
+      "Mars Yard",
+      "Robert Hooke Building",
+      "Mars Yard",
+      "Robert Hooke Building"
+     ]
+    },
+    {
+     "x_km": 28.2922,
+     "y_km": -48.3084,
+     "size_km": 256.0,
+     "source": "s2cloudless-2020",
+     "zoom": 10,
+     "source_m": 76.35,
+     "landers": [
+      "Mars Yard",
+      "Robert Hooke Building"
+     ]
+    },
+    {
+     "x_km": -67.1095,
+     "y_km": 282.2877,
+     "size_km": 256.0,
+     "source": "s2cloudless-2020",
+     "zoom": 10,
+     "source_m": 76.35,
+     "landers": [
+      "Mars Yard"
+     ]
+    },
+    {
+     "x_km": 10.4624,
+     "y_km": -185.4611,
+     "size_km": 256.0,
+     "source": "s2cloudless-2020",
+     "zoom": 10,
+     "source_m": 76.35,
+     "landers": [
+      "Robert Hooke Building"
+     ]
+    },
+    {
+     "x_km": 28.2922,
+     "y_km": -48.3084,
+     "size_km": 64.0,
+     "source": "s2cloudless-2020",
+     "zoom": 12,
+     "source_m": 19.09,
+     "landers": [
+      "Mars Yard",
+      "Robert Hooke Building"
+     ]
+    },
+    {
+     "x_km": -67.1095,
+     "y_km": 282.2877,
+     "size_km": 64.0,
+     "source": "s2cloudless-2020",
+     "zoom": 12,
+     "source_m": 19.09,
+     "landers": [
+      "Mars Yard"
+     ]
+    },
+    {
+     "x_km": 10.4624,
+     "y_km": -185.4611,
+     "size_km": 64.0,
+     "source": "s2cloudless-2020",
+     "zoom": 12,
+     "source_m": 19.09,
+     "landers": [
+      "Robert Hooke Building"
+     ]
+    },
+    {
+     "x_km": 28.2922,
+     "y_km": -48.3084,
+     "size_km": 16.0,
+     "source": "s2cloudless-2020",
+     "zoom": 13,
+     "source_m": 9.54,
+     "landers": [
+      "Mars Yard",
+      "Robert Hooke Building"
+     ]
+    }
+   ]
+  }
+ ],
+ "credits": [
+  "Sentinel-2 cloudless 2020, https://s2maps.eu, by EOX IT Services GmbH (contains modified Copernicus Sentinel data 2020), CC BY-NC-SA 4.0"
+ ]
+}

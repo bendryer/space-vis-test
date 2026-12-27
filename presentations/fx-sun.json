@@ -1,0 +1,211 @@
+{
+ "title": "FX test: sun cycle",
+ "markers": false,
+ "steps": [
+  {
+   "target": "Sun",
+   "title": "Sun cycle stills",
+   "view": {
+    "lat": 16,
+    "lon": 0
+   },
+   "time_rate": 1,
+   "builds": [
+    {
+     "id": "cycle",
+     "title": "1979.5 magnetogram",
+     "sun_cycle": {
+      "from": 1979.5,
+      "to": 1979.501,
+      "seconds": 1,
+      "look": "magnetogram",
+      "guides": true,
+      "chart": {
+       "image": "/presentations/sun-cycle/chart.png",
+       "years": [
+        1970,
+        2030
+       ],
+       "plot": [
+        0,
+        1
+       ],
+       "caption": "Sunspot number (top) and the field by latitude (bottom): yellow outward, blue inward; dots are sunspot groups, coloured by their leading spot (model)"
+      }
+     }
+    },
+    {
+     "id": "cycle",
+     "title": "1984 magnetogram",
+     "sun_cycle": {
+      "from": 1984,
+      "to": 1984.001,
+      "seconds": 1,
+      "look": "magnetogram",
+      "guides": true,
+      "chart": {
+       "image": "/presentations/sun-cycle/chart.png",
+       "years": [
+        1970,
+        2030
+       ],
+       "plot": [
+        0,
+        1
+       ],
+       "caption": "Sunspot number (top) and the field by latitude (bottom): yellow outward, blue inward; dots are sunspot groups, coloured by their leading spot (model)"
+      }
+     }
+    },
+    {
+     "id": "cycle",
+     "title": "1986.8 magnetogram",
+     "sun_cycle": {
+      "from": 1986.8,
+      "to": 1986.801,
+      "seconds": 1,
+      "look": "magnetogram",
+      "guides": true,
+      "chart": {
+       "image": "/presentations/sun-cycle/chart.png",
+       "years": [
+        1970,
+        2030
+       ],
+       "plot": [
+        0,
+        1
+       ],
+       "caption": "Sunspot number (top) and the field by latitude (bottom): yellow outward, blue inward; dots are sunspot groups, coloured by their leading spot (model)"
+      }
+     }
+    },
+    {
+     "id": "cycle",
+     "title": "1989.5 magnetogram",
+     "sun_cycle": {
+      "from": 1989.5,
+      "to": 1989.501,
+      "seconds": 1,
+      "look": "magnetogram",
+      "guides": true,
+      "chart": {
+       "image": "/presentations/sun-cycle/chart.png",
+       "years": [
+        1970,
+        2030
+       ],
+       "plot": [
+        0,
+        1
+       ],
+       "caption": "Sunspot number (top) and the field by latitude (bottom): yellow outward, blue inward; dots are sunspot groups, coloured by their leading spot (model)"
+      }
+     }
+    },
+    {
+     "id": "cycle",
+     "title": "2014 magnetogram",
+     "sun_cycle": {
+      "from": 2014,
+      "to": 2014.001,
+      "seconds": 1,
+      "look": "magnetogram",
+      "guides": true,
+      "chart": {
+       "image": "/presentations/sun-cycle/chart.png",
+       "years": [
+        1970,
+        2030
+       ],
+       "plot": [
+        0,
+        1
+       ],
+       "caption": "Sunspot number (top) and the field by latitude (bottom): yellow outward, blue inward; dots are sunspot groups, coloured by their leading spot (model)"
+      }
+     }
+    },
+    {
+     "id": "cycle",
+     "title": "1989.5 both",
+     "sun_cycle": {
+      "from": 1989.5,
+      "to": 1989.501,
+      "seconds": 1,
+      "look": "both",
+      "guides": true,
+      "chart": {
+       "image": "/presentations/sun-cycle/chart.png",
+       "years": [
+        1970,
+        2030
+       ],
+       "plot": [
+        0,
+        1
+       ],
+       "caption": "Sunspot number (top) and the field by latitude (bottom): yellow outward, blue inward; dots are sunspot groups, coloured by their leading spot (model)"
+      }
+     }
+    },
+    {
+     "id": "cycle",
+     "title": "1989.5 activity",
+     "sun_cycle": {
+      "from": 1989.5,
+      "to": 1989.501,
+      "seconds": 1,
+      "look": "activity",
+      "guides": true,
+      "chart": {
+       "image": "/presentations/sun-cycle/chart.png",
+       "years": [
+        1970,
+        2030
+       ],
+       "plot": [
+        0,
+        1
+       ],
+       "caption": "Sunspot number (top) and the field by latitude (bottom): yellow outward, blue inward; dots are sunspot groups, coloured by their leading spot (model)"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "target": "Sun",
+   "title": "Sun cycle run",
+   "view": {
+    "lat": 0,
+    "lon": 0
+   },
+   "time_rate": 1,
+   "builds": [
+    {
+     "id": "cycle",
+     "sun_cycle": {
+      "from": 1976,
+      "to": 2025,
+      "seconds": 40,
+      "look": "magnetogram",
+      "guides": true,
+      "chart": {
+       "image": "/presentations/sun-cycle/chart.png",
+       "years": [
+        1970,
+        2030
+       ],
+       "plot": [
+        0,
+        1
+       ],
+       "caption": "Sunspot number (top) and the field by latitude (bottom): yellow outward, blue inward; dots are sunspot groups, coloured by their leading spot (model)"
+      }
+     }
+    }
+   ]
+  }
+ ]
+}

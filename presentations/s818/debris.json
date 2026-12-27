@@ -1,0 +1,18 @@
+{
+ "source": "CelesTrak SATCAT (https://celestrak.org/pub/satcat.csv), public",
+ "made": "2026-12-24",
+ "objects": 35034,
+ "left_out": 410,
+ "counts": {
+  "working satellites": 17570,
+  "dead satellites": 2877,
+  "rocket bodies": 2239,
+  "debris": 12341,
+  "unknown": 7
+ },
+ "leo_under_2000_km": 29254,
+ "geo_ring": 1403,
+ "working_in_500_to_580_km": 1143,
+ "format": "8 bytes each, little-endian: perigee km (u16), apogee km (u16), inclination 0.01 deg (u16), kind (u8: 0 working, 1 dead satellite, 2 rocket body, 3 debris, 4 unknown), 0 (u8)",
+ "note": "Tracked objects only (about 10 cm and up in LEO). Node, argument of perigee and position along the orbit are not in SATCAT: drawn at random (illustrative); heights, shapes and tilts are real."
+}

@@ -1,0 +1,1 @@
+const e=["ou","cei","astrobiology","schools","talks"];function i(t="ou"){const o=new URLSearchParams(location.search).get("edition")||"";if(!o)return t;const n=o.toLowerCase();return e.includes(n)?n:(console.warn(`Unknown edition "${o}" (known: ${e.join(", ")}); showing the ou edition`),"ou")}export{i as p};

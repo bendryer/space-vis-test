@@ -1,0 +1,171 @@
+{
+ "title": "FX test: magnetosphere",
+ "markers": false,
+ "steps": [
+  {
+   "target": "Earth",
+   "title": "Deck view, as step 1",
+   "view": {
+    "radii": 24,
+    "elevation": 30
+   },
+   "builds": [
+    {
+     "id": "m",
+     "magnetosphere": {
+      "boundary": false,
+      "wind": false
+     }
+    }
+   ]
+  },
+  {
+   "target": "Earth",
+   "title": "Close: belts",
+   "view": {
+    "radii": 14,
+    "elevation": 14
+   },
+   "date": "2026-03-20T12:00:00Z",
+   "time_rate": 0,
+   "builds": [
+    {
+     "id": "m",
+     "magnetosphere": {
+      "belts": false,
+      "boundary": false,
+      "aurora": false,
+      "wind": false
+     }
+    },
+    {
+     "id": "m",
+     "magnetosphere": {
+      "belts": "inner",
+      "boundary": false,
+      "aurora": false,
+      "wind": false,
+      "labels": true
+     }
+    },
+    {
+     "id": "m",
+     "magnetosphere": {
+      "boundary": false,
+      "aurora": false,
+      "wind": false,
+      "labels": true
+     }
+    },
+    {
+     "id": "m",
+     "magnetosphere": {
+      "boundary": false,
+      "aurora": false,
+      "wind": false,
+      "labels": true,
+      "cutaway": true
+     }
+    },
+    {
+     "id": "m",
+     "magnetosphere": {
+      "boundary": false,
+      "aurora": false,
+      "wind": false,
+      "labels": true,
+      "cutaway": true,
+      "particles": true
+     }
+    },
+    {
+     "id": "m",
+     "magnetosphere": {
+      "field": false,
+      "boundary": false,
+      "wind": false,
+      "labels": true,
+      "cutaway": true,
+      "saa": true
+     }
+    }
+   ]
+  },
+  {
+   "target": "Earth",
+   "title": "Whole magnetosphere",
+   "view": {
+    "radii": 60,
+    "elevation": 22
+   },
+   "date": "2026-03-20T12:00:00Z",
+   "time_rate": 0,
+   "builds": [
+    {
+     "id": "m",
+     "magnetosphere": {
+      "labels": true
+     }
+    }
+   ]
+  },
+  {
+   "target": "Earth",
+   "title": "Storm (Halloween 2003)",
+   "view": {
+    "radii": 24,
+    "elevation": 20
+   },
+   "date": "2003-10-29T10:00:00Z",
+   "time_rate": 0,
+   "builds": [
+    {
+     "id": "cme",
+     "persist": true,
+     "cme": {
+      "launch": "2003-10-28T11:10:00Z",
+      "speed_km_s": 2100,
+      "width_deg": 80,
+      "toward": "Earth"
+     }
+    },
+    {
+     "id": "m",
+     "magnetosphere": {
+      "labels": true,
+      "cutaway": true
+     }
+    }
+   ]
+  },
+  {
+   "target": "Earth",
+   "title": "South Atlantic Anomaly",
+   "view": {
+    "lat": -25,
+    "lon": -45,
+    "radii": 4.5
+   },
+   "date": "2026-03-20T15:00:00Z",
+   "time_rate": 0,
+   "builds": [
+    {
+     "id": "m",
+     "magnetosphere": {
+      "field": false,
+      "boundary": false,
+      "wind": false,
+      "aurora": false,
+      "belts": "inner",
+      "cutaway": true,
+      "saa": true,
+      "labels": [
+       "inner",
+       "saa"
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "title": "FX test: focus (decluttering) and the Sun's cycle",
+ "date": "2027-01-06T11:00:00Z",
+ "markers": false,
+ "steps": [
+  { "target": "Earth", "title": "Earth, magnetosphere, orbits: system", "view": { "radii": 24, "elevation": 30 }, "orbits": "system",
+    "builds": [ { "id": "m", "magnetosphere": { "labels": true } }, { "id": "f", "focus": { "orbits": "none" } } ] },
+  { "target": "Sun", "title": "The Sun, orbits: none", "view": { "lat": 0, "lon": 0 }, "orbits": "none",
+    "builds": [
+      { "id": "cycle", "title": "1986 magnetogram (model)", "sun_cycle": { "from": 1986, "to": 1986.001, "seconds": 1, "look": "magnetogram", "guides": true, "gain": 1.6 } },
+      { "id": "cycle", "title": "1989.5 magnetogram (model)", "sun_cycle": { "from": 1989.5, "to": 1989.501, "seconds": 1, "look": "magnetogram", "guides": true, "gain": 1.6 } },
+      { "id": "cycle", "title": "1989.5 both (model)", "sun_cycle": { "from": 1989.5, "to": 1989.501, "seconds": 1, "look": "both", "guides": true, "gain": 1.6 } },
+      { "id": "cycle", "title": "1997 magnetogram (map)", "sun_cycle": { "map": "/presentations/capabilities/butterfly.png", "years": [1975, 2026], "from": 1997, "to": 1997.001, "seconds": 1, "look": "magnetogram", "guides": true, "gain": 1.6 } }
+    ] },
+  { "target": "Mars", "title": "Mars, orbits: none", "view": { "lat": 2, "lon": 112, "radii": 2.6 }, "orbits": "none" },
+  { "target": "Moon", "title": "Moon south pole, orbits: none", "view": { "lat": -78, "lon": 20, "radii": 1.9 }, "date": "2026-11-24T00:00:00Z", "orbits": "none" },
+  { "target": "JWST", "title": "JWST, orbits: target, craft: target", "orbits": "target", "craft": "target" }
+ ]
+}

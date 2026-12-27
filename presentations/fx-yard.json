@@ -1,0 +1,86 @@
+{
+  "title": "Test: the Mars yard",
+  "date": "2027-01-06T11:00:00Z",
+  "flight": {
+    "turn": 30,
+    "roll": 15,
+    "look": [
+      0.35,
+      0.8
+    ],
+    "longer": 2,
+    "most": 14,
+    "clearance": true,
+    "leave": 1.6,
+    "approach": 3,
+    "drift": 1,
+    "pace": 1.1,
+    "seconds": 4.5
+  },
+  "markers": false,
+  "steps": [
+    {
+      "target": "Mars",
+      "title": "Mars",
+      "view": {
+        "lat": 8,
+        "lon": 190,
+        "radii": 2.7
+      },
+      "date": "2027-01-06T07:40:00Z"
+    },
+    {
+      "target": "Mars",
+      "title": "Curiosity at work",
+      "view": {
+        "lat": 2,
+        "lon": 120,
+        "radii": 2.35,
+        "shift": [
+          0.1,
+          0
+        ]
+      },
+      "orbits": "none",
+      "craft": [
+        "Beagle 2",
+        "MSL Curiosity",
+        "Perseverance"
+      ],
+      "heading": "Moving the laboratory to the planet",
+      "builds": [
+        {
+          "id": "yard",
+          "scene": {
+            "beat": "land"
+          },
+          "title": "Down to Gale crater"
+        },
+        {
+          "id": "yard",
+          "scene": {
+            "beat": "onward"
+          },
+          "title": "On to the next one"
+        },
+        {
+          "id": "yard",
+          "scene": {
+            "beat": "rise"
+          },
+          "title": "Back up"
+        },
+        {
+          "id": "light",
+          "signal": {
+            "from": "Earth",
+            "to": "Mars",
+            "seconds": 6,
+            "label_at": "to",
+            "title": "A signal from Earth takes"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,455 @@
+{
+ "title": "FX test: debris, sites, polar overlay, light time",
+ "date": "2027-01-06T11:00:00Z",
+ "markers": false,
+ "steps": [
+  {
+   "target": "Earth",
+   "title": "Debris: low orbit",
+   "view": {
+    "radii": 4.2,
+    "elevation": 25
+   },
+   "orbits": "none",
+   "craft": "none",
+   "builds": [
+    {
+     "id": "debris",
+     "debris": {}
+    },
+    {
+     "id": "debris",
+     "title": "Only fragments",
+     "debris": {
+      "kinds": [
+       "debris"
+      ]
+     }
+    },
+    {
+     "id": "debris",
+     "title": "Time-lapse x60",
+     "debris": {
+      "speed": 60
+     }
+    }
+   ]
+  },
+  {
+   "target": "Earth",
+   "title": "Debris: to GEO",
+   "view": {
+    "radii": 16,
+    "elevation": 22
+   },
+   "orbits": "none",
+   "craft": "none",
+   "builds": [
+    {
+     "id": "debris",
+     "debris": {
+      "speed": 120
+     }
+    }
+   ]
+  },
+  {
+   "target": "Moon",
+   "title": "Moon south pole PSRs",
+   "view": {
+    "lat": -89,
+    "lon": 0,
+    "radii": 1.42
+   },
+   "orbits": "none",
+   "craft": "none",
+   "builds": [
+    {
+     "id": "psr",
+     "overlay": {
+      "image": "/presentations/s818/moon-south-psr.png",
+      "projection": "south",
+      "reach_deg": 10
+     }
+    },
+    {
+     "id": "craters",
+     "sites": {
+      "sites": [
+       {
+        "lat": -89.67,
+        "lon": 129.78,
+        "label": "Shackleton",
+        "style": "ring",
+        "size": 5,
+        "colour": "#9FB8FF"
+       },
+       {
+        "lat": -87.45,
+        "lon": -5.17,
+        "label": "Haworth",
+        "style": "ring",
+        "size": 5,
+        "colour": "#9FB8FF"
+       },
+       {
+        "lat": -88.137,
+        "lon": 45.911,
+        "label": "Shoemaker",
+        "style": "ring",
+        "size": 5,
+        "colour": "#9FB8FF"
+       },
+       {
+        "lat": -87.183,
+        "lon": 84.31,
+        "label": "Faustini",
+        "style": "ring",
+        "size": 5,
+        "colour": "#9FB8FF"
+       },
+       {
+        "lat": -88.485,
+        "lon": -88.345,
+        "label": "de Gerlache",
+        "style": "ring",
+        "size": 5,
+        "colour": "#9FB8FF"
+       },
+       {
+        "lat": -88.321,
+        "lon": -153.387,
+        "label": "Sverdrup",
+        "style": "ring",
+        "size": 5,
+        "colour": "#9FB8FF"
+       },
+       {
+        "lat": -88.079,
+        "lon": 111.288,
+        "label": "Slater",
+        "style": "ring",
+        "size": 5,
+        "colour": "#9FB8FF"
+       },
+       {
+        "lat": -85.33,
+        "lon": -42.133,
+        "label": "Cabeus",
+        "style": "ring",
+        "size": 5,
+        "colour": "#9FB8FF"
+       },
+       {
+        "lat": -85.275,
+        "lon": 53.273,
+        "label": "Nobile",
+        "style": "ring",
+        "size": 5,
+        "colour": "#9FB8FF"
+       },
+       {
+        "lat": -84.44,
+        "lon": 83.069,
+        "label": "Amundsen",
+        "style": "ring",
+        "size": 5,
+        "colour": "#9FB8FF"
+       },
+       {
+        "lat": -85.98,
+        "lon": -1.67,
+        "label": "Malapert Massif",
+        "style": "ring",
+        "size": 5,
+        "colour": "#FFFFFF"
+       },
+       {
+        "lat": -84.6,
+        "lon": 31.0,
+        "label": "Mons Mouton",
+        "style": "ring",
+        "size": 5,
+        "colour": "#FFFFFF"
+       },
+       {
+        "lat": -84.033,
+        "lon": 164.701,
+        "label": "Wiechert",
+        "style": "ring",
+        "size": 5,
+        "colour": "#9FB8FF"
+       },
+       {
+        "lat": -82.353,
+        "lon": 48.515,
+        "label": "Scott",
+        "style": "ring",
+        "size": 5,
+        "colour": "#9FB8FF"
+       }
+      ]
+     }
+    },
+    {
+     "id": "artemis",
+     "sites": {
+      "areas": [
+       {
+        "lat": -83.64,
+        "lon": -68.73,
+        "radius_km": 10.5,
+        "colour": "#FFF488"
+       },
+       {
+        "lat": -86.76,
+        "lon": -22.76,
+        "radius_km": 10.5,
+        "colour": "#FFF488"
+       },
+       {
+        "lat": -85.99,
+        "lon": -0.19,
+        "radius_km": 10.5,
+        "colour": "#FFF488"
+       },
+       {
+        "lat": -84.34,
+        "lon": 30.56,
+        "radius_km": 10.5,
+        "colour": "#FFF488"
+       },
+       {
+        "lat": -85.42,
+        "lon": 31.72,
+        "radius_km": 10.5,
+        "colour": "#FFF488"
+       },
+       {
+        "lat": -85.44,
+        "lon": 37.44,
+        "radius_km": 10.5,
+        "colour": "#FFF488"
+       },
+       {
+        "lat": -83.95,
+        "lon": 58.8,
+        "radius_km": 10.5,
+        "colour": "#FFF488"
+       },
+       {
+        "lat": -88.23,
+        "lon": -64.53,
+        "radius_km": 10.5,
+        "colour": "#FFF488"
+       },
+       {
+        "lat": -87.16,
+        "lon": 125.55,
+        "radius_km": 10.5,
+        "colour": "#FFF488"
+       }
+      ],
+      "sites": [
+       {
+        "lat": -84.6796,
+        "lon": -48.7093,
+        "label": "LCROSS impact, 2009",
+        "colour": "#FF7A52"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "target": "Moon",
+   "title": "Sample-return sites",
+   "view": {
+    "lat": 12,
+    "lon": 10,
+    "radii": 3.2
+   },
+   "orbits": "none",
+   "craft": "none",
+   "builds": [
+    {
+     "id": "samples",
+     "sites": {
+      "sites": [
+       {
+        "lat": 0.67416,
+        "lon": 23.47314,
+        "label": "Apollo 11",
+        "colour": "#FFF488"
+       },
+       {
+        "lat": -3.0128,
+        "lon": -23.4219,
+        "label": "Apollo 12",
+        "colour": "#FFF488"
+       },
+       {
+        "lat": -3.64589,
+        "lon": -17.47194,
+        "label": "Apollo 14",
+        "colour": "#FFF488"
+       },
+       {
+        "lat": 26.13239,
+        "lon": 3.6333,
+        "label": "Apollo 15",
+        "colour": "#FFF488"
+       },
+       {
+        "lat": -8.9734,
+        "lon": 15.5011,
+        "label": "Apollo 16",
+        "colour": "#FFF488"
+       },
+       {
+        "lat": 20.1911,
+        "lon": 30.7723,
+        "label": "Apollo 17",
+        "colour": "#FFF488"
+       },
+       {
+        "lat": -0.5137,
+        "lon": 56.3638,
+        "label": "Luna 16",
+        "colour": "#FFB4FF"
+       },
+       {
+        "lat": 3.7863,
+        "lon": 56.6242,
+        "label": "Luna 20",
+        "colour": "#FFB4FF"
+       },
+       {
+        "lat": 12.7142,
+        "lon": 62.2129,
+        "label": "Luna 24",
+        "colour": "#FFB4FF"
+       },
+       {
+        "lat": 43.06,
+        "lon": -51.92,
+        "label": "Chang'e-5",
+        "colour": "#7DFFD3"
+       },
+       {
+        "lat": -41.6385,
+        "lon": -153.9852,
+        "label": "Chang'e-6",
+        "colour": "#7DFFD3"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "target": "Mars",
+   "title": "Mars landing sites",
+   "view": {
+    "lat": 10,
+    "lon": 70,
+    "radii": 2.8
+   },
+   "orbits": "none",
+   "craft": "none",
+   "builds": [
+    {
+     "id": "mars",
+     "sites": {
+      "sites": [
+       {
+        "lat": -4.59,
+        "lon": 137.44,
+        "label": "Curiosity (Gale crater)",
+        "colour": "#66EEFA"
+       },
+       {
+        "lat": 18.44,
+        "lon": 77.45,
+        "label": "Perseverance (Jezero)",
+        "colour": "#66EEFA"
+       },
+       {
+        "lat": 18.2,
+        "lon": -24.3,
+        "label": "Rosalind Franklin (Oxia Planum, 2030)",
+        "colour": "#FFF488"
+       },
+       {
+        "lat": 11.53,
+        "lon": 90.43,
+        "label": "Beagle 2 (Isidis Planitia)",
+        "colour": "#FFB4FF"
+       }
+      ],
+      "paths": [
+       {
+        "points": [
+         [
+          -4.59,
+          137.44
+         ],
+         [
+          -4.72,
+          137.38
+         ],
+         [
+          -4.8,
+          137.36
+         ]
+        ],
+        "colour": "#66EEFA"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "target": "Sun",
+   "title": "Light time Earth to Mars",
+   "view": {
+    "radii": 230,
+    "elevation": 75
+   },
+   "orbits": "system",
+   "craft": "none",
+   "builds": [
+    {
+     "id": "sig",
+     "signal": {
+      "from": "Earth",
+      "to": "Mars",
+      "seconds": 6
+     }
+    },
+    {
+     "id": "sig",
+     "title": "Round trip",
+     "signal": {
+      "from": "Earth",
+      "to": "Mars",
+      "seconds": 5,
+      "round_trip": true
+     }
+    },
+    {
+     "id": "sig2",
+     "signal": {
+      "from": "Sun",
+      "to": "Earth",
+      "seconds": 4,
+      "title": "Light time, Sun to Earth",
+      "colour": "#FFF488"
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,52 +1,37 @@
 {
   "title": "An introduction to Space Science",
+  "date": "2027-01-06T11:00:00Z",
+  "flight": {
+    "turn": 30,
+    "roll": 15,
+    "look": [
+      0.35,
+      0.8
+    ],
+    "longer": 2,
+    "most": 14,
+    "clearance": true,
+    "leave": 1.6,
+    "approach": 3,
+    "drift": 1,
+    "pace": 1.1,
+    "seconds": 4.5
+  },
   "cover": {
     "title": "An introduction to Space Science",
     "subtitle": "S818 Space Science",
-    "presenter": "Dr. Ben Dryer",
+    "presenter": "Dr Ben Dryer",
     "lines": [
       "School of Physical Sciences"
     ]
   },
   "notes": [
-    "[Admin: the slides are in the Resources tab, bottom right, if you want to follow along or keep a copy.]",
-    "Good evening everyone, and welcome. Thank you for coming along live: it’s so much better with you here asking questions.",
-    "This is part two of the welcome to S818. On Monday we looked at the module itself: how it runs, and the team. Tonight is a whistle-stop tour of space science and the science behind it. Some of it you’ll know already, some will be new, and none of it gets the depth it deserves, but it should give you the big picture.",
-    "Please ask questions as we go, on the mic or in the chat. I’ll keep an eye on the chat."
+    "Hello, and welcome. In the Welcome to S818 tutorial we looked at the module itself: how it runs, and the team. This is the other half: a whistle-stop tour of space science and the science behind it, and instead of slides I’m going to fly us round the Solar System to do it.",
+    "Some of it you’ll know already, some will be new, and none of it gets the depth it deserves, but it should give you the big picture."
   ],
   "markers": false,
+  "note": "Sizes and distances not to scale · glowing cyan = planned, not yet flown",
   "steps": [
-    {
-      "target": "Earth",
-      "title": "Space radiation",
-      "view": {
-        "radii": 24,
-        "elevation": 30
-      },
-      "heading": "Space radiation",
-      "notes": [
-        "I want to start with one of my favourite pictures. It’s in my PhD thesis: a big lab vacuum chamber with a magnetised sphere floating in the middle, a little magnetic Earth, and a man peering in through the porthole.",
-        "They injected charged particles into the chamber, and the particles gathered into glowing bands round the sphere. On the real Earth we call those bands the Van Allen belts."
-      ],
-      "builds": [
-        {
-          "id": "belts",
-          "title": "Earth’s magnetic field, radiation belts and aurora",
-          "magnetosphere": {
-            "boundary": false,
-            "wind": false
-          },
-          "notes": "Here’s the real thing. The belts are charged particles trapped by Earth’s magnetic field, bouncing to and fro along the field lines. The inner belt is mostly protons, the outer one mostly electrons."
-        },
-        {
-          "point": "Charged particles follow the field lines down to the poles: the aurora.",
-          "notes": [
-            "Where the field lines come down near the poles, particles stream into the upper atmosphere and make it glow. That’s the aurora.",
-            "Space radiation runs through a lot of this module, and it’s my own research: how radiation damages the instruments we fly. So it gets a special mention."
-          ]
-        }
-      ]
-    },
     {
       "target": "Sun",
       "title": "Contents",
@@ -54,6 +39,7 @@
         "radii": 110,
         "elevation": 40
       },
+      "orbits": "planets",
       "heading": "Contents",
       "points": [
         "What is ‘space science’?",
@@ -62,8 +48,8 @@
         "The fields of space science: a whistle-stop tour"
       ],
       "notes": [
-        "This used to be the second half of Monday’s talk, so it’s short. First, what we mean by space science. Then the local space environment: we’ll start at the ground and go up through the atmosphere, and ask where space actually begins.",
-        "Then how we get up there, and what a spacecraft is, and then a quick tour of the fields a space scientist might work in. I’ll touch on most of them, but none in the depth they deserve."
+        "[Over the flight] Here’s the plan: what we mean by space science; the local space environment, from the ground up to where space begins; how we get up there, and what a spacecraft is; then a quick tour of the fields a space scientist might work in, and the questions they’re trying to answer.",
+        "Before we set off: so that we can see everything, sizes and distances are squeezed, and spacecraft drawn far bigger than they are; I’ll say when something’s to scale. And anything glowing cyan hasn’t flown yet."
       ]
     },
     {
@@ -71,59 +57,70 @@
       "title": "What is ‘space science’?",
       "view": {
         "lat": 18.4,
-        "lon": 77.5
+        "lon": 77.5,
+        "radii": 2.6,
+        "shift": [
+          0.06,
+          0
+        ]
       },
+      "orbits": "none",
+      "craft": [
+        "Perseverance"
+      ],
       "heading": "Scientific investigation about, or carried out within, the space environment",
-      "notes": "So what is space science? On this module we use a broad definition. It takes in lots of different fields, and what ties them together is the way we work.",
+      "notes": "[Over the flight] So what is space science? On this module we use a broad definition. It takes in lots of different fields, and what ties them together is the way we have to work.",
       "builds": [
         {
-          "point": "A broad definition, taking in many fields that share their approaches.",
-          "notes": "Planetary geologists, plasma physicists, astronomers and engineers all count. They work on very different questions, but they face the same problems getting their instruments into space and getting data back."
+          "point": "A broad definition: many fields, sharing their approaches.",
+          "notes": "Planetary geologists, plasma physicists, astronomers and engineers all count: very different questions, but the same problems getting instruments into space and data back."
         },
         {
-          "point": "Risk: nothing can be fixed once it’s launched, so it must work first time, and be radiation hard.",
-          "notes": "Here’s one thing they share. On the ground, if something breaks you fix it. In space you can’t, so everything has to work first time, or you’ve lost a mission worth perhaps a billion euros. And it has to survive the radiation, which is where I come in."
+          "point": "Risk: nothing can be fixed after launch. It must work first time, and be radiation hard.",
+          "notes": "On the ground, if something breaks you fix it. In space you mostly can’t, so everything has to work first time, or you’ve lost a mission worth perhaps a billion euros. And it all has to survive the radiation, which is where I come in."
         },
         {
-          "point": "The questions drive the science, not the tools: we once studied Mars through telescopes; now we do fieldwork there with robots.",
-          "notes": "The science starts from the questions you want to ask, not from the technology. But better technology lets you answer them better. We used to look at Mars through telescopes on the ground. Now we land laboratories on wheels and do geology there, as we would on Earth."
+          "point": "The questions drive the science; better tools answer them better.",
+          "notes": "For three hundred years Mars was a blurry disc in a telescope. Since then we’ve landed laboratories on wheels and done geology there, as we would on Earth."
         },
         {
           "id": "percy",
           "callout": {
             "at": "Perseverance",
             "image": "/images/perseverance_science.jpg",
-            "caption": "Our researchers were on the NASA/ESA Mars Sample Return Campaign Science Group and worked on planetary protection, planning how best to bring Perseverance’s Jezero Crater samples to Earth and analyse them.",
-            "credit": "Perseverance · OU involvement"
+            "caption": "Perseverance’s selfie in Jezero crater, beside a rock it has drilled twice. We study the minerals of the crater’s ancient river delta in its images: clays and carbonates formed by water.",
+            "credit": "Perseverance · OU involvement · Picture: NASA/JPL-Caltech/MSSS"
           },
-          "notes": "Perseverance has been in Jezero crater since February 2021, on what was once a river delta. It’s been drilling and sealing rock cores in tubes, for a sample return that’s still being planned [check: Mars Sample Return’s status]."
+          "notes": "This is Jezero crater, where Perseverance landed in February 2021: an old lake, with a river delta flowing into it. We’ll come back to it."
         },
         {
-          "point": "Motivations range from the origins of the Universe to how materials behave in space.",
-          "notes": "People do this for very different reasons. Some are philosophical: where did we come from, and are we alone? Others are practical: are there resources out there we could use? It matters to understand the motivations, because they decide where the money and the effort go."
+          "point": "Motivations range from our origins, and life elsewhere, to resources we could use.",
+          "notes": "Some reasons are philosophical: where did we come from, and are we alone? Others are practical: how does our planet work, and what resources are out there? The motivations decide where the money goes."
         }
       ]
     },
     {
       "target": "Mars Yard",
       "title": "Going into space is only part of the picture",
+      "orbits": "none",
+      "craft": "target",
+      "flight": {
+        "seconds": 11
+      },
       "heading": "Going into space is only part of the picture",
       "points": [
         "It might be the key part of a study, but it’s never the whole story."
       ],
-      "notes": [
-        "A mission isn’t just a pretty picture of a star. Behind it is manufacturing, materials science, testing, building the spacecraft, and processing the data once it comes down.",
-        "Gaia is a good example. We knew it would send down more data than we could process with the computers we had when it launched. We were counting on computing carrying on improving exponentially [fix from last year: not “logarithmically”], so that a few years in we’d have the processing power to crunch it all in a sensible time. The mission relied on technology that didn’t exist yet."
-      ],
+      "notes": "[Over the flight] A mission isn’t just a pretty picture of a star. Behind it is manufacturing, materials science, testing, building the spacecraft, and processing the data once it comes down.",
       "builds": [
         {
           "callout": {
             "at": "Mars Yard",
             "image": "/images/marsyard_science.jpeg",
-            "caption": "Part of our teaching, the Mars Yard lets students drive robotic rovers across a simulated Martian landscape from their own homes, making space science hands-on for learners anywhere.",
-            "credit": "Mars Yard · OU involvement"
+            "caption": "The OU’s Mars Yard, from a rover’s camera: students drive its rovers across a simulated Martian landscape from their own homes.",
+            "credit": "Mars Yard · OU involvement · Picture: The Open University"
           },
-          "notes": "And here on campus is the Mars Yard. Rovers are tested and driven here on the ground, and students drive them from home. That’s space science too, without leaving Milton Keynes."
+          "notes": "And here on campus is the Mars Yard. In rover week you’ll drive its rovers yourselves, from home, as a team. That’s space science too, without leaving Milton Keynes."
         }
       ]
     },
@@ -133,41 +130,44 @@
       "view": {
         "lat": 25,
         "lon": -20,
-        "radii": 2.8,
+        "radii": 2.2,
         "shift": [
-          -0.18,
-          -0.25
+          -0.05,
+          -0.4
         ]
       },
+      "orbits": "none",
+      "craft": "none",
       "heading": "The local space environment",
-      "notes": "Let’s start at ground level and go up. On the slide I showed a graph with altitude going up the side, the opposite way round from a usual graph, against how many particles of each gas there are, on a log scale. Here are the same layers drawn on the Earth, their heights stretched ten times so we can see them.",
+      "notes": "[Over the flight] Let’s start at ground level and go up. Here are the layers of the atmosphere drawn on the Earth, their heights stretched ten times so we can see them.",
       "builds": [
         {
           "id": "air",
+          "persist": true,
           "title": "Earth’s atmosphere, heights × 10",
           "atmosphere": {
             "light": false,
             "exaggerate": 10,
-            "angle": 42,
-            "span": 44
+            "angle": 40,
+            "span": 50
           },
-          "notes": "The troposphere, where the weather is, is only about 12 km thick. Above it the stratosphere, with the ozone layer, then the mesosphere, then the thermosphere, which goes up to several hundred kilometres."
+          "notes": "The troposphere, where the weather is, is only about 12 km thick. Above it the stratosphere, with the ozone layer, then the mesosphere, where most meteors burn up, then the thermosphere, up to several hundred kilometres. The ISS flies inside it."
         },
         {
-          "point": "Atmospheric density drops with altitude.",
-          "notes": "It drops fast, by a factor of about ten every 16 km. By 100 km the atmosphere is already very different from what we breathe."
+          "point": "Density drops fast with altitude: about tenfold every 16 km.",
+          "notes": "Half of all the air is below about 5.5 km, lower than the top of Everest. If you want the physics: the density falls by a factor e every scale height, kT over mg, which is about 7 km for our air, so tenfold every 16 km or so."
         },
         {
-          "point": "The Kármán line, at 100 km, is where we say space begins: the air there is about a millionth as dense as at sea level.",
-          "notes": "People often ask whether there’s anything special about 100 km. Not really: it’s a line in the sand, and a nice round number. But by then the density has fallen by about six orders of magnitude, so it’s a fair place to draw it."
+          "point": "The Kármán line, 100 km: where we say space begins. The air is a millionth as dense.",
+          "notes": "Nothing special happens at 100 km: it’s a line in the sand, and a round number. The US gives astronaut wings from 50 miles, about 80 km. But by 100 km the density has fallen about a millionfold, so it’s a fair place to draw it."
         },
         {
-          "point": "Higher up, the gas is atomic and ionised rather than molecular: a plasma.",
-          "notes": "Gravity holds the heavy molecules down low. Higher up, sunlight breaks molecules apart, so atomic oxygen peaks at around 100 km, where there’s almost none at the ground, and there are more and more free electrons."
+          "point": "Higher up, the gas is atomic and ionised: a plasma.",
+          "notes": "Gravity holds the heavy molecules down low. Higher up, ultraviolet sunlight breaks molecules apart, so atomic oxygen peaks at around 100 km, and there are more and more free electrons and ions: the ionosphere."
         },
         {
-          "point": "Hydrogen and helium come in from the solar wind.",
-          "notes": "And beyond the gas held by Earth’s gravity, there’s hydrogen and helium coming in from outside, from the solar wind. The higher you go, the more that matters to a spacecraft."
+          "point": "Higher still, the lightest gases take over: helium, then hydrogen.",
+          "notes": "Each gas thins out at its own rate, the heaviest fastest, so high enough up the lightest take over: first helium, then hydrogen. Earth’s hydrogen halo, the geocorona, reaches out past the Moon. Beyond the magnetosphere is the solar wind, mostly protons and helium nuclei from the Sun."
         }
       ]
     },
@@ -177,14 +177,16 @@
       "view": {
         "lat": 25,
         "lon": -20,
-        "radii": 2.8,
+        "radii": 2.2,
         "shift": [
-          -0.18,
-          -0.25
+          -0.05,
+          -0.4
         ]
       },
+      "orbits": "none",
+      "craft": "none",
       "heading": "The atmosphere blocks some wavelengths of light",
-      "notes": "The atmosphere also blocks light. That’s part of the reason life could take hold on Earth: it shields us from the most energetic radiation. It’s also why so much astronomy has to be done from space, and we’ll come back to that later.",
+      "notes": "The atmosphere also blocks light. That’s part of the reason life could take hold on the land: it shields us from the most energetic radiation. It’s also why so much astronomy has to be done from space.",
       "builds": [
         {
           "id": "air",
@@ -196,10 +198,10 @@
               "euv"
             ],
             "exaggerate": 10,
-            "angle": 42,
-            "span": 44
+            "angle": 40,
+            "span": 50
           },
-          "notes": "Gamma rays, X-rays and extreme ultraviolet are absorbed high up, mostly above 50 km. None of it reaches the ground, so an X-ray telescope on a mountain top would see nothing."
+          "notes": "Gamma rays, X-rays and extreme ultraviolet are absorbed high up, mostly above 50 km. None of it reaches the ground, so an X-ray telescope on a mountain top would see nothing at all."
         },
         {
           "id": "air",
@@ -212,10 +214,10 @@
               "uv"
             ],
             "exaggerate": 10,
-            "angle": 42,
-            "span": 44
+            "angle": 40,
+            "span": 50
           },
-          "notes": "Most of the ultraviolet is stopped by the ozone layer, in the stratosphere, 20 to 30 km up."
+          "notes": "Most of the ultraviolet is stopped by the ozone layer, in the stratosphere, 20 to 30 km up. The bit that gets through is what gives you sunburn."
         },
         {
           "id": "air",
@@ -223,52 +225,212 @@
           "atmosphere": {
             "light": true,
             "exaggerate": 10,
-            "angle": 42,
-            "span": 44
+            "angle": 40,
+            "span": 50
           },
-          "notes": "Visible light and radio waves come all the way down. That’s why we use radio and microwaves to communicate, and why our eyes evolved to see visible light: it’s what gets through."
+          "notes": "Visible light and radio come all the way down, and some infrared, through a few narrow windows. That’s why we use radio to talk to spacecraft, and why our eyes evolved to see visible light: it’s what gets through."
         },
         {
-          "point": "At about 250 km, the gas and the radiation are nothing like they are on the ground.",
-          "notes": "At around 250 km it’s a completely different operating regime, and you can’t just test something on the ground and assume it’ll work up there. Atomic oxygen eats away at surfaces and coatings. Charged particles build up charge on a spacecraft, and currents can flow between parts where you didn’t expect them."
+          "point": "By 250 km, the gas and radiation are nothing like the ground’s.",
+          "notes": "By around 250 km nothing is like the ground: atomic oxygen eats away at surfaces, and early Shuttle flights came back visibly eroded; charged particles build up charge on a spacecraft, and currents flow where you didn’t expect them."
         }
       ]
     },
     {
       "target": "Earth",
-      "title": "The magnetic field, dust and debris",
+      "title": "Space radiation",
       "view": {
-        "radii": 24,
-        "elevation": 30
+        "sun": 80,
+        "elevation": 14,
+        "radii": 11
       },
-      "heading": "The local space environment",
-      "notes": "As we saw at the start, the magnetic field matters too, and so does the solid stuff flying about up there.",
+      "orbits": "none",
+      "craft": "none",
+      "hide": [
+        "air"
+      ],
+      "heading": "Space radiation",
+      "notes": [
+        "[Over the flight] Above the air there’s radiation, and for that I want to show you an experiment I love; there’s a picture of it in my PhD thesis. A magnetised sphere, a little magnetic Earth, hangs in a big vacuum chamber. Fire charged particles in, and they gather into glowing bands round the sphere.",
+        "On the real Earth those bands are the Van Allen belts, found by James Van Allen’s Geiger counter on Explorer 1 in 1958: one of the first discoveries of the space age."
+      ],
       "builds": [
         {
-          "id": "field",
-          "title": "Earth’s magnetic field",
+          "id": "belts",
+          "title": "Earth’s radiation belts",
           "magnetosphere": {
             "boundary": false,
-            "aurora": false,
-            "wind": false
+            "wind": false,
+            "labels": [
+              "inner",
+              "outer",
+              "aurora"
+            ]
           },
-          "notes": "Earth’s field is roughly a bar magnet’s. Charged particles can’t cross field lines easily: they spiral along them. So the field decides where the particles go."
+          "notes": "Here’s the real thing: charged particles trapped by Earth’s magnetic field, roughly a bar magnet’s, tilted about ten degrees from the spin axis. The inner belt, in orange, about 1,000 to 6,000 km up, is mostly protons; the outer, in blue, about 13,000 to 60,000 km, mostly electrons."
         },
         {
-          "point": "The magnetic field has a strong effect on how charged particles move.",
-          "notes": "If you live in the south of England you’ll know the aurora has come much further south these last couple of years. That’s because the Sun has been at the maximum of its cycle. More on that when we get to solar physics."
+          "point": "Charged particles follow the field lines down to the poles: the aurora.",
+          "notes": "Charged particles can’t easily cross field lines: they spiral along them. Where the lines come down near the poles, particles stream into the upper atmosphere and make it glow: green from oxygen about 100 to 250 km up, red from oxygen higher still. That’s the aurora."
         },
         {
-          "point": "There is solid material too: interplanetary dust, and space debris.",
-          "notes": "There’s dust between the planets, which is a field of study in itself, and we’ll come back to it. Then there’s debris we’ve put up ourselves: dead satellites, rocket stages, fragments. Even a spatula: Piers Sellers let go of one on a spacewalk in 2006."
+          "id": "belts",
+          "title": "Inside the belts",
+          "magnetosphere": {
+            "boundary": false,
+            "wind": false,
+            "labels": [
+              "inner",
+              "outer",
+              "slot"
+            ],
+            "cutaway": true,
+            "particles": true
+          },
+          "notes": "Cut open, you can see the gap between them, the slot, and the particles themselves, spiralling round the field lines and bouncing between the poles: drawn far bigger, and slowed right down."
+        }
+      ]
+    },
+    {
+      "target": "Earth",
+      "title": "Where radiation bites: the South Atlantic Anomaly",
+      "view": {
+        "lat": -25,
+        "lon": -45,
+        "radii": 4.5
+      },
+      "orbits": "none",
+      "craft": "none",
+      "heading": "Space radiation",
+      "points": [
+        "Radiation damages the cameras and detectors we fly."
+      ],
+      "notes": "[Over the flight] Space radiation runs through a lot of this module, and it’s my own research: how radiation damages the cameras and detectors we fly. So it gets a special mention.",
+      "builds": [
+        {
+          "id": "saa",
+          "title": "The South Atlantic Anomaly",
+          "magnetosphere": {
+            "field": false,
+            "boundary": false,
+            "wind": false,
+            "aurora": false,
+            "belts": "inner",
+            "cutaway": true,
+            "saa": true,
+            "labels": [
+              "inner",
+              "saa"
+            ]
+          },
+          "notes": "And here’s where it bites. Earth’s magnetic field is tilted and a little off-centre, so over the South Atlantic the inner belt dips down to a few hundred kilometres. That’s the South Atlantic Anomaly, where satellites in low orbit, the ISS included, take much of their radiation dose. Hubble crosses it on seven to nine of its fifteen orbits a day, and mostly stops observing for the twenty minutes or so it’s inside."
+        }
+      ]
+    },
+    {
+      "target": "Earth",
+      "title": "Dust and debris",
+      "view": {
+        "radii": 4.2,
+        "elevation": 25
+      },
+      "orbits": "none",
+      "craft": [
+        "ISS"
+      ],
+      "heading": "The local space environment",
+      "notes": "[Over the flight] As well as the gas and the radiation, there’s solid stuff flying about up there.",
+      "builds": [
+        {
+          "point": "Solid material too: interplanetary dust, and space debris.",
+          "notes": "There’s dust between the planets, a field of study in itself, and debris we’ve put up ourselves."
         },
         {
-          "point": "In low Earth orbit, debris moves at about 7.8 km/s. Objects bigger than about 10 cm are tracked: tens of thousands of them.",
-          "notes": "[Fix from last year: about 5 miles a second, not 90; and tracked down to about 10 cm, not 2 cm.] That’s about five miles a second, ten times faster than a rifle bullet, so even a fleck of paint can chip a window. Anything bigger than about 10 cm in low orbit is tracked from the ground: around 40,000 objects [check: latest ESA count]. There are around a million more between 1 and 10 cm that we can’t track [check]."
+          "id": "debris",
+          "title": "Everything in the public catalogue: 35,034 objects (CelesTrak, Dec 2026)",
+          "debris": {},
+          "key": {
+            "title": "Each dot: one tracked object",
+            "swatches": [
+              [
+                "#7DFFD3",
+                "Working satellites"
+              ],
+              [
+                "#FFF488",
+                "Dead satellites"
+              ],
+              [
+                "#FFB4FF",
+                "Rocket bodies"
+              ],
+              [
+                "#FF7A52",
+                "Fragments"
+              ]
+            ],
+            "note": "Dots drawn tens of km wide, far bigger than the objects; where each is round its orbit is illustrative."
+          },
+          "notes": "This is everything in the public catalogue in December 2026, about 35,000 objects, each on its own orbit; where each is round its orbit is made up, and every dot is drawn millions of times bigger than the object. Most are below 2,000 km; the ring further out is geostationary orbit."
         },
         {
-          "point": "The danger is a cascade, Kessler syndrome: each collision makes more debris, and more collisions.",
-          "notes": "This is called Kessler syndrome. One collision makes thousands of fragments, which make more collisions, until some orbits are unusable. How we keep space clean, and get old spacecraft out of the way, is now one of the big topics at every space conference I go to."
+          "id": "debris",
+          "title": "Working satellites: about 17,600",
+          "debris": {
+            "kinds": [
+              "working"
+            ]
+          },
+          "key": {
+            "title": "Each dot: one tracked object",
+            "swatches": [
+              [
+                "#7DFFD3",
+                "Working satellites"
+              ]
+            ],
+            "note": "Dots drawn tens of km wide, far bigger than the objects; where each is round its orbit is illustrative."
+          },
+          "notes": "About half of them are working satellites, these green dots, and about two-thirds of those are SpaceX’s Starlinks, all launched since 2019."
+        },
+        {
+          "id": "debris",
+          "title": "The other half is junk: dead satellites, rocket bodies, fragments",
+          "debris": {
+            "kinds": [
+              "dead",
+              "rocket",
+              "debris",
+              "unknown"
+            ]
+          },
+          "key": {
+            "title": "Each dot: one tracked object",
+            "swatches": [
+              [
+                "#FFF488",
+                "Dead satellites"
+              ],
+              [
+                "#FFB4FF",
+                "Rocket bodies"
+              ],
+              [
+                "#FF7A52",
+                "Fragments"
+              ]
+            ],
+            "note": "Dots drawn tens of km wide, far bigger than the objects; where each is round its orbit is illustrative."
+          },
+          "notes": "Take the working satellites away and this is what’s left: about 2,900 dead satellites in yellow, 2,200 rocket bodies in pink, and 12,300 fragments in orange."
+        },
+        {
+          "point": "Debris in LEO moves at ~7.8 km/s. ~40,000 objects are tracked; ~1 million smaller ones aren’t.",
+          "notes": "[Last year: 5 miles a second, not 90; tracked to 10 cm, not 2.] That’s about five miles a second, ten times faster than a rifle bullet. About 40,000 objects are tracked, down to about 10 cm. ESA estimates over a million more between 1 and 10 cm: too small to track, but big enough to disable a satellite."
+        },
+        {
+          "point": "The danger is a cascade, Kessler syndrome: collisions make debris, debris makes collisions.",
+          "notes": "This is Kessler syndrome: one collision makes thousands of fragments, which make more collisions, until some orbits are unusable. In 2025 over 4,000 satellites went up, about ten a day, and keeping space clean has become a big topic at every space conference I go to."
         }
       ]
     },
@@ -276,135 +438,218 @@
       "target": "Earth",
       "title": "Reaching the space environment",
       "view": {
-        "lat": 32,
-        "lon": -96,
-        "radii": 2.4
+        "lat": -72,
+        "lon": 167,
+        "radii": 2.3,
+        "shift": [
+          -0.05,
+          0
+        ]
       },
+      "orbits": "none",
+      "craft": "none",
       "heading": "Reaching the space environment",
-      "notes": "So how do we get up there? The earliest way was buoyancy: balloons. Bristol is one of the places with a long history of atmospheric studies by balloon, and there’s a big hobbyist scene too.",
+      "notes": "[Over the flight] So how do we get up there? The earliest way was buoyancy: balloons. In 1912 Victor Hess took a balloon up to about 5 km and found the radiation got stronger, not weaker, as he climbed: he’d discovered cosmic rays, and won a Nobel Prize for it.",
       "builds": [
         {
           "point": "Buoyancy can take balloons to about 30 to 40 km.",
-          "notes": "Above that you run into trouble. The gas you filled the balloon with at the ground swells enormously as the pressure drops, so the balloon has to be huge and very thin. A big scientific balloon can be over 100 metres across at float."
+          "notes": "Above that the gas swells too much as the pressure drops: NASA’s biggest balloons are the size of a football stadium when full, made of plastic as thin as a sandwich bag."
         },
         {
           "callout": {
             "at": {
-              "lat": 31.8,
-              "lon": -95.7,
-              "alt_km": 30
+              "lat": -77.85,
+              "lon": 166.67,
+              "alt_km": 35
             },
             "image": "/presentations/s818/balloon.jpg",
-            "caption": "A scientific balloon, about 30 km up.",
-            "credit": "Placeholder · NASA"
+            "caption": "A NASA scientific balloon rising over Antarctica. At float, up to 40 km up, the biggest swell to the size of a football stadium.",
+            "credit": "NASA"
           },
-          "notes": "At 30 km you’re above 99% of the atmosphere, so balloons are still used for astronomy and for testing instruments, for days or even weeks at a time, at a fraction of the cost of a rocket."
+          "notes": "This is McMurdo, in Antarctica, where NASA launches long-duration balloons in the southern summer: the winds carry them round the pole for weeks. At 30 to 40 km you’re above 99% of the atmosphere, so balloons are still used for astronomy and for testing instruments, at a fraction of the cost of a rocket."
         }
       ]
     },
     {
       "target": "OGRE",
       "title": "Sounding rockets: several hundred km, sub-orbital",
+      "orbits": "target",
+      "craft": "target",
       "heading": "Reaching the space environment",
       "points": [
         "Sounding rockets reach several hundred km, but are sub-orbital."
       ],
-      "notes": "Next up, sounding rockets. They go straight up and come straight back down, so they never reach orbit. Many are adapted from military rockets. They reach several hundred kilometres, which gets you above the atmosphere for a few minutes.",
+      "notes": "[Over the flight] Next, sounding rockets. They go straight up and come straight back down, so they never reach orbit. Many are adapted from military rockets. They reach several hundred kilometres, which gets you above the atmosphere for a few minutes.",
       "builds": [
         {
           "callout": {
             "at": "OGRE",
             "image": "/images/ogre_science.png",
-            "caption": "Our Centre for Electronic Imaging (CEI) characterises and optimises the four EM-CCD sensors in OGRE’s X-ray camera, built by the UK company XCAM to survive the violent vibrations of launch.",
-            "credit": "OGRE · OU involvement"
+            "caption": "A diagram of the four detectors in OGRE’s X-ray camera, built by the UK company XCAM. Our CEI characterises and optimises them.",
+            "credit": "OGRE · OU involvement · Picture: The Open University"
           },
-          "notes": "We work with Penn State University on OGRE, which looks at X-rays from hot gas in space. We supply the camera. You get about five or six minutes of science above the atmosphere, then the payload comes down on a parachute and is recovered, so it can fly again."
+          "notes": "We work with Penn State University on OGRE, which will take X-ray spectra of a nearby star, Capella. You get about five minutes of science above the atmosphere on a Black Brant rocket, then the payload comes down on a parachute and is recovered, so it can fly again. [Picture credit to confirm.]"
         }
       ]
     },
     {
       "target": "ISS",
       "title": "Low Earth orbit",
+      "orbits": "target",
       "heading": "Reaching the space environment",
       "points": [
         "Larger rockets are needed to reach low Earth orbit (LEO)."
       ],
       "notes": [
-        "To stay up you need to go sideways fast enough to keep falling round the Earth. That takes a much bigger rocket. The ISS is about 400 km up, going round every 90 minutes or so at about 7.7 km/s.",
-        "People often ask how LEO and GEO differ. Geostationary orbit is 35,786 km above the equator, where one orbit takes one sidereal day, so a satellite there stays over the same spot. Low Earth orbit is anything up to about 2,000 km."
+        "[Over the flight] To stay up you need to go sideways fast enough to keep falling round the Earth, and that takes a much bigger rocket. The ISS is about 400 km up, going round every 92 minutes at about 7.7 km/s: the square root of GM over r, if you want to check it. People have lived on board continuously since November 2000.",
+        "Low orbit is anything up to about 2,000 km. Geostationary orbit, 35,786 km above the equator, takes exactly as long as the Earth takes to turn, so a satellite there stays over one spot: that’s where your satellite dish points."
       ],
       "builds": [
         {
+          "id": "iss",
           "callout": {
             "at": "ISS",
             "image": "/images/ISS_science.webp",
             "caption": "Our scientists took part in BIOMEX, a DLR-led experiment outside the ISS that exposed bacteria, algae, lichens and fungi to the vacuum, UV radiation and temperature extremes of space for about 18 months.",
             "credit": "ISS · OU involvement"
           },
-          "notes": "The ISS is a laboratory as well as a home. Our scientists had living things on the outside of it for about 18 months, to see what survives the vacuum and the ultraviolet."
+          "notes": "Our scientists had living things on the outside of the station for about 18 months, to see what survives the vacuum and the ultraviolet, and they came home with Tim Peake in June 2016. [Picture credit to confirm.]"
+        },
+        {
+          "point": "Old space, new space: commercial launchers cut the price of a kilogram to orbit twentyfold.",
+          "notes": "Which brings up something that’s changed hugely since I started: old space and new space. It used to be government agencies and a few big contractors, building one-off rockets."
+        },
+        {
+          "id": "iss",
+          "callout": {
+            "at": "ISS",
+            "image": "/presentations/s818/falcon9-launch-landing.jpg",
+            "caption": "One long exposure, 18 July 2016: a Falcon 9 sends a Dragon cargo ship up to the ISS (left), and its first stage flies back down to land (right).",
+            "credit": "SpaceX (CC0)"
+          },
+          "notes": "New space is companies flying the same booster again and again: one Falcon 9 booster had flown 37 times by August 2026. That’s what made the Starlink constellation affordable."
+        },
+        {
+          "id": "iss",
+          "callout": {
+            "at": "ISS",
+            "image": "/presentations/s818/launch-cost.png",
+            "caption": "What a kilogram to low Earth orbit cost, in 2018 dollars: about $61,700 on the Shuttle; $2,700 was Falcon 9’s advertised price. Starship’s $100 to 200 is SpaceX’s target.",
+            "credit": "Chart from figures in H. W. Jones, NASA Ames (ICES-2018-81)",
+            "width": 620
+          },
+          "notes": "On NASA figures, allowing for inflation, a kilogram to low orbit cost about 62,000 dollars on the Space Shuttle, against an advertised 2,700 on a Falcon 9: over twenty times less. The paper puts that down to commercial development and competition, not reuse: the Shuttle was reusable, and very expensive. Reuse could cut the price again."
         }
       ]
     },
     {
-      "target": "Earth-Sun L2",
+      "target": "Earth",
       "title": "Beyond LEO: GEO, the Moon, L1 and L2",
+      "view": {
+        "sun": 90,
+        "elevation": 24,
+        "radii": 40
+      },
+      "flight": {
+        "seconds": 9
+      },
       "heading": "Reaching the space environment",
       "points": [
-        "More propulsion takes craft beyond LEO: to geostationary orbit, the Moon, L1 and L2."
+        "More propulsion takes craft beyond LEO: GEO, the Moon, L1 and L2."
       ],
-      "notes": "To go further you need a bigger launcher, an Ariane, say, or a Falcon 9. L1 and L2 are the points about 1.5 million km from Earth, towards the Sun and away from it, where a spacecraft keeps pace with the Earth round the Sun. L1 is good for watching the Sun. L2 is ideal for telescopes: the Sun, Earth and Moon are all on one side, so you can shade them. JWST, Gaia and Euclid have all gone there."
+      "notes": "[Over the flight] To go further you need more energy. L1 and L2 are the points about 1.5 million km from Earth, towards the Sun and away from it, where a spacecraft keeps pace with the Earth round the Sun. You can check the distance: Earth is three millionths of the Sun’s mass; divide by three, take the cube root, and you get a hundredth of the way to the Sun.",
+      "builds": [
+        {
+          "id": "l1",
+          "callout": {
+            "at": "Earth-Sun L1",
+            "title": "L1: towards the Sun",
+            "caption": "About 1.5 million km sunward: watching the Sun, and the solar wind before it reaches us.",
+            "side": "left"
+          },
+          "notes": "L1 is good for watching the Sun and the solar wind before it reaches us."
+        },
+        {
+          "id": "l2",
+          "callout": {
+            "at": "Earth-Sun L2",
+            "title": "L2: away from the Sun",
+            "caption": "About 1.5 million km out: the Sun, Earth and Moon all on one side, easy to shade. JWST, Gaia and Euclid.",
+            "side": "right"
+          },
+          "notes": "L2 is ideal for telescopes: the Sun, Earth and Moon are all on one side, so you can shade them."
+        }
+      ]
     },
     {
       "target": "JUICE",
       "title": "Swing-bys to the outer planets",
       "date": "2024-06-01T00:00:00Z",
       "view": {
-        "radii": 4000,
-        "elevation": 60
+        "radii": 2600,
+        "elevation": 52
       },
+      "flight": {
+        "seconds": 10
+      },
+      "orbits": [
+        "JUICE",
+        "Venus",
+        "Earth",
+        "Jupiter"
+      ],
+      "craft": [
+        "JUICE"
+      ],
       "heading": "Reaching the space environment",
       "points": [
         "Gravity assists (swing-bys) make interplanetary journeys possible."
       ],
-      "notes": [
-        "To get to the outer planets we use swing-bys, or gravity assists. Laura covers these properly in her orbital mechanics tutorial. You fly close past a planet and steal a little of its orbital energy. The spacecraft speeds up, and the planet slows down by an immeasurably small amount."
-      ],
+      "notes": "[Over the flight] To get to the outer planets we use swing-bys, or gravity assists. You fly close past a planet and borrow a little of its orbital energy: the spacecraft speeds up, and the planet slows down by an immeasurably small amount.",
       "builds": [
         {
-          "title": "JUICE’s cruise: a week a second",
+          "title": "JUICE’s cruise: a month a second",
           "time": {
-            "rate": 604800
+            "rate": 2629800
           },
-          "notes": "Here’s JUICE, going a week a second. It doesn’t head straight out: it loops round the inner Solar System first, picking up speed at each flyby."
-        },
-        {
-          "point": "JUICE: flybys of the Moon and Earth (2024), Venus (2025), and Earth (2026 and 2029), reaching Jupiter in July 2031.",
-          "notes": "[Fix from last year: not six flybys.] There are four planetary flybys, and the first is a double: past the Moon and then the Earth a day later, in August 2024. That was the first lunar-Earth flyby ever done. Then Venus in August 2025, Earth again in September 2026 [check that it went to plan], and Earth once more in January 2029."
+          "notes": "Here’s JUICE, going a month a second. It doesn’t head straight out: it loops round the inner Solar System first, picking up speed at each flyby."
         },
         {
           "callout": {
             "at": "JUICE",
             "image": "/images/juice_science.jpg",
-            "caption": "Working with Teledyne e2v, our Centre for Electronic Imaging (CEI) helped develop and characterise the CIS115 sensor at the heart of the JANUS camera, testing it against the radiation, vibration and temperature extremes of the journey to Jupiter.",
-            "credit": "JUICE · OU involvement"
+            "caption": "Europa, one of JUICE’s targets, from Galileo pictures taken in 1995 and 1998. Our CEI helped develop and test the sensor in JUICE’s JANUS camera.",
+            "credit": "JUICE · OU involvement · Picture: NASA/JPL-Caltech/SETI Institute (PIA19048)"
           },
-          "notes": "JUICE launched on an Ariane 5 on 14 April 2023. The day before, the launch was called off because of the risk of lightning. It had an instantaneous launch window: one moment that day, or not at all. We had lots of media asking why it couldn’t just go a few minutes later."
+          "notes": "JUICE launched on one of the last Ariane 5s, on 14 April 2023, a day late: the first try was called off for lightning, and it had an instantaneous launch window, one moment that day or not at all. We had lots of media asking why it couldn’t just go a few minutes later. And at the Earth flyby in September 2026, JANUS, the camera with the sensor we helped develop, took 740 pictures of the Earth and the Moon."
+        },
+        {
+          "point": "JUICE: Moon and Earth 2024, Venus 2025, Earth 2026 and 2029; Jupiter in July 2031.",
+          "notes": "[Last year: not six flybys.] There are four planetary flybys, and the first was a double: past the Moon and then the Earth a day later, in August 2024. Then Venus in August 2025, Earth in September 2026, just 8,640 km over the Indian Ocean, and Earth once more in January 2029."
         }
       ]
     },
     {
       "target": "JWST",
       "title": "Spacecraft: payload and systems",
+      "date": "2027-01-06T11:00:00Z",
       "time_rate": 1,
+      "clock": false,
+      "view": {
+        "sun": -150,
+        "elevation": 30
+      },
+      "orbits": "target",
+      "craft": "target",
       "heading": "Spacecraft",
-      "notes": "As scientists we tend to think of a spacecraft as the camera, the thing that takes the measurement. But there’s a lot more to it. Here’s JWST.",
+      "notes": "[Over the flight] As scientists we tend to think of a spacecraft as the camera, the thing that takes the measurement. But there’s a lot more to it. Here’s JWST, launched on Christmas Day 2021.",
       "builds": [
         {
           "point": "Payload: the science instruments (cameras, telescopes, particle detectors…).",
-          "notes": "The payload is what does the science. A planetary mission like JUICE carries a suite of instruments designed together: cameras for the surface, magnetometers, spectrometers, radar. Together they give a fuller picture of whether Jupiter’s moons could be habitable."
+          "notes": "The payload is what does the science: cameras, spectrometers, magnetometers, often a whole suite designed to work together."
         },
         {
-          "id": "mirror",
+          "id": "jwst",
           "callout": {
             "at": {
               "part": [
@@ -413,26 +658,29 @@
                 0.077
               ]
             },
-            "image": "/images/jwst_science.jpeg",
-            "caption": "The primary mirror: 18 gold-coated beryllium segments, 6.5 m across.",
-            "credit": "NASA/ESA/CSA"
+            "image": "/presentations/s818/jwst-mirror.jpg",
+            "caption": "The primary mirror: 18 gold-coated beryllium segments, 6.5 m across, unfolded at NASA Goddard in 2017.",
+            "credit": "NASA/Chris Gunn"
           },
           "notes": "JWST’s payload starts with this mirror, 6.5 m across, folded up to fit in the rocket and unfolded in space. The gold reflects infrared well."
         },
         {
           "hide": [
-            "mirror"
-          ]
+            "jwst"
+          ],
+          "point": "Systems: power, thermal, attitude and orbit control, data, comms, structure.",
+          "notes": "Each of these is designed round what the scientists want: the communications round the data they’ll send home, attitude control round how precisely they need to point."
         },
         {
-          "point": "Systems: power, thermal control, attitude and orbit control, data handling, communications, control, structure.",
-          "notes": "Each of these is designed round what the scientists want. The communications have to cope with the data they want to send home. Attitude control depends on how precisely they need to point."
+          "point": "Far from home, spacecraft must look after themselves: autonomy.",
+          "notes": "And more and more, spacecraft have to decide for themselves. A radio signal takes up to 22 minutes to reach Mars, and about 40 to Jupiter, so you can’t joystick anything: if something goes wrong, the spacecraft has to make itself safe and wait for help."
         },
         {
-          "point": "In space, heat moves only by radiation: in sunlight you might be +100 °C, in shade −100 °C.",
-          "notes": "An astronaut on a spacewalk might be at about 100 °C on the sunny side and minus 100 on the other. There’s no air, so no conduction or convection to even it out. Heat only leaves by radiating away."
+          "point": "To space, heat leaves only by radiation: +100 °C in sunlight, −100 °C in shade.",
+          "notes": "On a spacewalk, an astronaut’s sunny side might be at 100 °C and the other at minus 100: there’s no air to even it out. Inside a spacecraft, heat is conducted to radiators, and from there it can only radiate away."
         },
         {
+          "id": "jwst",
           "callout": {
             "at": {
               "part": [
@@ -442,10 +690,10 @@
               ]
             },
             "image": "/presentations/s818/sunshield.jpg",
-            "caption": "Thermal control: the sunshield’s hot side is about 85 °C; the telescope behind it stays near 40 K.",
-            "credit": "Placeholder · NASA"
+            "caption": "Thermal control: the sunshield’s five layers, the size of a tennis court. The hot side reaches about 85 °C; the telescope behind stays near 40 K.",
+            "credit": "NASA/Chris Gunn (test unit)"
           },
-          "notes": "Cameras are very sensitive to temperature, so thermal control matters. JWST’s sunshield is five layers, the size of a tennis court. The side facing the Sun is about 85 °C; the telescope behind it sits at about 40 K, minus 233 °C, cold enough to see in the infrared."
+          "notes": "Cameras are very sensitive to temperature. JWST’s sunshield is five layers of Kapton, the size of a tennis court: the side facing the Sun gets to about 85 °C, while the telescope behind it sits at about 40 K, minus 233 °C, cold enough to see in the infrared."
         }
       ]
     },
@@ -456,16 +704,128 @@
         "radii": 110,
         "elevation": 40
       },
+      "orbits": "planets",
+      "flight": {
+        "seconds": 9
+      },
       "heading": "Fields within space science",
       "points": [
-        "Studying the near-space environment: space plasma physics, solar physics, planetary sciences",
-        "Looking down: Earth-observation science",
+        "The near-space environment: the Sun, space plasma, the planets",
+        "Looking down: Earth observation",
         "Looking out: space-based astronomy",
         "Working in space: space technology, human spaceflight"
       ],
-      "notes": [
-        "Every year I get a bit confused by my own diagram here, so here’s how I think of it.",
-        "First, studying the near-space environment itself: the plasma around us, the Sun, and the planets, the things we can reach. Then observing from it: your instruments are in space but looking at things further away. Look down and that’s Earth observation; look out and it’s astronomy. And then there’s working in space: all the technology, for the instruments and for keeping them going, and for keeping humans alive up there."
+      "notes": "[Over the flight] Here’s how I think of the fields. First, studying the near-space environment itself: the Sun, the plasma around us, and the planets, the things we can reach. Then observing from space: look down and that’s Earth observation; look out and it’s astronomy. And then working in space: the technology for the instruments, for keeping them going, and for keeping people alive up there."
+    },
+    {
+      "target": "Sun",
+      "title": "Solar physics",
+      "date": "2027-01-06T11:00:00Z",
+      "view": {
+        "lat": 12,
+        "lon": -40,
+        "radii": 2.3
+      },
+      "time_rate": 1,
+      "clock": false,
+      "orbits": "none",
+      "craft": "none",
+      "flight": {
+        "seconds": 9
+      },
+      "heading": "Solar physics",
+      "notes": "[Over the flight] On to the Sun itself. It holds 99.8% of the mass of the Solar System, and studying it helps us understand every other star.",
+      "builds": [
+        {
+          "point": "The Sun is the only star we can study close up.",
+          "notes": "Every other star is a point of light. The Sun we can image in detail, sample its wind directly, and watch change from day to day."
+        },
+        {
+          "point": "Sunspots: strong fields hold back the heat. Cooler (3,500–4,500 K vs 5,800 K), dark only by contrast.",
+          "notes": "[Last year: cooler, not hotter.] Sunspots are cooler than the rest of the surface: concentrated magnetic fields stop hot gas welling up from below. On their own they’d still glow brightly; it’s only next to the rest of the surface that they look black."
+        },
+        {
+          "callout": {
+            "at": {
+              "lat": 18,
+              "lon": -40
+            },
+            "image": "/presentations/s818/sdo.jpg",
+            "caption": "The Sun in extreme ultraviolet: hot plasma held up in loops by the magnetic field above active regions.",
+            "credit": "NASA/SDO/AIA"
+          },
+          "notes": "But look above a sunspot in X-rays or extreme ultraviolet and it’s where all the action is: bright loops of hot plasma held up by the magnetic field."
+        },
+        {
+          "point": "Total output is steady; X-rays, UV and radio vary strongly.",
+          "notes": "Its total output barely changes, by about a tenth of a percent over a cycle. In visible light it’s very steady. In X-rays it’s anything but, with bursts we want to watch and protect against."
+        }
+      ]
+    },
+    {
+      "target": "Sun",
+      "title": "The solar cycle",
+      "view": {
+        "lat": 20,
+        "lon": 0
+      },
+      "time_rate": 1,
+      "clock": false,
+      "orbits": "none",
+      "craft": "none",
+      "heading": "Solar physics: the solar cycle",
+      "notes": "[Over the flight] And the Sun changes, in a cycle.",
+      "builds": [
+        {
+          "id": "cycle",
+          "title": "The Sun’s magnetic field, 1976 to 2025 (model)",
+          "key": {
+            "title": "Magnetic field at the surface (model)",
+            "swatches": [
+              [
+                "#E0BC2C",
+                "Pointing out of the Sun"
+              ],
+              [
+                "#3D8FFF",
+                "Pointing into the Sun"
+              ],
+              [
+                "#626262",
+                "Weak or none"
+              ]
+            ]
+          },
+          "sun_cycle": {
+            "from": 1976,
+            "to": 2025,
+            "seconds": 30,
+            "look": "magnetogram",
+            "gain": 1.6,
+            "guides": true,
+            "chart": {
+              "image": "/presentations/s818/sunspots-silso.png",
+              "years": [
+                1970,
+                2030
+              ],
+              "plot": [
+                0,
+                1
+              ],
+              "caption": "Monthly and smoothed sunspot number. SILSO, Royal Observatory of Belgium, Brussels (CC BY-NC 4.0)"
+            }
+          },
+          "notes": "[Last year: not half the Sun in 1960.] People have counted sunspots through telescopes since about 1610, and the count is a good measure of the Sun’s activity: that’s the record, top left, the year running along it. Even at the biggest maximum on record, in 1958, spots covered well under one percent of the disc."
+        },
+        {
+          "point": "An 11-year activity cycle: in fact a 22-year cycle of the global field.",
+          "notes": "Watch the colours: they’re a model of the Sun’s field, yellow pointing out and blue pointing in. Each 11-year cycle the field flips over, so it takes 22 years to get back where it started: the Hale cycle. Activity follows the field’s strength, not its direction, which is why you usually hear 11 years."
+        },
+        {
+          "point": "Cycle 25 peaked in October 2024, stronger than forecast.",
+          "notes": "Cycle 25 peaked in October 2024. It was forecast to be weak like the one before, a sunspot number, averaged over a year, of about 115; it reached about 161, which is why there were so many aurorae. After a peak, activity falls away for several years."
+        }
       ]
     },
     {
@@ -474,11 +834,14 @@
       "date": "2003-10-28T09:00:00Z",
       "time_rate": 0,
       "view": {
-        "radii": 24,
-        "elevation": 30
+        "sun": 110,
+        "elevation": 16,
+        "radii": 12
       },
+      "orbits": "none",
+      "craft": "none",
       "heading": "Space plasma physics",
-      "notes": "Space plasma physics. Most of the environment round us in space is plasma, gas so energetic that it’s split into ions and electrons. I’ll tell this part through one event: the Halloween storms of 2003. We’re at the morning of 28 October 2003.",
+      "notes": "[Over the flight] Space plasma physics. Most of the visible matter in the Universe is plasma: gas so energetic that it’s split into ions and electrons. I’ll tell this part through one event: the Halloween storms of 2003. We’re at the morning of 28 October 2003.",
       "builds": [
         {
           "id": "magnetosphere",
@@ -495,45 +858,97 @@
         {
           "point": "Earth’s magnetic field shapes the near-space environment: the magnetosphere.",
           "notes": "The magnetosphere is the region where Earth’s field, not the Sun’s, decides where charged particles go."
-        },
+        }
+      ]
+    },
+    {
+      "target": "Earth",
+      "title": "The solar wind",
+      "view": {
+        "sun": 90,
+        "elevation": 22,
+        "radii": 26,
+        "shift": [
+          -0.04,
+          -0.05
+        ]
+      },
+      "orbits": "none",
+      "craft": [
+        "SMILE"
+      ],
+      "heading": "Space plasma physics",
+      "notes": "[Over the flight] Pulling back, here’s what the Sun does to it.",
+      "builds": [
         {
           "id": "magnetosphere",
           "persist": true,
           "title": "The solar wind",
           "magnetosphere": {
             "belts": false,
-            "aurora": false
+            "aurora": false,
+            "labels": [
+              "magnetopause",
+              "shock",
+              "wind",
+              "tail"
+            ]
           },
-          "notes": "Now the solar wind. It squashes the field on the day side to about ten Earth radii, and stretches it out into a long tail on the night side. Satellites in that tail are sheltered, in a sense, in Earth’s shadow."
+          "notes": "The solar wind squashes the field on the day side back to the magnetopause, about ten Earth radii out, where the wind’s pressure balances the field’s: set B squared over two mu-nought equal to rho v squared and you get about ten. Further out is the bow shock, where the wind slows suddenly, like the bow wave of a boat. And on the night side the field is stretched into a long tail."
         },
         {
-          "point": "The corona, at 1 to 2 million K, is too hot for the Sun’s gravity to hold: it streams away as the solar wind, at 400 to 800 km/s.",
-          "notes": "[Fix from last year: it isn’t leftovers from the Sun burning its fuel.] The Sun’s outer atmosphere, the corona, is at one to two million degrees, far too hot for gravity to hold it. So it flows out in all directions, all the time, and as it’s charged, it carries the Sun’s magnetic field out with it."
+          "point": "The corona, at 1 to 2 million K, escapes as the solar wind, at 400 to 800 km/s.",
+          "notes": "[Last year: it isn’t leftovers from the Sun burning its fuel.] The Sun’s outer atmosphere, the corona, is at one to two million degrees, far too hot for gravity to hold it; why it’s so much hotter than the surface below is still an open question. So it flows out all the time, about a million tonnes a second, carrying the Sun’s magnetic field with it."
         },
         {
           "callout": {
             "at": "SMILE",
             "image": "/images/smile_science.jpg",
-            "caption": "Our Centre for Electronic Imaging (CEI) developed and tested the twin CCD370 detectors (4,510 × 4,510 pixels, derived from the CCD270s developed for PLATO) at the heart of SMILE’s Soft X-ray Imager.",
-            "credit": "SMILE · OU involvement"
+            "caption": "A simulation of what SMILE’s X-ray camera should see: the glow where the solar wind meets Earth’s field. Our CEI developed and tested its detectors.",
+            "credit": "SMILE · OU involvement · Simulation",
+            "side": "right",
+            "compact": true
           },
-          "notes": "SMILE launched in May 2026, to watch this from outside for the first time: X-ray images of where the solar wind meets the magnetosphere. Our CEI built and tested its X-ray detectors."
+          "notes": "SMILE, a European and Chinese mission, launched on 19 May 2026 to watch this from outside for the first time, in X-rays; this is a simulation of what it should see. Its X-ray camera’s detectors were developed and tested here, in our CEI. [Picture credit to confirm.]"
         }
       ]
     },
     {
-      "target": "Sun",
-      "title": "28 October 2003: a coronal mass ejection",
+      "target": "Earth",
+      "title": "28 October 2003: a flare and a coronal mass ejection",
+      "date": "2003-10-28T11:10:00Z",
+      "time_rate": 0,
       "view": {
-        "radii": 70,
-        "elevation": 70
+        "sun": 90,
+        "elevation": 26,
+        "radii": 110,
+        "shift": [
+          0.22,
+          0
+        ]
       },
+      "orbits": "none",
+      "craft": "none",
       "heading": "Space plasma physics",
       "points": [
-        "Solar flares and coronal mass ejections send denser, faster plasma out into space."
+        "Flares and coronal mass ejections send denser, faster plasma into space."
       ],
-      "notes": "Because the Sun is such a dynamic ball of plasma, every so often there’s a violent event. At 11:10 on 28 October 2003 there was a huge flare, one of the biggest ever measured, and with it a coronal mass ejection: about a billion tonnes of plasma thrown out into space.",
+      "notes": "[Over the flight] Because the Sun is such a dynamic ball of plasma, every so often there’s a violent event. Here are the Sun, on the left, and the Earth on 28 October 2003.",
       "builds": [
+        {
+          "id": "x17",
+          "title": "11:10 UTC: an X17 flare",
+          "flare": {
+            "body": "Sun",
+            "lat": -16,
+            "lon": -8,
+            "lon_from": "Earth",
+            "seconds": 6,
+            "label": "X17 flare",
+            "hold": 0.4
+          },
+          "notes": "At 11:10 there was a huge flare, from a group of sunspots near the middle of the disc, facing us. Flares are graded by their X-rays, each letter, B, C, M and X, ten times the last: this was an X17, seventeen times the bottom of the X class, one of the biggest ever measured."
+        },
         {
           "id": "cme",
           "persist": true,
@@ -544,11 +959,23 @@
             "width_deg": 80,
             "toward": "Earth"
           },
-          "notes": "This one left at about 2,100 km/s, aimed almost straight at us. If one of these hits electronics that aren’t built for it, it can charge things up and fry them."
+          "notes": "With it came a coronal mass ejection, this pale front: something like a billion tonnes of plasma, leaving at over 2,000 km/s, aimed almost straight at us. The shock ahead of it speeds up protons, and those are what hurt electronics: one proton can flip a bit in a memory chip, and over time they damage the silicon itself. That’s my field."
         },
         {
-          "point": "Warning: a flare’s light arrives in 8 min 20 s; energetic protons in tens of minutes; a CME in one to three days.",
-          "notes": "[Fix from last year: the times were muddled.] The flash of the flare reaches us in 8 minutes 20 seconds, at the speed of light, and by then it’s too late to do anything about it. The fastest particles follow in tens of minutes. The CME itself takes one to three days, which is the warning we get to switch things off or put satellites into safe mode."
+          "point": "Warning: flare light in about 8 min; protons in tens of minutes; a CME in 1 to 3 days.",
+          "notes": "[Last year: the times were muddled.] The flare’s light reaches us in about eight minutes, too late to do anything about it; the fastest particles follow in tens of minutes; the CME itself takes one to three days, which is the warning we get to put satellites into safe mode."
+        },
+        {
+          "id": "light",
+          "signal": {
+            "from": "Sun",
+            "to": "Earth",
+            "seconds": 5,
+            "repeat": false,
+            "title": "Its light reaches Earth in",
+            "colour": "#FFF488"
+          },
+          "notes": "That morning it was 8 minutes 15 seconds: in October we’re a little nearer the Sun than average."
         },
         {
           "title": "An hour a second",
@@ -562,31 +989,42 @@
     {
       "target": "Earth",
       "title": "The storm reaches Earth",
-      "time_rate": 3600,
+      "date": "2003-10-29T06:30:00Z",
+      "time_rate": 300,
       "view": {
-        "radii": 24,
-        "elevation": 30
+        "sun": 80,
+        "elevation": 18,
+        "radii": 22
       },
+      "orbits": "none",
+      "craft": "none",
       "heading": "Space plasma physics",
       "points": [
-        "The field is fairly steady, but the plasma flow is highly variable: the magnetosphere is dynamic."
+        "The field is steady, but the plasma flow is highly variable."
       ],
-      "notes": "Earth’s magnetic field is fairly stable over thousands of years, but the solar wind is anything but. Here it arrives, early on 29 October.",
+      "notes": "[Over the flight] Earth’s magnetic field is steady from day to day, but the solar wind is anything but. Here it arrives, early on 29 October.",
       "builds": [
         {
           "id": "magnetosphere",
           "persist": true,
           "title": "Belts and aurora",
-          "magnetosphere": {},
+          "magnetosphere": {
+            "cutaway": true,
+            "labels": [
+              "outer",
+              "aurora",
+              "magnetopause"
+            ]
+          },
           "notes": "Watch the boundary get pushed in towards the Earth, the outer belt brighten, and the aurora spread towards the equator."
         },
         {
-          "point": "The magnetotail stretches hundreds of Earth radii downwind, well past the Moon’s orbit.",
-          "notes": "People ask whether the tail reaches the Moon. It does: the Moon is only 60 Earth radii away, and the tail goes on for hundreds. Around every full Moon, the Moon passes through it."
+          "point": "The magnetotail stretches hundreds of Earth radii, well past the Moon.",
+          "notes": "Does the tail reach the Moon? It does: the Moon is only 60 Earth radii away, and the tail goes on for hundreds. For a few days round every full Moon, the Moon passes through it. And the tail isn’t a shelter: storms there inject hot plasma that charges up satellites on Earth’s night side."
         },
         {
-          "point": "Geomagnetic storms bring aurorae, disrupt satellite and aircraft communications, and surge power lines.",
-          "notes": "In 2003 a power cut hit Malmö in Sweden, flights were rerouted away from the poles, and a radiation instrument on NASA’s Mars Odyssey was knocked out for good. Dozens of satellites had problems."
+          "point": "Storms disrupt satellites, radio and power grids.",
+          "notes": "In 2003 a power cut hit Malmö in Sweden, flights were rerouted away from the poles, and a radiation instrument on NASA’s Mars Odyssey, called MARIE, was knocked out for good. Dozens of satellites had problems."
         }
       ]
     },
@@ -599,100 +1037,17 @@
         "lon": -95,
         "radii": 2.6
       },
+      "orbits": "none",
+      "craft": "none",
       "heading": "Space weather",
       "points": [
-        "Space weather is important to monitor: in-situ measurements of magnetic fields and particle fluxes."
+        "Space weather is monitored: fields and particles, measured upstream at L1."
       ],
-      "notes": "This is space weather, and we monitor it the way we monitor the weather, with spacecraft measuring the field and the particles upstream at L1, and watching the Sun. Here’s the aurora over North America that night.",
+      "notes": "[Over the flight] This is space weather, and we monitor it the way we monitor the weather: spacecraft at L1 measure the field and the particles upstream, about an hour ahead of the Earth, and others watch the Sun. Here’s the aurora over North America that night.",
       "builds": [
         {
-          "point": "Halloween 2003, and May 2024: aurorae seen far to the south, across the UK.",
-          "notes": "In 2003 the aurora was seen as far south as Texas. More recently, in May 2024, it was seen right across the UK, in the strongest storm since 2003. Lots of you will have seen photos of it, or the real thing."
-        },
-        {
-          "hide": [
-            "magnetosphere",
-            "cme"
-          ],
-          "title": "Back to quiet",
-          "notes": "And then it dies away over a day or so, and it’s quiet again."
-        }
-      ]
-    },
-    {
-      "target": "Sun",
-      "title": "Solar physics",
-      "view": {
-        "lat": 0,
-        "lon": 0
-      },
-      "time_rate": 1,
-      "heading": "Solar physics",
-      "notes": "On to the Sun itself. It’s a massive, strange object, and studying it helps us understand other stars and processes elsewhere in the Universe.",
-      "builds": [
-        {
-          "point": "The Sun is the only star we can study close up.",
-          "notes": "Every other star is a point of light. The Sun we can image in detail, sample its wind directly, and watch it change from day to day."
-        },
-        {
-          "point": "Sunspots: strong magnetic fields hold back the heat, so they are cooler, about 3,500 to 4,500 K against 5,800 K. They look dark only by contrast.",
-          "notes": "[Fix from last year: cooler, not hotter.] Sunspots are cooler than the rest of the surface, not hotter. Concentrated magnetic fields stop hot gas welling up from below. They’d still glow brightly on their own; it’s only next to the rest of the surface that they look black."
-        },
-        {
-          "callout": {
-            "at": {
-              "lat": 18,
-              "lon": 10
-            },
-            "image": "/presentations/s818/sdo.jpg",
-            "caption": "The Sun in extreme ultraviolet.",
-            "credit": "Placeholder · NASA (SDO)"
-          },
-          "notes": "But look above a sunspot in X-rays or extreme ultraviolet and it’s where all the action is: bright loops of hot plasma held up by the magnetic field."
-        },
-        {
-          "point": "Its overall output is steady, but in X-rays, UV and radio it is highly variable: magnetic activity in the photosphere.",
-          "notes": "Its total output barely changes, by about a tenth of a percent over a cycle. In visible light it’s very steady. In X-rays it’s anything but, with bursts we want to watch and protect against. The Sun isn’t about to turn into a red giant: that’s about five billion years away."
-        },
-        {
-          "id": "cycle",
-          "title": "The Sun’s magnetic field, 1976 to 2025 (synthetic)",
-          "sun_cycle": {
-            "map": "/presentations/capabilities/butterfly.png",
-            "years": [
-              1975,
-              2026
-            ],
-            "from": 1976,
-            "to": 2025,
-            "seconds": 30,
-            "look": "magnetogram",
-            "gain": 1.6,
-            "chart": {
-              "image": "/presentations/capabilities/sunspots.png",
-              "years": [
-                1975,
-                2026
-              ],
-              "plot": [
-                0.0667,
-                0.9778
-              ],
-              "caption": "Sunspot record (placeholder)"
-            }
-          },
-          "notes": [
-            "People have counted sunspots through telescopes since about 1610, Thomas Harriot and Galileo, and Chinese astronomers recorded them by eye two thousand years before that. The count is a good measure of the Sun’s activity.",
-            "[Fix from last year: not half the Sun in 1960.] Even at the biggest maximum, spots cover well under one percent of the disc. That biggest one on record was cycle 19, peaking in 1958."
-          ]
-        },
-        {
-          "point": "Activity has an 11-year cycle: in fact a 22-year cycle of the global field.",
-          "notes": "Watch the colours. Each 11-year cycle the Sun’s magnetic field flips over, so it takes 22 years to get back where it started: the Hale cycle. The activity follows the strength of the field, not which way round it is, which is why you usually hear 11 years."
-        },
-        {
-          "point": "Solar activity drives space weather. From space we can watch it constantly, in X-rays and UV, at high resolution.",
-          "notes": "The current cycle, 25, peaked around late 2024 [check], which is why we had all those aurorae. Activity is now on its way down, so expect fewer over the next few years."
+          "point": "Halloween 2003 and May 2024: aurorae seen right across the UK.",
+          "notes": "In 2003 the aurora was seen as far south as Texas. On 10 May 2024 it was seen right across the UK, in the strongest storm since 2003. Lots of you will have seen photos of it, or the real thing; even a phone camera picked it up better than your eyes did."
         }
       ]
     },
@@ -701,353 +1056,1141 @@
       "title": "Solar activity and mission planning",
       "date": "2014-01-08T00:00:00Z",
       "time_rate": 0,
+      "view": {
+        "sun": 70,
+        "elevation": 25,
+        "shift": [
+          0.05,
+          0
+        ]
+      },
+      "orbits": "target",
+      "craft": "target",
+      "flight": {
+        "seconds": 9
+      },
+      "hide": [
+        "magnetosphere",
+        "cme"
+      ],
       "heading": "Solar activity and mission planning",
       "points": [
-        "Gaia launched on 19 December 2013, near the maximum of solar cycle 24."
+        "Gaia launched on 19 December 2013, as solar cycle 24 neared its peak."
       ],
-      "notes": "Here’s why solar activity matters when you plan a mission. Gaia, which I worked on, was always meant to launch when the Sun was quiet, so we could gather lots of data before the radiation damaged the cameras. Delays meant it launched in December 2013 [check: the plan to launch at solar minimum], just as cycle 24 was at its peak.",
+      "notes": "[Over the flight] Here’s why solar activity matters when you plan a mission. Gaia, which I worked on, launched in December 2013, as cycle 24 was heading for its peak in 2014.",
       "builds": [
         {
           "point": "Radiation damage to its CCDs was a key design worry.",
-          "notes": "Particles from the Sun damage the silicon in the detectors, leaving defects that trap charge and smear the images. Gaia measures star positions to better than a thousandth of an arcsecond, so even a little smearing matters."
+          "notes": "Gaia’s focal plane had 106 CCDs, nearly a billion pixels. Particles from the Sun damage the silicon, leaving defects that trap charge and smear the images, and Gaia measures positions so precisely that even a little smearing matters."
         },
         {
           "callout": {
             "at": "Gaia",
-            "image": "/images/gaia_science.png",
+            "image": "/presentations/s818/gaia-ccds.jpg",
             "caption": "Before launch, our Centre for Electronic Imaging (CEI) modelled how radiation damage would trap charge in Gaia’s CCDs, and we’ve since analysed its in-flight radiation data for the mission’s data processing.",
-            "credit": "Gaia · OU involvement"
+            "credit": "Gaia · OU involvement · Picture: ESA/Astrium (Gaia’s 106 CCDs, 2011)"
           },
-          "notes": "[Fix from last year: I said the first years saw heavy damage.] In fact Gaia’s detectors turned out less damaged than ground tests predicted. Cycle 24 was a weak one, the weakest in a century, which may be part of the reason [check], but it’s still a puzzle, and one we’re working on here."
+          "notes": "[Last year: I said the first years saw heavy damage.] Gaia’s detectors turned out less damaged than ground tests predicted. Cycle 24 was the weakest in a century, which may be part of the reason, but it’s still a puzzle, and one we’re working on here."
         },
         {
-          "point": "An active Sun’s wind shields the inner Solar System from galactic cosmic rays: a quiet Sun lets more in.",
-          "notes": "There are two sources of particles: the Sun, and everything else in the galaxy. When the Sun is active, its wind keeps out many of the very high-energy cosmic rays from elsewhere, and you mostly get lower-energy particles from the Sun. When it’s quiet, more cosmic rays get in. So the two go opposite ways."
+          "point": "An active Sun shields us from galactic cosmic rays; a quiet Sun lets more in.",
+          "notes": "There are two sources of particles: the Sun, and the rest of the galaxy. When the Sun is active, its wind keeps out many of the very high-energy cosmic rays, and you mostly get lower-energy particles from the Sun. When it’s quiet, more cosmic rays get in. So the two go opposite ways."
         },
         {
-          "point": "How much must the mission stay undamaged, and how much does its science depend on solar conditions?",
-          "notes": "So when you plan, you ask: how critical is it that the detectors stay pristine? And does your science need a quiet Sun, or an active one? If you’re studying flares, you want lots of them."
+          "point": "How pristine must it stay? Does the science need a quiet Sun, or an active one?",
+          "notes": "So when you plan a mission, you ask how pristine the detectors must stay. And if you’re sending astronauts to the Moon, you want to know when the big particle storms might come."
         }
       ]
     },
     {
-      "target": "Mars",
+      "target": "Open Science Observatories",
       "title": "Planetary sciences",
-      "date": "2026-11-24T00:00:00Z",
+      "date": "2027-01-07T00:30:00Z",
+      "clock": false,
       "view": {
-        "lat": 5,
-        "lon": 182,
-        "radii": 4
+        "toward": "Mars",
+        "elevation": 5,
+        "turn": 25,
+        "shift": [
+          0,
+          -0.32
+        ]
+      },
+      "orbits": "none",
+      "craft": "target",
+      "flight": {
+        "seconds": 12
       },
       "heading": "Planetary sciences",
       "points": [
         "Planets, moons, dwarf planets, asteroids, comets, meteorites and dust."
       ],
-      "notes": "Planetary sciences covers what you’d expect, planets and moons, and also asteroids, comets, meteorites and dust: all the material in the Solar System that isn’t the Sun. You could argue Earth science is just a special kind of planetary science.",
+      "notes": [
+        "[Over the flight] Planetary sciences covers what you’d expect, planets and moons, and also asteroids, comets, meteorites and dust: all the material in the Solar System that isn’t the Sun. You could argue Earth science is just a special kind of planetary science."
+      ],
       "builds": [
         {
-          "point": "Geology, mineralogy, atmospheric and magnetospheric physics, celestial mechanics, and astrobiology.",
-          "notes": "Every field we’ve used to study the Earth can be turned on other worlds. Even biologists are involved now: there’s a big astrobiology group here at the OU asking what kinds of life could survive on other planets."
-        },
-        {
-          "id": "topo",
-          "title": "Topography (placeholder map)",
-          "overlay": {
-            "image": "/presentations/capabilities/mars-topography.webp",
-            "opacity": 0.9
+          "id": "mars-eye",
+          "title": "Mars, rising over Tenerife",
+          "callout": {
+            "at": "Mars",
+            "title": "Mars",
+            "caption": "Rising over our telescopes on Tenerife, 00:30 UTC, 7 January 2027.",
+            "side": "right"
           },
-          "notes": "Here’s Mars’s topography, measured by laser altimetry from orbit. Over on the right is Olympus Mons, the biggest volcano in the Solar System: about 22 km high, two and a half times the height of Everest."
-        },
-        {
-          "hide": [
-            "topo"
+          "point": "Geology, mineralogy, atmospheres, magnetospheres, celestial mechanics, astrobiology.",
+          "notes": [
+            "Every field we’ve used to study the Earth can be turned on other worlds. Even biologists are involved: there’s a big astrobiology group here at the OU asking what kinds of life could survive on other planets.",
+            "And it started where people started: looking up. That red dot is Mars, rising over our own telescopes on Tenerife."
           ]
         },
         {
+          "id": "mars-eye",
+          "title": "The best we can do from the ground",
           "callout": {
-            "at": "MSL Curiosity",
-            "image": "/images/curiosity_science.jpg",
-            "caption": "Our academics are on Curiosity’s science and operations teams, focusing on noble gases and on how Martian rocks reacted with ancient water, which bears on whether Mars was habitable.",
-            "credit": "MSL Curiosity · OU involvement"
+            "at": "Mars",
+            "image": "/presentations/s818/mars-ground-2016.jpg",
+            "caption": "Mars through a 23.5 cm telescope in a back garden in Byron Bay, Australia, 22 May 2016, when Mars was close. Dark markings and a polar cap; the shimmering air blurs anything much smaller than a few hundred kilometres.",
+            "credit": "Dylan O’Donnell, via ESA (CC BY-SA 3.0 IGO)",
+            "side": "right"
           },
-          "notes": "And over on the left, just south of the equator, is Gale crater, where Curiosity has been since 2012, climbing the layered mountain in the middle and reading the rocks like pages of Mars’s history."
+          "point": "Telescopes, then orbiters, then landers and rovers: each step brings the lab closer.",
+          "notes": "Through a telescope you get colours and seasons: dark markings, and polar caps that grow and shrink. This is about as good as it gets from the ground: an amateur’s photo, taken when Mars was close. The air above you shimmers, the same shimmer that makes stars twinkle, and it smears out anything much smaller than a few hundred kilometres. That’s about what Percival Lowell had to go on when he drew his canals, over a century ago. And that’s the story of Mars exploration: moving the laboratory closer to the rocks."
         }
       ]
     },
     {
-      "target": "Rosetta",
+      "target": "Open Science Observatories",
+      "title": "Meteorites: free samples of Mars",
+      "view": {
+        "toward": "Mars",
+        "elevation": 5,
+        "turn": 25,
+        "shift": [
+          0,
+          -0.32
+        ]
+      },
+      "orbits": "none",
+      "craft": "target",
+      "heading": "Free samples: meteorites from Mars",
+      "points": [
+        "Some meteorites are pieces of Mars, blasted off by impacts."
+      ],
+      "notes": "But before we ever left Earth, Mars had been sending us samples, free. There was an odd family of meteorites called the SNCs, after falls in India, Egypt and France: volcanic rocks far too young to have come from an asteroid. People began to wonder if they were from Mars.",
+      "builds": [
+        {
+          "id": "meteorite",
+          "callout": {
+            "at": "Mars",
+            "image": "/presentations/s818/meteorite-eeta79001.jpg",
+            "caption": "EETA79001, found in Antarctica in 1979, sawn open. Gas trapped in its black glass, melted as it was blasted off Mars, matches the air the Viking landers measured in 1976.",
+            "credit": "NASA/JSC (S80-37631)",
+            "side": "right"
+          },
+          "notes": "This one settled it: EETA79001, picked up off the ice in Antarctica in 1979. The black spots are glass, melted by the impact that threw it off Mars, and in 1983 NASA scientists found gas trapped in them that matched the Martian air Viking had measured. A piece of Mars, with a little of its air sealed inside."
+        },
+        {
+          "point": "The OU, 1989: organic material in EETA79001 (Wright, Grady and Pillinger, Nature).",
+          "notes": "And here at the OU, in 1989, Ian Wright, Monica Grady and Colin Pillinger found carbonates and organic material inside it, and published it in Nature. Was it Martian, or had it got in on Earth? The only way to be sure was to go and look on Mars, and that’s where the idea for Beagle 2 came from."
+        },
+        {
+          "id": "meteorite",
+          "callout": {
+            "at": "Mars",
+            "image": "/presentations/s818/meteorite-alh84001.jpg",
+            "caption": "Inside ALH84001, 1996: shapes less than a hundredth the width of a hair, put forward as fossil Martian bacteria. Most scientists think they formed without life.",
+            "credit": "NASA/JSC",
+            "side": "right"
+          },
+          "notes": "Then in August 1996 a NASA team said another one, ALH84001, might hold fossils of Martian bacteria: shapes like these. President Clinton made a speech about it. Two years before, our own Grady, Wright and Pillinger, with NASA colleagues, had shown its carbonates formed in water. But most scientists think it can all be explained without life: in 2022 a team showed its organic molecules were made by water reacting with the rock."
+        },
+        {
+          "point": "About 400 Martian meteorites are known: free samples, but from unknown places.",
+          "notes": "We know of about 400 Martian meteorites, depending on how you count pieces of the same one. But they’ve been shocked by the impact that launched them, and for most we don’t know where on Mars they came from. So we still need to go there."
+        }
+      ]
+    },
+    {
+      "target": "Hubble",
+      "title": "Above the air: Hubble",
+      "date": "2027-01-07T00:41:00Z",
+      "clock": false,
+      "view": {
+        "ra": 160,
+        "dec": -5
+      },
+      "orbits": "target",
+      "craft": "target",
+      "heading": "Planetary sciences",
+      "points": [
+        "Above the air, a telescope sees as sharply as its mirror allows."
+      ],
+      "notes": "[Over the flight] Get above the air and the shimmer goes. Hubble’s mirror is 2.4 metres across, and in space it sees as sharply as that allows.",
+      "builds": [
+        {
+          "id": "hubble-mars",
+          "title": "Hubble turned to Mars",
+          "pointing": {
+            "ra": 168.71,
+            "dec": 8.92
+          },
+          "notes": "It doesn’t look at Mars often: it’s close, and bright, and moves across the sky. But every couple of years, when Mars comes close, it has a look."
+        },
+        {
+          "id": "hubble-pic",
+          "title": "The best we can do from Earth orbit",
+          "callout": {
+            "at": "Mars",
+            "image": "/presentations/s818/mars-hubble-2016.jpg",
+            "caption": "Mars from Hubble, 12 May 2016, ten days before the photo from Byron Bay: the same face, the dark Syrtis Major in the middle, clouds round the edges, the north polar cap at the top.",
+            "credit": "NASA, ESA, the Hubble Heritage Team (STScI/AURA), J. Bell (ASU) and M. Wolff (SSI) (CC BY 4.0)",
+            "side": "right"
+          },
+          "notes": "Here’s Hubble’s view of the same face of Mars, ten days before the photo from the back garden. It’s much sharper: features a few tens of kilometres across. [check: about 30 km at 2016’s distance] But that’s still only good enough to map the weather and the biggest landforms. The best amateur photos today, taken by catching the moments when the air is still, come surprisingly close."
+        }
+      ]
+    },
+    {
+      "target": "ExoMars TGO",
+      "title": "From orbit: TGO",
+      "date": "2027-01-06T07:40:00Z",
+      "clock": false,
+      "view": {
+        "sun": -70,
+        "elevation": 15
+      },
+      "orbits": "target",
+      "craft": "target",
+      "flight": {
+        "seconds": 12
+      },
+      "heading": "Moving the laboratory to the planet",
+      "points": [
+        "Orbiters map the whole planet, down to a few metres."
+      ],
+      "notes": "[Over the flight] The next step closer: go there and orbit. This is ESA’s ExoMars Trace Gas Orbiter, at Mars since 2016, about 400 km up. Even the map on the planet behind it comes from an orbiter: Viking, in the 1970s.",
+      "builds": [
+        {
+          "id": "cassis",
+          "callout": {
+            "at": "ExoMars TGO",
+            "image": "/presentations/s818/cassis-mawrth.jpg",
+            "caption": "From TGO’s CaSSIS camera, 5 January 2019: rocks near Mawrth Vallis, about 3.6 km across, each pixel about 4.5 m. The pale patches are clays, formed in water. We help operate CaSSIS, and built the ultraviolet channel of TGO’s NOMAD.",
+            "credit": "ExoMars TGO · OU involvement · Picture: ESA/Roscosmos/CaSSIS (CC BY-SA 3.0 IGO)"
+          },
+          "notes": "And from orbit you can see things a few metres across. This is from TGO’s colour camera, CaSSIS, which we help to operate. The pale rock is clay, which forms in water. We also built the ultraviolet channel of its NOMAD spectrometer, which tracks ozone, water vapour and trace gases in the air."
+        },
+        {
+          "id": "topo",
+          "persist": true,
+          "hide": [
+            "cassis"
+          ],
+          "title": "From orbit: Mars’s heights, from MOLA’s laser",
+          "overlay": {
+            "body": "Mars",
+            "image": "/presentations/s818/mars-topo.webp",
+            "lit": false,
+            "opacity": 0.95
+          },
+          "key": {
+            "title": "Height (km), from MOLA",
+            "gradient": [
+              [
+                -8.5,
+                "#2b0f5e"
+              ],
+              [
+                -7,
+                "#3b1f9e"
+              ],
+              [
+                -5.5,
+                "#2546d0"
+              ],
+              [
+                -4,
+                "#1f86e6"
+              ],
+              [
+                -2.75,
+                "#22c2dc"
+              ],
+              [
+                -1.5,
+                "#2fd29a"
+              ],
+              [
+                -0.5,
+                "#7fdc4e"
+              ],
+              [
+                0.5,
+                "#d4e33c"
+              ],
+              [
+                1.5,
+                "#f5d43a"
+              ],
+              [
+                2.75,
+                "#f5a02a"
+              ],
+              [
+                4,
+                "#ea6a22"
+              ],
+              [
+                6,
+                "#cf3a1e"
+              ],
+              [
+                8.5,
+                "#a3261c"
+              ],
+              [
+                11.5,
+                "#7d3a2c"
+              ],
+              [
+                15,
+                "#a87866"
+              ],
+              [
+                18,
+                "#d9c2b6"
+              ],
+              [
+                21.5,
+                "#ffffff"
+              ]
+            ],
+            "ticks": [
+              -8,
+              -4,
+              0,
+              4,
+              8,
+              12,
+              16,
+              20
+            ],
+            "note": "0 km: Mars’s datum, its “sea level”. Shaded to show the relief."
+          },
+          "notes": "From orbit you can map a whole planet: these are Mars’s heights from a laser altimeter, the lowest ground purple and blue, rising through green and yellow to orange and red, the great volcanoes brown and their summits white. But it’s all from a distance."
+        }
+      ]
+    },
+    {
+      "target": "Mars",
+      "title": "Moving the laboratory: orbit, then the ground",
+      "view": {
+        "lat": 2,
+        "lon": 120,
+        "radii": 2.35,
+        "shift": [
+          0.1,
+          0
+        ]
+      },
+      "orbits": "none",
+      "craft": [
+        "Beagle 2",
+        "MSL Curiosity",
+        "Perseverance"
+      ],
+      "heading": "Moving the laboratory to the planet",
+      "points": [
+        "Telescopes, then orbiters, then landers and rovers: each step brings the lab closer."
+      ],
+      "notes": "[Over the flight] From orbit, back to the whole planet, and the next step closer: landing.",
+      "builds": [
+        {
+          "id": "landers",
+          "hide": [
+            "topo"
+          ],
+          "title": "On the ground",
+          "sites": {
+            "body": "Mars",
+            "sites": [
+              {
+                "lat": 11.527,
+                "lon": 90.43,
+                "label": "Beagle 2, 2003",
+                "colour": "#FFB4FF"
+              },
+              {
+                "lat": -4.59,
+                "lon": 137.442,
+                "label": "Curiosity, 2012",
+                "colour": "#66EEFA"
+              },
+              {
+                "lat": 25.066,
+                "lon": 109.925,
+                "label": "Zhurong, 2021",
+                "colour": "#7DFFD3"
+              },
+              {
+                "lat": 4.502,
+                "lon": 135.623,
+                "label": "InSight, 2018",
+                "colour": "#FFFFFF"
+              }
+            ]
+          },
+          "notes": "To know what a rock is made of, how old it is, and whether anything ever lived in it, you need to touch it. These are some of the places we’ve landed."
+        },
+        {
+          "id": "beagle",
+          "callout": {
+            "at": "Beagle 2",
+            "image": "/images/beagle2_science.jpg",
+            "caption": "Beagle 2 on Mars, found by NASA’s HiRISE camera in 2015. It was conceived and led by our own Colin Pillinger, and we designed its laboratory.",
+            "credit": "Beagle 2 · OU involvement · Picture: NASA/JPL/University of Arizona/University of Leicester"
+          },
+          "notes": "Here’s a very OU story. Beagle 2 was the brainchild of our own Colin Pillinger, a British lander that rode to Mars on ESA’s Mars Express, with a laboratory we built to look for the chemical fingerprint of life. It was due to land on Christmas Day 2003, and we never heard from it, until in 2015 NASA’s HiRISE camera found it: landed, but with its solar panels not all unfolded, covering its antenna. So close."
+        },
+        {
+          "point": "Curiosity: a laboratory the size of a small car, 900 kg, nuclear powered.",
+          "id": "curiosity",
+          "callout": {
+            "at": "MSL Curiosity",
+            "image": "/images/curiosity_science.jpg",
+            "caption": "Curiosity’s view across Gale crater, April 2023: black-and-white panoramas from morning and afternoon, with colour added. Our academics are on its science and operations teams.",
+            "credit": "MSL Curiosity · OU involvement · Picture: NASA/JPL-Caltech (PIA25912)"
+          },
+          "notes": "Curiosity landed in Gale crater in August 2012 to climb Mount Sharp, five kilometres of layered rock, each layer a page in Mars’s history. Inside it is SAM, a laboratory that heats powdered rock to about 1,000 °C and sniffs what comes off: the same idea as Beagle 2’s lab, on a bigger budget."
+        },
+        {
+          "id": "yard",
+          "scene": {
+            "beat": "land"
+          },
+          "hide": [
+            "landers",
+            "beagle",
+            "curiosity"
+          ],
+          "title": "Down to Gale crater: Curiosity at work",
+          "point": "APXS: alpha particles in, X-rays out: the rock’s elements, in a few hours.",
+          "notes": [
+            "Let’s go down there, and from here down everything’s to scale. This is Gale crater, about 150 kilometres across, with Mount Sharp in the middle. We’re coming down near a spot called Rocknest, where Curiosity stopped for a few weeks in late 2012: the panorama round us is the one it took there. We’re following the tracks it left on the way from where it landed, Bradbury Landing: 465 metres in its first 55 days, past a rock called Jake Matijevic, the first it touched with its arm. [Close to the rover the ground is modelled; the distance is NASA’s Mastcam panorama, PIA16919.]",
+            "Here it is, the size of a small car: about 900 kilograms, three metres long, powered by the heat of decaying plutonium. Its six wheels leave ruts like these, worked out with the same sand physics as our Mars Yard rover simulator. Look closely at the ruts: the wheels’ treads are zigzags, and the holes in them spell JPL in Morse code, so the cameras can measure how far it’s really gone. This is speeded up about seven times: its top speed is four centimetres a second.",
+            "It stops at a rock and unfolds its arm: over two metres long, five joints, and a turret at the end with a drill, a brush, a scoop and sieve, a hand-lens camera called MAHLI, and the instrument we’ll watch: the APXS.",
+            "APXS, the Alpha Particle X-ray Spectrometer, holds a few specks of curium-244 against the rock. Its alpha particles knock electrons out of the atoms in the rock, and as the atoms settle back they give off X-rays whose energies are a fingerprint of each element. Count them for a few hours and you have the rock’s chemistry. [The particles are invisible, and the spectrum is illustrative.] Curiosity’s first APXS target was a dark, pyramid-shaped rock much like this one, nicknamed Jake Matijevic, in September 2012."
+          ]
+        },
+        {
+          "id": "yard",
+          "scene": {
+            "beat": "onward"
+          },
+          "title": "On towards Mount Sharp",
+          "point": "Curiosity found an ancient lake fit for life, and organic molecules in its rocks.",
+          "notes": "Then it stows the arm, turns, and drives on, towards Mount Sharp. By October 2026 it had driven more than 38 kilometres, climbing the mountain layer by layer. Within its first year Curiosity found that Gale crater once held a lake of fresh water, with the chemical ingredients life needs."
+        },
+        {
+          "id": "yard",
+          "scene": {
+            "beat": "rise"
+          },
+          "title": "Back to orbit",
+          "notes": "And back up to orbit. It has since found organic molecules in the rocks, and in 2025 the largest yet: carbon chains up to twelve atoms long, which might be pieces of fatty acids."
+        },
+        {
+          "id": "curiosity",
+          "title": "Every hole Curiosity has drilled",
+          "callout": {
+            "at": "MSL Curiosity",
+            "image": "/presentations/s818/curiosity-drill-holes.jpg",
+            "caption": "Every hole Curiosity had drilled by November 2026: 49, each 1.6 cm across, seen by MAHLI, the camera on its arm. Each is a sample of rock, its powder fed to the laboratories inside.",
+            "credit": "NASA/JPL-Caltech/MSSS (PIA26804)",
+            "side": "right"
+          },
+          "notes": "Every one of these is a hole it has drilled, about as wide as a fingertip, its powder fed into the laboratories inside: 49 by November 2026, most of them in a different layer of Mount Sharp."
+        },
+        {
+          "id": "light",
+          "hide": [
+            "curiosity"
+          ],
+          "title": "Rovers that choose for themselves",
+          "signal": {
+            "from": "Earth",
+            "to": "Mars",
+            "seconds": 6,
+            "label_at": "to",
+            "title": "A signal from Earth takes"
+          },
+          "point": "Rovers drive and pick targets themselves: a signal takes 3 to 22 minutes each way.",
+          "notes": "And because a signal takes 3 to 22 minutes each way, like this one, you can’t joystick a rover: since 2016 Curiosity has picked its own rocks to zap with its laser, using software called AEGIS, while the team on Earth sleeps."
+        }
+      ]
+    },
+    {
+      "target": "ExoMars Rosalind Franklin",
+      "title": "Rosalind Franklin: taking the lab to the rocks",
+      "date": "2027-01-06T18:20:00Z",
+      "clock": false,
+      "orbits": "target",
+      "craft": "target",
+      "heading": "Moving the laboratory to the planet",
+      "points": [
+        "ESA’s Rosalind Franklin (launch 2028): a 2 m drill, and a laboratory on board."
+      ],
+      "notes": "[Over the flight] Europe wants to take the lab right to the rocks. ESA’s Rosalind Franklin rover, due to launch in 2028 and land in 2030, here at Oxia Planum, will drill down two metres, below where radiation destroys organic molecules, and analyse the samples on board with its own mass spectrometer, MOMA.",
+      "builds": [
+        {
+          "callout": {
+            "at": "ExoMars Rosalind Franklin",
+            "image": null,
+            "caption": "We’re on the Rosalind Franklin rover’s science team: as deputy principal investigator for its PanCam camera system, as one of the UK’s Interdisciplinary Scientists, and in support of PanCam and the Enfys spectrometer.",
+            "credit": "ExoMars Rosalind Franklin · OU involvement"
+          },
+          "notes": "Our scientists are on its science team, one of them deputy lead of its panoramic camera."
+        }
+      ]
+    },
+    {
+      "target": "Perseverance",
+      "title": "Mars Sample Return: bringing the rocks home",
+      "date": "2027-01-06T07:40:00Z",
+      "clock": false,
+      "orbits": "target",
+      "craft": "target",
+      "heading": "Mars Sample Return",
+      "points": [
+        "The last step: bring the rocks to the best labs on Earth."
+      ],
+      "notes": "[Over the flight] The final step is to bring the rocks to the lab. Perseverance, in Jezero crater, has been drilling cores of rock and sealing them in tubes, ready to come home.",
+      "builds": [
+        {
+          "id": "msr-left",
+          "callout": {
+            "at": "Perseverance",
+            "image": "/presentations/s818/three-forks-depot.jpg",
+            "caption": "Ten sealed tubes left on the floor of Jezero crater at “Three Forks”, December 2022 to January 2023: the first sample depot on another world, a back-up to the tubes still on board.",
+            "credit": "NASA/JPL-Caltech/MSSS (PIA25738)",
+            "side": "left"
+          },
+          "notes": "It has filled over thirty tubes, of rock, soil and even Martian air, and in December 2022 it began setting ten of them down on the crater floor at Three Forks: the first sample depot on another world, a back-up in case it can’t hand over the ones it carries."
+        },
+        {
+          "id": "msr-right",
+          "callout": {
+            "at": "Perseverance",
+            "image": "/presentations/s818/cheyava.jpg",
+            "caption": "Cheyava Falls: spots rimmed with iron phosphate and iron sulphide, minerals microbes can make on Earth. Life isn’t the only explanation.",
+            "credit": "NASA/JPL-Caltech",
+            "side": "right",
+            "width": 320
+          },
+          "notes": "In July 2024 it found this rock, Cheyava Falls, with little spots ringed with minerals that on Earth are often made by microbes. In September 2025 NASA called it the closest we’ve come to finding signs of life on Mars. But there are ways to make them without life, and to know for sure, you need the rock in a laboratory on Earth."
+        },
+        {
+          "point": "On Earth: instruments too big to fly, and new ones for decades to come.",
+          "notes": "The best instruments are back here: some of the machines in our labs fill a room, and you can’t fly a room to Mars. And samples keep: NASA left some Apollo cores sealed for fifty years, waiting for better tools. Our scientists were on the NASA and ESA group planning how the Mars samples would be studied, and kept safe."
+        },
+        {
+          "point": "Mars Sample Return lost its funding in January 2026: the samples wait on Mars.",
+          "notes": "And that’s the sad part. NASA and ESA’s plan to fetch them grew to an estimated eight to eleven billion dollars, and in January 2026 Congress stopped funding it, keeping a little money for the technology. So the samples sit on Mars, waiting."
+        },
+        {
+          "point": "China’s Tianwen-3: launch around 2028, samples home around 2031.",
+          "notes": "Meanwhile China’s Tianwen-3 is due to launch in 2028 on two rockets, scoop up at least half a kilo of Mars, and bring it home in 2031. So the first rocks brought back from Mars on purpose, not by a random impact, may well come home to China."
+        }
+      ]
+    },
+    {
+      "target": "Comet 67P",
       "title": "Comets: Rosetta at 67P",
+      "date": "2015-08-13T02:00:00Z",
+      "view": {
+        "sun": 60,
+        "elevation": 15,
+        "radii": 6
+      },
+      "orbits": "none",
+      "craft": [
+        "Rosetta"
+      ],
       "heading": "Planetary sciences: comets",
       "points": [
         "Comets: ice and dust left over from the birth of the Solar System."
       ],
-      "notes": "Here’s Comet 67P, Churyumov–Gerasimenko, with ESA’s Rosetta, which orbited it for over two years. One big question was whether Earth’s water was delivered by comets crashing into it early in its history.",
+      "notes": "[As it comes into view] Here’s Comet 67P, Churyumov–Gerasimenko, about four kilometres across, on 13 August 2015, at its closest to the Sun. ESA’s Rosetta took ten years to catch it, then flew alongside for over two years, watching it wake up. One big question was whether Earth’s water was delivered by comets crashing into it early on.",
       "builds": [
         {
-          "point": "Rosetta found 67P’s water has about three times the deuterium of Earth’s oceans.",
-          "notes": "The ROSINA instrument on the orbiter measured the ratio of heavy to ordinary hydrogen in 67P’s water: about three times Earth’s. So comets like 67P can’t be the main source of our water. [Fix from last year: not all comets.] That isn’t true of every comet: Hartley 2 has water much like ours. It’s still an open question."
+          "point": "67P’s deuterium: three times Earth’s at first; close to Earth’s on a second look.",
+          "notes": "Its ROSINA mass spectrometer measured the ratio of heavy to ordinary hydrogen in the comet’s water: three times Earth’s, which seemed to rule comets like it out. But in 2024 a reanalysis of the whole mission’s data found that dust in the coma had pushed the number up; away from the dust, 67P’s water looks close to ours. So it’s an open question again."
         },
         {
           "callout": {
-            "at": "Rosetta",
+            "at": "Comet 67P",
             "image": "/images/rosetta_science.jpg",
-            "caption": "With RAL Space, we co-developed Ptolemy, the gas analyser on the Philae lander that measured the isotopes of carbon, nitrogen and oxygen in the comet.",
-            "credit": "Rosetta · OU involvement"
+            "caption": "Comet 67P’s jets, from Rosetta’s navigation camera. With RAL Space we built Ptolemy for its lander; we also contributed to two more of the mission’s instruments, and coordinated telescopes round the world watching the comet.",
+            "credit": "Rosetta · OU involvement · Picture: ESA/Rosetta/NAVCAM (CC BY-SA 3.0 IGO)"
           },
-          "notes": "The OU has been deep in this mission, from instruments to coordinating telescopes on the ground watching the comet at the same time."
+          "notes": "The OU was deep in this mission, from instruments on the orbiter and the lander to coordinating telescopes round the world. It ended in September 2016, when Rosetta was set down gently on the comet."
         }
       ]
     },
     {
-      "target": "Philae",
-      "title": "Landing on a comet: Philae",
+      "target": "Comet 67P",
+      "title": "Philae’s landing: three touchdowns in two hours",
+      "date": "2014-11-12T10:00:00Z",
+      "time_rate": 0,
+      "clock": false,
+      "view": {
+        "lat": 10,
+        "lon": 172,
+        "radii": 3.2
+      },
+      "orbits": "none",
+      "craft": [
+        "Philae"
+      ],
       "heading": "Planetary sciences: comets",
       "points": [
         "Philae landed on 12 November 2014, bounced twice, and came to rest in shadow."
       ],
-      "notes": "Landing on a comet is hard: almost no gravity, and nobody knew if the surface would be rock hard or like a sponge. Philae’s harpoons didn’t fire. It bounced twice and ended up under a cliff at a site called Abydos, in shadow. It ran on its battery for about 60 hours and still did most of its first science.",
+      "notes": "[Over the flight] Back to November 2014, for the landing. Landing on a comet is hard: almost no gravity, and nobody knew if the surface would be rock hard or like a sponge. The signal took 28 minutes each way, so the seven-hour descent ran on its own.",
       "builds": [
         {
+          "id": "bounce",
+          "sites": {
+            "body": "Comet 67P",
+            "reveal": 5,
+            "paths": [
+              {
+                "points": [
+                  [
+                    12,
+                    166.25
+                  ],
+                  [
+                    -6.5,
+                    -173.5
+                  ],
+                  [
+                    -17,
+                    -171
+                  ]
+                ],
+                "hops": [
+                  0.45,
+                  0.04
+                ],
+                "colour": "#FFF488",
+                "dashed": true,
+                "dash": 0.04
+              }
+            ],
+            "sites": [
+              {
+                "lat": 12,
+                "lon": 166.25,
+                "label": "Agilkia: first touchdown, 15:34 UTC",
+                "colour": "#FFF488"
+              },
+              {
+                "lat": -17,
+                "lon": -171,
+                "label": "Abydos: at rest, 17:31 UTC",
+                "colour": "#FFB4FF"
+              }
+            ]
+          },
+          "point": "Philae ran for about 60 hours on its battery, and did most of its first science.",
+          "notes": "On 12 November 2014 Philae touched down here, at a site called Agilkia, but its harpoons didn’t fire. It bounced, nearly a kilometre, flying for two hours, touched again, and ended up under a cliff at Abydos, in shadow, where its solar panels couldn’t charge the battery. It ran for about 60 hours on it, and still did most of its first science."
+        },
+        {
+          "id": "philae",
           "callout": {
             "at": "Philae",
             "image": "/images/philae_science.jpg",
-            "caption": "With RAL Space, we designed and built the Ptolemy gas analyser, which with the COSAC instrument made the first analysis of organic matter on a comet’s surface.",
-            "credit": "Philae · OU involvement"
+            "caption": "The comet’s surface from Philae’s CIVA camera, after landing. With RAL Space we built Ptolemy, its gas analyser, which with COSAC made the first analysis of organic matter on a comet’s surface.",
+            "credit": "Philae · OU involvement · Picture: ESA/Rosetta/Philae/CIVA"
           },
-          "notes": "Philae carried Ptolemy, the gas analyser we built with RAL Space, to sniff the comet’s gases and measure their isotopes, and with another instrument, COSAC, it made the first measurements of organic molecules on a comet’s surface."
-        }
-      ]
-    },
-    {
-      "target": "Stardust",
-      "title": "Dust: Stardust",
-      "heading": "Planetary sciences: dust",
-      "points": [
-        "Dust is primordial: material never built into a planet."
-      ],
-      "notes": "Then there’s dust. There’s a lot of it between the planets, more of it closer to the Sun, and it matters to anything we fly. Scientists love it because it’s some of the most primordial material in the Solar System: it never became part of a planet, so it tells us what planets were made from.",
-      "builds": [
-        {
-          "point": "Stardust caught grains from Comet Wild 2 in aerogel, and brought them home in 2006.",
-          "notes": "Stardust flew through the coma of Comet Wild 2 in January 2004, caught grains in aerogel, a glassy foam that’s almost all air, and brought them home in a capsule in 2006. The grain on my slide was about 10 to 15 microns across [check], a fraction of the width of a hair."
+          "notes": "Philae carried Ptolemy, the gas analyser we built with RAL Space, to sniff the comet’s gases and measure their isotopes."
         },
         {
-          "point": "Among them were minerals formed at high temperatures, close to the young Sun.",
-          "notes": "The surprise was that a comet, which formed out in the cold, contained minerals that can only form at high temperatures near the Sun. So material was mixed right across the young Solar System."
-        },
-        {
+          "id": "philae",
           "callout": {
-            "at": "Stardust",
-            "image": "/images/stardust_science.jpg",
-            "caption": "We were among the first in the world to analyse material from Stardust, using infrared, UV/visible and Raman spectroscopy to study the minerals in dust grains captured from Comet Wild 2 in aerogel.",
-            "credit": "Stardust · OU involvement"
+            "at": "Philae",
+            "image": "/presentations/s818/philae-found.jpg",
+            "caption": "Found: Rosetta spotted Philae on 2 September 2016, wedged on its side in a dark crack, four weeks before the mission ended.",
+            "credit": "ESA/Rosetta/MPS for OSIRIS Team (CC BY-SA)"
           },
-          "notes": "We were among the first in the world to analyse those grains, and it made the OU a leading centre for comet sample science."
+          "notes": "Nobody knew exactly where it was until September 2016, when Rosetta flew close and spotted it, wedged on its side in a dark crack. And in 2020 the team found where it had scraped a boulder on its bounce, showing the ice inside was softer than the froth on a cappuccino."
+        },
+        {
+          "id": "stardust",
+          "hide": [
+            "philae"
+          ],
+          "title": "Comet dust, brought home: Stardust",
+          "point": "Stardust brought comet dust home in 2006: some of it formed close to the young Sun.",
+          "callout": {
+            "at": "Comet 67P",
+            "image": "/images/stardust_science.jpg",
+            "caption": "Aerogel, the glassy foam NASA’s Stardust caught grains of Comet Wild 2 in, with tracks where they struck it. We were among the first in the world to analyse them.",
+            "credit": "Stardust · OU involvement · Picture: NASA/JPL-Caltech",
+            "side": "right"
+          },
+          "notes": "Comet dust has come home too, some of the most primordial material there is. NASA’s Stardust flew through the coma of Comet Wild 2 and brought grains home in aerogel in 2006, and we were among the first in the world to analyse them. The surprise was minerals that only form at high temperatures near the young Sun: material was mixed right across the young Solar System. [Picture credit to confirm.]"
         }
       ]
     },
     {
       "target": "Moon",
       "title": "The Moon: not so dry after all",
+      "date": "2026-11-24T00:00:00Z",
+      "clock": false,
       "view": {
-        "lat": 18,
-        "lon": -45,
-        "radii": 3
+        "lat": 26,
+        "lon": -8,
+        "radii": 1.95,
+        "shift": [
+          0.04,
+          -0.06
+        ]
       },
+      "orbits": "none",
+      "craft": [
+        "Apollo 11",
+        "Apollo 17",
+        "Chang'e-5"
+      ],
       "heading": "Planetary sciences: the Moon",
       "points": [
         "After Apollo, the Moon was thought bone dry."
       ],
-      "notes": "The Moon is a lovely story, and you’ll see more of it in the module. We went there in the late sixties and seventies, decided it was a dry, boring ball of rock, and saw no need to go back.",
+      "notes": "[Over the flight] The Moon is a lovely story. Between 1969 and 1972 there were six Apollo landings, twelve people on the surface, and 382 kg of rock and soil brought home. Then Apollo ended, for money and politics, and its samples seemed to say the Moon was bone dry.",
       "builds": [
         {
+          "callout": {
+            "at": "Apollo 17",
+            "image": "/presentations/s818/apollo17-orange-soil.jpg",
+            "caption": "Apollo 17, 1972: orange soil at Shorty crater, beads of volcanic glass from a fire fountain 3.6 billion years ago.",
+            "credit": "NASA (AS17-137-20990)"
+          },
+          "notes": "On the last landing, Apollo 17, here, the geologist Harrison Schmitt kicked up the grey dust at Shorty crater and found it was orange: tiny beads of volcanic glass. A good example of why we send people: a trained eye on the ground."
+        },
+        {
+          "id": "samples",
+          "title": "Where the Moon’s samples come from",
+          "sites": {
+            "body": "Moon",
+            "sites": [
+              {
+                "lat": 0.674,
+                "lon": 23.473,
+                "label": "Apollo 11, 21.55 kg",
+                "colour": "#FFF488"
+              },
+              {
+                "lat": -3.013,
+                "lon": -23.422,
+                "label": "Apollo 12, 34.3 kg",
+                "colour": "#FFF488"
+              },
+              {
+                "lat": -3.646,
+                "lon": -17.472,
+                "label": "Apollo 14, 42.28 kg",
+                "colour": "#FFF488"
+              },
+              {
+                "lat": 26.132,
+                "lon": 3.633,
+                "label": "Apollo 15, 77.31 kg",
+                "colour": "#FFF488"
+              },
+              {
+                "lat": -8.973,
+                "lon": 15.501,
+                "label": "Apollo 16, 95.71 kg",
+                "colour": "#FFF488"
+              },
+              {
+                "lat": 20.191,
+                "lon": 30.772,
+                "label": "Apollo 17, 110.52 kg",
+                "colour": "#FFF488"
+              },
+              {
+                "lat": -0.514,
+                "lon": 56.364,
+                "label": "Luna 16, 0.101 kg",
+                "colour": "#FFB4FF"
+              },
+              {
+                "lat": 3.786,
+                "lon": 56.624,
+                "label": "Luna 20, 0.055 kg",
+                "colour": "#FFB4FF"
+              },
+              {
+                "lat": 12.714,
+                "lon": 62.213,
+                "label": "Luna 24, 0.1701 kg",
+                "colour": "#FFB4FF"
+              },
+              {
+                "lat": 43.06,
+                "lon": -51.92,
+                "label": "Chang’e-5, 1.731 kg",
+                "colour": "#7DFFD3"
+              },
+              {
+                "lat": -41.639,
+                "lon": -153.985,
+                "label": "Chang’e-6, 1.9353 kg",
+                "colour": "#7DFFD3"
+              }
+            ]
+          },
+          "notes": "Here’s everywhere the Moon’s samples have come from: the six Apollo landings, in yellow; three Soviet Luna robots, in pink, about a third of a kilogram between them, the last in 1976; and China’s Chang’e-5 and Chang’e-6, in green, nearly two kilograms each, Chang’e-6 from the far side."
+        },
+        {
           "point": "2008: Apollo’s volcanic glass beads, looked at again, held water.",
-          "notes": "Then in 2008, scientists went back to the Apollo samples with better instruments, and found water in tiny beads of volcanic glass. The OU’s work on Apollo samples helped show water is locked inside lunar minerals too."
+          "notes": "Then in 2008, scientists went back to those same glass beads with better instruments, and found water inside them. Since then, work here at the OU on water in lunar samples has shown that most of it came from asteroid-like material, not comets."
         },
         {
           "callout": {
             "at": "Chang'e-5",
             "image": "/images/change5_science.jpg",
-            "caption": "In April 2025 we became one of only seven institutions outside China chosen to borrow Chang’e-5 samples.",
+            "caption": "Chang’e-5’s return capsule after landing in Inner Mongolia, December 2020. In April 2025 we became one of only seven institutions outside China chosen to borrow its samples.",
             "credit": "Chang'e-5 · OU involvement"
           },
-          "notes": "And we’re still learning from samples. China’s Chang’e-5 brought back the youngest lunar rocks yet, in 2020, and we’re one of only seven institutions outside China to borrow some."
+          "notes": "China’s Chang’e-5 brought back the youngest lunar rocks yet, in 2020, and in 2025 we were chosen to borrow some of its grains. [Picture credit to confirm.]"
         }
       ]
     },
     {
       "target": "Moon",
       "title": "Water at the poles",
-      "date": "2026-12-02T00:00:00Z",
       "view": {
-        "lat": -60,
-        "lon": -120,
-        "radii": 3
+        "lat": -88,
+        "lon": 0,
+        "radii": 1.45
       },
+      "orbits": "none",
+      "craft": [
+        "Chandrayaan-1"
+      ],
       "heading": "Planetary sciences: the Moon",
       "points": [
         "Water ice in craters at the poles that never see the Sun."
       ],
-      "notes": "Here’s the Moon’s south pole. Craters there are in permanent shadow, some of the coldest places in the Solar System, and in 2009 we found signs of water ice in them.",
+      "notes": "[As it comes into view] Here’s the Moon’s south pole. The Moon’s axis is tilted only about one and a half degrees, so here the Sun just skims the horizon, and the floors of some craters haven’t seen sunlight for billions of years: some of the coldest places measured in the Solar System, as cold as about minus 240 °C, just over 30 degrees above absolute zero. In 2009 we found signs of water ice in them.",
       "builds": [
         {
+          "id": "psr",
+          "title": "Never in sunlight: the permanently shadowed regions",
+          "overlay": {
+            "image": "/presentations/s818/moon-south-psr.png",
+            "projection": "south",
+            "reach_deg": 10
+          },
+          "notes": "In blue, the permanently shadowed regions, mapped by the laser altimeter on NASA’s Lunar Reconnaissance Orbiter. The little cyan dots stand for ice seen on the surface; they’re illustrative, not the real spots."
+        },
+        {
+          "id": "craters",
+          "sites": {
+            "body": "Moon",
+            "sites": [
+              {
+                "lat": -89.67,
+                "lon": 129.78,
+                "label": "Shackleton",
+                "style": "ring",
+                "size": 5,
+                "colour": "#9FB8FF"
+              },
+              {
+                "lat": -87.45,
+                "lon": -5.17,
+                "label": "Haworth",
+                "style": "ring",
+                "size": 5,
+                "colour": "#9FB8FF"
+              },
+              {
+                "lat": -88.137,
+                "lon": 45.911,
+                "label": "Shoemaker",
+                "style": "ring",
+                "size": 5,
+                "colour": "#9FB8FF"
+              },
+              {
+                "lat": -87.183,
+                "lon": 84.31,
+                "label": "Faustini",
+                "style": "ring",
+                "size": 5,
+                "colour": "#9FB8FF"
+              },
+              {
+                "lat": -88.485,
+                "lon": -88.345,
+                "label": "de Gerlache",
+                "style": "ring",
+                "size": 5,
+                "colour": "#9FB8FF"
+              },
+              {
+                "lat": -88.321,
+                "lon": -153.387,
+                "label": "Sverdrup",
+                "style": "ring",
+                "size": 5,
+                "colour": "#9FB8FF"
+              },
+              {
+                "lat": -85.33,
+                "lon": -42.133,
+                "label": "Cabeus",
+                "style": "ring",
+                "size": 5,
+                "colour": "#9FB8FF"
+              },
+              {
+                "lat": -85.275,
+                "lon": 53.273,
+                "label": "Nobile",
+                "style": "ring",
+                "size": 5,
+                "colour": "#9FB8FF"
+              },
+              {
+                "lat": -84.44,
+                "lon": 83.069,
+                "label": "Amundsen",
+                "style": "ring",
+                "size": 5,
+                "colour": "#9FB8FF"
+              },
+              {
+                "lat": -85.98,
+                "lon": -1.67,
+                "label": "Malapert Massif",
+                "style": "ring",
+                "size": 5,
+                "colour": "#FFFFFF"
+              },
+              {
+                "lat": -84.6,
+                "lon": 31,
+                "label": "Mons Mouton",
+                "style": "ring",
+                "size": 5,
+                "colour": "#FFFFFF"
+              },
+              {
+                "lat": -84.6796,
+                "lon": -48.7093,
+                "label": "LCROSS impact, Cabeus, 2009",
+                "colour": "#FF7A52"
+              }
+            ]
+          },
+          "notes": "The craters with shadowed floors are the names you’ll hear in the news: Shackleton, right at the pole, Shoemaker, Haworth, and Cabeus, where the orange dot marks a spacecraft’s impact. And the high ground between them, Malapert and Mons Mouton, is in sunlight much of the time: that’s where the landers are aiming."
+        },
+        {
+          "id": "pole-left",
           "callout": {
-            "at": "Chandrayaan-1",
+            "at": {
+              "lat": -84,
+              "lon": 70
+            },
             "image": "/images/chandrayaan_science.jpg",
-            "caption": "Our Centre for Electronic Imaging (CEI) assessed how protons would damage the 24 CCD54 X-ray detectors in the C1XS instrument, modelling the shielding, temperature and voltages they needed.",
-            "credit": "Chandrayaan-1 · OU involvement"
+            "caption": "The Moon from NASA’s M3 on India’s Chandrayaan-1, 2009: blue where it found water and hydroxyl, strongest towards the poles. Our CEI tested the X-ray detectors for another of its instruments, C1XS.",
+            "credit": "Chandrayaan-1 · OU involvement · Picture: ISRO/NASA/JPL-Caltech/Brown Univ./USGS (PIA12237)",
+            "side": "right",
+            "width": 300
           },
-          "notes": "India’s Chandrayaan-1 carried a NASA instrument, M3, which found the signature of water across the surface. Our CEI tested the X-ray detectors for another of its instruments, C1XS. Later that year LCROSS crashed a rocket stage into a polar crater and saw water in the plume."
+          "notes": "India’s Chandrayaan-1 carried a NASA instrument, M3, which saw the signature of water across the surface: the blue in this map. Later that year NASA’s LCROSS crashed a spent rocket stage into Cabeus and flew through the plume: about five and a half percent of it was water."
         },
         {
+          "id": "landers-focus",
+          "title": "Using the Moon’s resources",
+          "focus": {
+            "craft": [
+              "Chandrayaan-1",
+              "PROSPECT"
+            ]
+          },
+          "point": "Using the Moon’s resources (ISRU): water for drinking, air and rocket fuel.",
+          "notes": "Why does it matter? Water can be split into hydrogen and oxygen: air to breathe, and rocket fuel. Launching from the Moon takes far less energy than climbing out of Earth’s deep gravity well, so the Moon could be a petrol station. Even the soil is about 45% oxygen by mass. Using what’s there instead of carrying it is called in-situ resource utilisation, ISRU."
+        },
+        {
+          "id": "pole-left",
           "callout": {
-            "at": "LUPEX",
-            "image": "/images/lupex_science.jpg",
-            "caption": "We’re developing EMS-L, the Exospheric Mass Spectrometer for LUPEX, an ESA instrument on the JAXA-ISRO rover.",
-            "credit": "LUPEX · OU involvement"
+            "at": "PROSPECT",
+            "image": null,
+            "caption": "We lead the design and development of ProSPA, a miniature laboratory that will analyse samples on the Moon itself.",
+            "credit": "PROSPECT · OU involvement",
+            "side": "left"
           },
-          "notes": "LUPEX, a Japanese and Indian rover, will go and look at the south pole, and we’re building a mass spectrometer for it to sniff the water and other gases there."
+          "notes": "And we’re going to test it. ProSPA, the little laboratory we lead on ESA’s PROSPECT, is due to land near the south pole on an Intuitive Machines lander in 2027. It will drill up soil, heat it to nearly 1,000 °C to measure the water and its isotopes, and try pulling oxygen out of the soil. Landers bought as a delivery service are new space too, and several have tipped over or crashed. We’re also building instruments for two rovers going there, LUPEX and MAGPIE."
         },
         {
-          "point": "The Moon as a petrol station: water for propellant, launched from a shallow gravity well.",
-          "notes": "Water can be split into hydrogen and oxygen: rocket fuel. Launching from the Moon takes far less energy than lifting it out of Earth’s deep gravity well. That’s a lot of what NASA’s Artemis programme is about. Artemis II flew four astronauts round the Moon in April 2026 [check], and a landing is planned for later this decade [check]."
-        },
-        {
-          "point": "Techniques: imaging, spectroscopy, radar, laser altimetry, particle detectors…",
-          "notes": "There’s a wide range of techniques to match the range of topics, and many of them are used back on Earth for all sorts of useful things."
+          "id": "pole-left",
+          "callout": {
+            "at": {
+              "lat": -84,
+              "lon": 20
+            },
+            "image": "/presentations/s818/artemis2-earthset.jpg",
+            "caption": "Earthset from Artemis II, 6 April 2026: four astronauts round the far side, farther from Earth than anyone before. The next landings aim for the south pole.",
+            "credit": "NASA",
+            "side": "right"
+          },
+          "notes": "And people are going back. In April 2026 Artemis II took four astronauts round the far side of the Moon, farther from Earth than anyone had been. After a docking test in Earth orbit on Artemis III, planned for 2027, the first landing since 1972 is planned for Artemis IV, in 2028, near the south pole: right where the ice is."
         }
       ]
     },
     {
       "target": "Enceladus",
       "title": "Astrobiology: Enceladus",
+      "date": "2027-01-06T11:00:00Z",
+      "clock": false,
+      "view": {
+        "sun": 150,
+        "elevation": -14,
+        "radii": 3.4,
+        "shift": [
+          0.06,
+          0.04
+        ]
+      },
+      "orbits": "none",
+      "craft": "none",
       "heading": "Astrobiology",
       "points": [
-        "One of our planetary scientists sat on ESA’s Expert Committee that, in 2024, recommended Enceladus as the target of ESA’s next large mission: an orbiter and lander to search for signs of life, for launch in the early 2040s."
+        "An ocean under the ice: one of the best places to look for life."
       ],
-      "notes": "Enceladus is only about 500 km across, but jets of water spray out of cracks at its south pole from an ocean under the ice. That ocean has many of the ingredients we think life needs, which makes it one of the best places to go looking.",
+      "notes": "[Over the flight] Enceladus is only about 500 km across, but jets of water spray out of cracks at its south pole from an ocean under the ice. That ocean has many of the ingredients we think life needs, which makes it one of the best places to go looking.",
       "builds": [
         {
           "callout": {
-            "at": "Enceladus",
-            "image": "/images/cassini_science.jpg",
-            "caption": "Our planetary scientists use Cassini’s datasets to study the habitability and chemistry of Saturn’s icy moons.",
-            "credit": "Cassini · OU involvement"
+            "at": {
+              "lat": -88,
+              "lon": 0
+            },
+            "image": "/presentations/s818/enceladus-fountains.jpg",
+            "caption": "Enceladus’s jets, lit from behind by the Sun, seen by Cassini in 2005. Our planetary scientists use Cassini’s data to study the habitability and chemistry of Saturn’s icy moons.",
+            "credit": "Cassini · OU involvement · Picture: NASA/JPL/Space Science Institute"
           },
-          "notes": "Cassini flew through those jets and tasted them: salts, organic molecules, and hydrogen, which hints at hot water reacting with rock on the sea floor. Our scientists still work on its data."
-        },
-        {
-          "point": "Motivations: explaining what we see, how planets evolve, where the Solar System came from, life elsewhere, resources.",
-          "notes": "So the motivations range widely: where we came from, whether there’s life elsewhere, and more and more, resources and commercial interest too."
+          "notes": "Cassini flew through those jets and tasted them: salts, organic molecules, phosphates, and hydrogen, which hints at hot water reacting with rock on the sea floor. Our scientists still work on its data, and one of them sat on the ESA expert committee that in 2024 recommended Enceladus for ESA’s next large mission: an orbiter and a lander, which could launch in the early 2040s."
         }
       ]
     },
     {
       "target": "Earth",
       "title": "Earth-observation science",
-      "date": "2026-11-02T12:00:00Z",
       "time_rate": 1,
+      "clock": false,
       "view": {
-        "lat": 10,
-        "lon": 10,
-        "radii": 3.4
+        "lat": 12,
+        "lon": 8,
+        "radii": 2.5,
+        "shift": [
+          0.06,
+          0
+        ]
       },
-      "heading": "Earth-observation science",
-      "notes": [
-        "[Admin: Earth observation isn’t covered in this module. I’d love a partner module on it one day.]",
-        "This is the part of space science that touches our lives most: weather forecasts, climate monitoring, watching the oceans."
+      "orbits": "none",
+      "craft": [
+        "TRUTHS"
       ],
+      "heading": "Earth-observation science",
+      "notes": "[Over the flight] This is the part of space science that touches our lives most: weather forecasts, climate monitoring, watching the oceans and the ice.",
       "builds": [
         {
-          "point": "From space we can monitor the atmosphere, land, oceans and ice, constantly and on a large scale.",
-          "notes": "And it’s a growing business. Insurers check a company has the stock it says it has: you can count lorries going in and out of a site from space. Defence is a huge user too."
+          "point": "From space: atmosphere, land, oceans and ice, all the time, worldwide.",
+          "notes": "From space you can measure the whole planet, every day: ESA reckons satellites can track about 60 percent of the essential climate variables that climate science depends on. And it’s a growing business: companies photograph nearly all the land every day, for insurers, farmers and defence."
+        },
+        {
+          "id": "track",
+          "title": "One day of Sentinel-2’s orbit: 14.3 passes, 786 km up",
+          "sites": {
+            "body": "Earth",
+            "reveal": 16,
+            "line_width": 1.6,
+            "tracks": [
+              {
+                "inclination": 98.57,
+                "altitude_km": 786,
+                "orbits": 14.3,
+                "lon": 20,
+                "colour": "#7DFFD3"
+              }
+            ]
+          },
+          "notes": "Here’s one day of Europe’s Sentinel-2, 786 km up: fourteen and a bit trips round, pole to pole, while the Earth turns underneath, so its camera sweeps a new strip each time."
         },
         {
           "callout": {
             "at": "TRUTHS",
             "image": "/images/truths_science.jpg",
-            "caption": "Our Centre for Electronic Imaging (CEI) tests how radiation damages the Teledyne e2v CIS120 CMOS sensor, which is being evaluated for TRUTHS and other next-generation missions.",
-            "credit": "TRUTHS · OU involvement"
+            "caption": "TRUTHS, an artist’s impression: a UK-led ESA mission to measure sunlight, and the light Earth reflects, accurately enough to calibrate other satellites. Our CEI tests a camera sensor being evaluated for it.",
+            "credit": "TRUTHS · OU involvement · Artist’s impression"
           },
-          "notes": "TRUTHS is a UK-led mission to be the measuring stick for climate satellites, measuring sunlight and the light Earth reflects so accurately that other satellites can be calibrated against it."
+          "notes": "TRUTHS will be the measuring stick for climate satellites: it will measure sunlight, and the light Earth reflects, so accurately that other satellites can be calibrated against it. Our CEI is testing a camera sensor being evaluated for it. [Picture credit to confirm.]"
         },
         {
-          "point": "The techniques are like planetary science’s, but here we can go out and find the ‘ground truth’.",
+          "point": "Like planetary science, but here we can check the ‘ground truth’.",
           "notes": "On Mars you can’t easily go and check what your orbiter saw. On Earth you can, and that’s how you know your measurements mean what you think they mean."
         },
         {
-          "point": "Drivers: weather, climate, resource planning, disasters, defence.",
-          "notes": "And a whole industry turns space data into products that help people make decisions."
-        }
-      ]
-    },
-    {
-      "target": "Earth",
-      "title": "Watching an eruption: Hunga Tonga–Hunga Ha‘apai",
-      "date": "2022-01-15T04:30:00Z",
-      "time_rate": 0,
-      "view": {
-        "lat": -20,
-        "lon": -175,
-        "radii": 3
-      },
-      "heading": "Earth-observation science",
-      "points": [
-        "15 January 2022: the eruption of Hunga Tonga–Hunga Ha‘apai, in the South Pacific."
-      ],
-      "notes": "[Fix from last year: South Pacific, not the Indian Ocean.] This is Hunga Tonga–Hunga Ha‘apai, an underwater volcano in the South Pacific, near Tonga. It erupted on 15 January 2022, and weather satellites watched the whole thing.",
-      "builds": [
-        {
-          "callout": {
-            "at": {
-              "lat": -20.55,
-              "lon": -175.39
-            },
-            "image": "/presentations/s818/tonga.jpg",
-            "caption": "Hunga Tonga–Hunga Ha‘apai, 15 January 2022: the plume reached about 57 km, into the mesosphere.",
-            "credit": "Placeholder · NOAA (GOES-17)"
-          },
-          "notes": "Think back to the atmosphere layers. The plume went up about 57 km, through the stratosphere and into the mesosphere, the highest volcanic plume ever recorded. It put so much water into the stratosphere that its total went up by about a tenth."
-        },
-        {
-          "point": "Space data for disasters: where the ash is going, and who needs to get out of the way.",
-          "notes": "For a disaster like this, satellites show where the ash is drifting and where people need to be moved. The pressure wave from this one went round the world several times, and the barometers in the UK picked it up."
+          "point": "Disasters: where the ash is going, and who needs to move.",
+          "notes": "And in a disaster, satellites show where the ash is drifting and who needs to move. When Hunga Tonga–Hunga Ha‘apai erupted in the South Pacific on 15 January 2022, weather satellites watched its plume reach about 57 km, the highest ever recorded."
         }
       ]
     },
     {
       "target": "Earth",
       "title": "Space-based astronomy",
-      "date": "2026-11-02T12:00:00Z",
+      "date": "2027-01-06T11:00:00Z",
+      "clock": false,
       "view": {
         "lat": 25,
         "lon": -20,
-        "radii": 2.8,
+        "radii": 2.2,
         "shift": [
-          -0.18,
-          -0.25
+          -0.05,
+          -0.4
         ]
       },
+      "orbits": "none",
+      "craft": "none",
       "heading": "Space-based astronomy",
-      "notes": "Astronomy gets most of the media attention, with all those beautiful pictures. The reason we do it from space goes back to the atmosphere.",
+      "notes": "[Over the flight] Astronomy gets most of the media attention, with all those beautiful pictures. The reason we do it from space goes back to the atmosphere.",
       "builds": [
         {
           "title": "What gets through the atmosphere",
           "atmosphere": {
             "light": true,
             "exaggerate": 10,
-            "angle": 42,
-            "span": 44
+            "angle": 40,
+            "span": 50
           },
-          "notes": "Here are the beams again. Only visible light and radio reach the ground; everything else is stopped on the way down."
+          "notes": "Here are the beams again. Only visible light, radio and a few narrow infrared windows reach the ground; everything else is stopped on the way down."
         },
         {
-          "point": "The atmosphere is opaque to gamma rays, X-rays, hard UV, and mid and far infrared.",
+          "point": "The air is opaque to gamma rays, X-rays, hard UV and most infrared.",
           "notes": "A whole zoo of objects, black holes, neutron stars, supernova remnants, shine most brightly in X-rays and gamma rays. To see them, and test physics at energies we can’t reach on Earth, you have to get above the air."
         },
         {
           "point": "It also makes stars twinkle, blurring images from the ground.",
-          "notes": "The atmosphere is a fluid, and pockets of warmer and cooler air bend the light different ways. That’s what makes stars twinkle, and it blurs telescope images. Big telescopes on the ground now fight back with adaptive optics: a mirror that changes shape hundreds of times a second, often guided by a laser star. But for the sharpest, steadiest images of faint things, space still wins."
+          "notes": "Pockets of warmer and cooler air bend the light: that’s why stars twinkle, and it blurs telescope images. Adaptive optics, mirrors that change shape hundreds of times a second, fight back, but for the sharpest, steadiest images of faint things, space still wins."
         }
       ]
     },
@@ -1056,189 +2199,267 @@
       "title": "Observatories: Hubble",
       "date": "2026-11-02T20:56:00Z",
       "time_rate": 0,
+      "clock": false,
+      "view": {
+        "ra": 136,
+        "dec": -13,
+        "shift": [
+          -0.06,
+          0.04
+        ]
+      },
+      "orbits": "target",
+      "craft": "target",
       "heading": "Space-based astronomy",
       "points": [
-        "Observatories: Hubble, Spitzer, XMM-Newton, Chandra; JWST."
+        "Space observatories: Hubble since 1990, JWST since 2021."
       ],
-      "notes": [
-        "There have been space observatories for over fifty years. A couple of pioneers: Einstein, in 1978, the first X-ray telescope that could take proper images. And IRAS in 1983, a NASA, UK and Dutch mission that mapped the whole sky in the infrared and found hundreds of thousands of new sources.",
-        "Here’s the classic: Hubble, about 500 km up, flying since 1990."
-      ],
+      "notes": "[Over the flight] There have been observatories in space for over fifty years. Here’s the classic: Hubble, a little over 500 km up, flying since 1990.",
       "builds": [
         {
           "id": "hubble",
-          "persist": true,
           "title": "Pointing at V838 Monocerotis",
           "pointing": {
             "ra": 106.02,
             "dec": -3.85,
             "image": "/images/hubble_science.jpg",
-            "size_deg": 14
+            "size_deg": 22
           },
-          "notes": "Hubble isn’t one camera. It has several instruments, cameras and spectrographs, swapped and repaired by astronauts over the years. Here it’s looking at a star called V838 Monocerotis."
-        }
-      ]
-    },
-    {
-      "target": "Hubble",
-      "title": "What Hubble sees: a light echo",
-      "view": {
-        "ra": 106.02,
-        "dec": -3.85
-      },
-      "heading": "Space-based astronomy",
-      "notes": "In 2002 V838 Monocerotis suddenly flared up, and the flash of light spread out through the dust around it. What looks like an expanding shell is really light echoing off dust further and further away.",
-      "builds": [
-        {
-          "callout": {
-            "at": "Hubble",
-            "image": "/images/hubble_science.jpg",
-            "caption": "Our astronomers use Hubble’s archive to study stellar populations and how distant galaxies evolve, and the work feeds into our astronomy teaching.",
-            "credit": "Hubble · OU involvement"
-          },
-          "notes": "We use Hubble’s archive for research and teaching. And the CCDs in its Wide Field Camera 3 were made by Teledyne e2v, who we work with on testing detectors."
-        }
-      ]
-    },
-    {
-      "target": "JWST",
-      "title": "JWST, in the infrared",
-      "hide": [
-        "hubble"
-      ],
-      "time_rate": 1,
-      "view": {
-        "ra": 159.34,
-        "dec": -58.62
-      },
-      "heading": "Space-based astronomy",
-      "notes": "And here’s JWST again, at L2. Hubble sees mostly visible and ultraviolet light; JWST works in the infrared, which gets through dust and reaches the most distant galaxies, whose light has been stretched to longer wavelengths.",
-      "builds": [
-        {
-          "id": "jwst",
-          "persist": true,
-          "title": "The Cosmic Cliffs, Carina",
-          "pointing": {
-            "ra": 159.34,
-            "dec": -58.62,
-            "image": "/images/jwst_science.jpeg",
-            "size_deg": 18,
-            "colour": "#FFF488"
-          },
-          "notes": "This is the Cosmic Cliffs in the Carina Nebula, one of its first images in 2022: the edge of a cloud where new stars are forming, seen through the dust."
+          "notes": "Hubble has several instruments, swapped and repaired by astronauts over the years; its mirror was famously ground to the wrong shape, and the first servicing mission fitted it with glasses. Here it’s looking at a star called V838 Monocerotis."
         },
         {
+          "id": "echo",
+          "title": "What Hubble sees: a light echo",
           "callout": {
-            "at": "JWST",
-            "image": "/images/jwst_science.jpeg",
-            "caption": "Our astronomers use JWST to study the atmospheres of planets around other stars.",
-            "credit": "JWST · OU involvement"
+            "at": {
+              "ra": 106.02,
+              "dec": -3.85
+            },
+            "image": "/images/hubble_science.jpg",
+            "caption": "V838 Monocerotis, 2004: the flash of its 2002 outburst lighting up shells of dust further and further out, a light echo.",
+            "credit": "NASA/ESA/H. Bond (STScI)",
+            "side": "right"
           },
-          "notes": "Our astronomers use JWST to study the atmospheres of planets round other stars, looking at the starlight that filters through them."
+          "notes": "In 2002 it suddenly flared up, and the flash spread out through the dust around it. What looks like an expanding shell is really light echoing off dust further and further away."
+        },
+        {
+          "id": "hubble-ou",
+          "callout": {
+            "at": "Hubble",
+            "image": null,
+            "caption": "The CCDs in Hubble’s WFC3 camera were built by Teledyne e2v, the UK company that partners with our Centre for Electronic Imaging on testing and radiation-hardening space detectors.",
+            "credit": "Hubble · OU involvement",
+            "side": "left"
+          },
+          "notes": "We use Hubble’s archive for research and teaching. And the CCDs in its Wide Field Camera 3 were made by Teledyne e2v, who we work with on testing detectors."
+        },
+        {
+          "hide": [
+            "hubble",
+            "echo",
+            "hubble-ou"
+          ],
+          "title": "JWST: the infrared",
+          "point": "JWST, at L2: the infrared, through dust and out to the most distant galaxies.",
+          "notes": "Hubble sees mostly visible and ultraviolet light. JWST, out at L2, works in the infrared, which gets through dust and reaches the most distant galaxies, whose light has been stretched to longer wavelengths on its way to us. Our astronomers use it to study the atmospheres of planets round other stars, in the starlight that filters through them."
         }
       ]
     },
     {
       "target": "Gaia",
-      "title": "All-sky surveys: Gaia and Planck",
-      "hide": [
-        "jwst"
-      ],
-      "heading": "Space-based astronomy",
+      "title": "All-sky surveys: Gaia",
+      "date": "2027-01-06T11:00:00Z",
+      "clock": false,
+      "view": {
+        "sun": 70,
+        "elevation": 20,
+        "shift": [
+          0.04,
+          0
+        ]
+      },
+      "orbits": "target",
+      "craft": "target",
+      "heading": "Space-based astronomy: surveys",
       "points": [
         "All-sky surveys: ROSAT, Hipparcos, Gaia, Planck."
       ],
-      "notes": "Then there are surveys. They’re not after pretty pictures: they measure as many objects as they can, and build a catalogue that everyone can follow up. Because they look at everything, there’s new science buried in there that nobody expected.",
+      "notes": "[Over the flight] Then there are surveys. They’re not after pretty pictures: they measure as many objects as they can, and build a catalogue that everyone can follow up. Because they look at everything, there’s new science in there that nobody expected.",
       "builds": [
         {
-          "title": "How the Milky Way’s stars move (Gaia)",
+          "title": "How the Milky Way’s stars move (ESA/Gaia/DPAC)",
           "sky": {
             "image": "/presentations/capabilities/gaia-sky.webp",
-            "opacity": 0.55
+            "opacity": 0.3
           },
-          "notes": "Gaia measured about 1.8 billion stars in its third data release, about one percent of the Milky Way’s. It finished its science observations on 15 January 2025, after more than ten years [fix from last year: not twelve], and the next data release, DR4, is expected in December 2026 [check]."
+          "key": {
+            "title": "Stars’ motion towards or away from us",
+            "gradient": [
+              [
+                -1,
+                "#4A5F96"
+              ],
+              [
+                -0.5,
+                "#8EA8C6"
+              ],
+              [
+                0,
+                "#EDE7BE"
+              ],
+              [
+                0.5,
+                "#C77452"
+              ],
+              [
+                1,
+                "#8A312F"
+              ]
+            ],
+            "ticks": [
+              [
+                -1,
+                "Coming towards us"
+              ],
+              [
+                1,
+                "Moving away"
+              ]
+            ],
+            "note": "Streaks: their motion across the sky. Map: ESA/Gaia/DPAC (CC BY-SA 3.0 IGO)."
+          },
+          "notes": "[Last year: not twelve years.] Gaia spun slowly, sweeping the whole sky again and again, measuring each star’s position, distance and motion. On this map blue means stars coming towards us and red going away, and the streaks show how they move across the sky. It stopped observing on 15 January 2025, after more than ten years."
         },
         {
-          "point": "Galactic archaeology: Gaia found a ripple in the motions of stars near the Sun, left by the Sagittarius dwarf galaxy passing through.",
-          "notes": "With that many stars you can map how the galaxy moves from the inside. Gaia found a ripple, a spiral pattern in how stars near us move up and down, left by a small galaxy, the Sagittarius dwarf, passing through the Milky Way. [Fix from last year: not “gravitational waves of the Sun”.] It’s called galactic archaeology, a field that barely existed before. I show this in my Gaia tutorial."
+          "point": "Gaia DR4, 2 December 2026: 2.8 billion sources; thousands of candidate exoplanets.",
+          "notes": "[Last year: “exponentially”, not “logarithmically”.] We knew Gaia would send down more data than the computers of its day could process; it counted on computing carrying on getting exponentially better. Its fourth data release, on 2 December 2026, is about 2.8 billion sources and about 400 terabytes. For the first time it includes every individual measurement, so it can find stars wobbling round unseen companions: thousands of candidate giant planets [check the count]."
         },
         {
+          "id": "gaia",
           "callout": {
             "at": "Gaia",
-            "image": "/images/gaia_science.png",
+            "image": "/presentations/s818/milky-way-ripple.jpg",
+            "caption": "A ripple in the Milky Way’s disc, seen in how its stars move: probably left by the Sagittarius dwarf galaxy passing through, 300 to 900 million years ago (artist’s impression).",
+            "credit": "ESA (CC BY-SA 3.0 IGO)"
+          },
+          "point": "Galactic archaeology: a ripple in the Milky Way, left by a passing dwarf galaxy.",
+          "notes": "[Last year: not “gravitational waves of the Sun”.] With that many stars you can map how the galaxy moves from the inside. Gaia found a ripple, a spiral pattern in how stars near us move up and down, left by a small galaxy, the Sagittarius dwarf, passing through the Milky Way. It’s called galactic archaeology, a field Gaia has transformed."
+        },
+        {
+          "id": "gaia",
+          "callout": {
+            "at": "Gaia",
+            "image": null,
             "caption": "Our PhD students use Gaia’s catalogues to study star clusters and binary stars, our researchers use its alerts to find transient objects, and students on our S818 Space Science module follow up Gaia targets with our remote telescope in Tenerife.",
             "credit": "Gaia · OU involvement"
           },
-          "notes": "And that catalogue will be mined by PhD students and postdocs for decades. Including you: on this module you’ll follow up Gaia targets with our telescope in Tenerife."
+          "notes": "And that catalogue will be mined for decades, including by you: on this module you’ll follow up Gaia targets with our robotic telescope in Tenerife."
         }
       ]
     },
     {
       "target": "Euclid",
       "title": "Space technology",
+      "view": {
+        "sun": 75,
+        "elevation": 20,
+        "shift": [
+          0.04,
+          0
+        ]
+      },
+      "orbits": "target",
+      "craft": "target",
       "heading": "Space technology: applied space science",
-      "notes": "Last, space technology: developing what we need to do all of this. For me it’s cameras, and here’s Euclid, at L2, mapping dark matter.",
+      "notes": "[Over the flight] Last, space technology: developing what we need to do all of this. For me it’s cameras, and here’s Euclid, at L2, mapping dark matter across a third of the sky.",
       "builds": [
         {
-          "point": "Novel instruments: the evolution of detectors for X-rays and light.",
-          "notes": "When I started, imaging sensors were mostly CCDs. A CCD moves the charge from each pixel across the chip, step by step, to a single output at the edge. It needs very few transistors, which mattered when transistors were hard to make uniform. CMOS sensors put transistors in every pixel, billions on a chip. Phone cameras made them cheap, and in the twenty years I’ve worked on this they’ve become good enough for science."
+          "point": "New instruments: the evolution of detectors for X-rays and light.",
+          "notes": "When I started, imaging sensors were mostly CCDs, which move the charge from each pixel across the chip, step by step, to one output at the edge, with very few transistors. CMOS sensors put transistors in every pixel. Phone cameras made them cheap, and in the twenty years I’ve worked on this they’ve become good enough for science: JANUS on JUICE uses one."
         },
         {
           "callout": {
             "at": "Euclid",
             "image": "/images/euclid_science.jpg",
-            "caption": "Our Centre for Electronic Imaging (CEI) played a lead role in characterising the CCD273 detectors in Euclid’s VIS instrument, and developed ‘trap pumping’, now used in orbit.",
-            "credit": "Euclid · OU involvement"
+            "caption": "A simulation of the cosmic web Euclid is mapping. Our CEI led the characterisation of the detectors in its VIS camera, and developed trap pumping, since used in orbit.",
+            "credit": "Euclid · OU involvement · Simulation"
           },
-          "notes": "Euclid’s VIS camera still uses CCDs: 36 of them, about 600 megapixels [check]. My own field is radiation damage to detectors like these, and trap pumping, which finds individual defects in the silicon, was developed here."
+          "notes": "Euclid’s VIS camera still uses CCDs: 36 of them, about 600 megapixels. My own field is radiation damage to detectors like these, and trap pumping, which finds individual defects in the silicon to within a fraction of a pixel, was developed here and is used on Euclid in orbit. [Picture credit to confirm.]"
         },
         {
-          "point": "Human spaceflight; robotic and semi-autonomous control; propulsion, power and thermal control.",
-          "notes": "Then there’s materials science, batteries, control systems: all the things that make a mission work."
-        },
-        {
-          "point": "Communications, and data management and products.",
-          "notes": "And communications. EDRS, if you’ve seen it on the slides, is ESA’s European Data Relay System. Satellites in low orbit send their data by laser up to relays in geostationary orbit, which pass it to the ground straight away, instead of waiting until they pass over a ground station."
+          "point": "Robotics and autonomy, propulsion, power, thermal, materials, communications, data.",
+          "notes": "Then there’s robotics and autonomy, materials, batteries, control systems and communications, each a field of its own."
         }
       ]
     },
     {
       "target": "UKube-1",
       "title": "Small satellites",
+      "orbits": "target",
+      "craft": "target",
       "heading": "Space technology",
       "points": [
         "Small satellites: cheaper, quicker, and a way to test new technology in space."
       ],
-      "notes": "Small satellites have changed who can get to space. A CubeSat is built from 10 cm cubes, and universities and small companies can build them. UKube-1 was the UK Space Agency’s first, launched in July 2014.",
+      "notes": "[Over the flight] Small satellites have changed who can get to space, and they’re a big part of new space. A CubeSat is built from 10 cm cubes, and universities, schools and small companies can build them. UKube-1 was the UK Space Agency’s first, launched in July 2014.",
       "builds": [
         {
           "callout": {
             "at": "UKube-1",
             "image": "/images/ukube_science.jpeg",
-            "caption": "Our Compact CMOS Camera Demonstrator (C3D) won one of only three science payload slots on UKube-1, the UK Space Agency’s first CubeSat.",
-            "credit": "UKube-1 · OU involvement"
+            "caption": "Earth from the OU’s camera on another CubeSat, AlSat Nano, November 2016. Our first camera demonstrator flew on UKube-1, the UK Space Agency’s first CubeSat.",
+            "credit": "UKube-1 · OU involvement · Picture: © The Open University, AlSat Nano mission"
           },
           "notes": "It carried our CMOS camera demonstrator, to see how a CMOS sensor stood up to radiation in orbit. It degraded much like a CCD, with some new effects of its own, and that has fed into the design of later sensors."
+        },
+        {
+          "point": "CubeSats have gone between the planets.",
+          "notes": "And CubeSats have gone between the planets, riding along with bigger missions: two, MarCO-A and B, each the size of a briefcase, flew to Mars with InSight in 2018 and relayed its landing home live."
         }
       ]
     },
     {
       "target": "Sun",
-      "title": "Thank you for listening",
+      "title": "The big questions, and the challenges",
       "view": {
-        "radii": 110,
-        "elevation": 30
+        "radii": 140,
+        "elevation": 25
       },
-      "heading": "Thank you for listening",
+      "orbits": "planets",
+      "flight": {
+        "seconds": 10
+      },
+      "heading": "The big questions",
       "points": [
-        "Any questions?"
+        "How did the Solar System form? Where did Earth’s water come from?",
+        "Is there, or was there, life elsewhere?",
+        "How does the Sun shape the space around us?",
+        "What is the Universe made of?"
       ],
       "notes": [
-        "That’s it. It was just to give you the breadth of space science; we won’t cover all of it in the module, but I hope it whets your appetite. Questions on anything, the module or tonight, by mic, camera or chat.",
-        "If you want more: Laura’s orbital mechanics tutorial covers swing-bys properly, Simon’s tutorial in the Rosetta block is the place for comet questions, and I go into Gaia and its data in my Gaia tutorial.",
-        "[Admin: each TMA covers the block before it. The EMA is partly on block E and mostly on your CubeSat work through the TMAs: check the module guide for the weightings.] [check module guide]",
-        "[Admin: if you’re falling behind, look at the TMA questions first to see which activities you need. There’s a consolidation week with no new material, for catching up.]"
+        "[Over the flight] So to pull it together: all these missions are chasing a handful of big questions. How did the Solar System form, and where did our water come from? Is there life elsewhere? How does the Sun shape the space we live in? What is the Universe made of?",
+        "And they share the same challenges: getting out of Earth’s gravity well, surviving radiation, heat and cold, working at a distance where you can’t step in, and getting it right first time, on a budget. That’s exactly what you’ll learn to think about on this module."
       ]
+    },
+    {
+      "target": "Earth",
+      "title": "Thank you for watching",
+      "view": {
+        "sun": 50,
+        "elevation": 16,
+        "radii": 3.2,
+        "shift": [
+          0.08,
+          0
+        ]
+      },
+      "orbits": "none",
+      "craft": "none",
+      "heading": "Thank you for watching",
+      "points": [
+        "Questions? Bring them to the module forum."
+      ],
+      "notes": "[Over the flight] That’s it: a quick tour of the breadth of space science. We won’t cover all of it in the module, but I hope it’s whetted your appetite. If anything here sparked a question, bring it to the module forum. Thank you for watching."
     }
   ]
 }

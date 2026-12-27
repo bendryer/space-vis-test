@@ -1,0 +1,2923 @@
+{
+ "description": "Mars landing sites, named features and rover traverses for the S818 planetary-science slides.",
+ "coordinates": "planetocentric latitude; east-positive longitude, -180..180 (IAU 2000 Mars sphere, 3396.19 km). App maps: x = W·(0.5 + lon/360), y = H·(0.5 − lat/180).",
+ "maps": {
+  "mars-topo.webp": {
+   "size": [
+    4096,
+    2048
+   ],
+   "what": "MOLA colour shaded relief: elevation above the areoid, colour ramp −8.5 km (indigo) to +21.5 km (white), hillshade lit from the NW (×20 vertical exaggeration)",
+   "source": "MGS MOLA MEGDR megt90n000eb (16 px/deg)",
+   "credit": "NASA/JPL/GSFC (MOLA)",
+   "legend": "mars-topo-legend.png (ticks every 4 km, −8 to +20 km)"
+  },
+  "mars-telescope.webp": {
+   "size": [
+    1024,
+    512
+   ],
+   "what": "Mars as through a good Earth-based telescope (Lowell era): the app's Viking colour map blurred to a resolution of ~1/60 of the disc (3° FWHM on the sphere), contrast halved, paler and warmer, polar caps kept bright",
+   "source": "public/textures/mars.webp (USGS Viking colour mosaic)",
+   "credit": "NASA/USGS (Viking); illustrative processing"
+  }
+ },
+ "status_values": {
+  "landed": "reached the surface intact (whether or not it worked afterwards)",
+  "crashed": "impact site",
+  "planned": "future",
+  "depot": "samples left on the surface"
+ },
+ "sites": [
+  {
+   "name": "Thomas Mutch Memorial Station (Chryse Planitia)",
+   "mission": "Viking 1",
+   "lat": 22.27,
+   "lon": -47.95,
+   "year": 1976,
+   "status": "landed",
+   "agency": "NASA",
+   "ou": false,
+   "source": "HiRISE PSP_001521_2025, the image targeted on the lander (centre 22.273°N, 312.054°E), https://hirise.lpl.arizona.edu/PSP_001521_2025",
+   "approximate": true,
+   "date": "1976-07-20",
+   "note": "Older Viking-era coordinates (e.g. 22.697°N, 48.222°W) are in a pre-MOLA frame."
+  },
+  {
+   "name": "Gerald Soffen Memorial Station (Utopia Planitia)",
+   "mission": "Viking 2",
+   "lat": 47.67,
+   "lon": 134.29,
+   "year": 1976,
+   "status": "landed",
+   "agency": "NASA",
+   "ou": false,
+   "source": "HiRISE PSP_001501_2280, the image targeted on the lander (centre 47.673°N, 134.300°E), https://hirise.lpl.arizona.edu/PSP_001501_2280",
+   "approximate": true,
+   "date": "1976-09-03"
+  },
+  {
+   "name": "Carl Sagan Memorial Station (Ares Vallis)",
+   "mission": "Mars Pathfinder (Sojourner)",
+   "lat": 19.09,
+   "lon": -33.24,
+   "year": 1997,
+   "status": "landed",
+   "agency": "NASA",
+   "ou": false,
+   "source": "HiRISE PSP_001890_1995, centred on the lander (19.086°N, 326.763°E), https://hirise.lpl.arizona.edu/PSP_001890_1995",
+   "approximate": true,
+   "date": "1997-07-04",
+   "note": "1997 papers give 19.33°N, 33.55°W in the pre-MOLA frame."
+  },
+  {
+   "name": "Columbia Memorial Station (Gusev crater)",
+   "mission": "Spirit (MER-A)",
+   "lat": -14.5718,
+   "lon": 175.4785,
+   "year": 2004,
+   "status": "landed",
+   "agency": "NASA",
+   "ou": false,
+   "source": "NASA/JPL MER team landing-site position (14.57°S, 175.48°E), as listed in Wikipedia \"List of artificial objects on Mars\"",
+   "date": "2004-01-04"
+  },
+  {
+   "name": "Challenger Memorial Station (Meridiani Planum)",
+   "mission": "Opportunity (MER-B)",
+   "lat": -1.9462,
+   "lon": -5.5266,
+   "year": 2004,
+   "status": "landed",
+   "agency": "NASA",
+   "ou": false,
+   "source": "NASA/JPL MER team landing-site position (1.9462°S, 354.4734°E)",
+   "date": "2004-01-25"
+  },
+  {
+   "name": "Green Valley (Vastitas Borealis)",
+   "mission": "Phoenix",
+   "lat": 68.22,
+   "lon": -125.75,
+   "year": 2008,
+   "status": "landed",
+   "agency": "NASA",
+   "ou": false,
+   "source": "NASA/JPL Phoenix mission (68.22°N, 234.25°E)",
+   "date": "2008-05-25"
+  },
+  {
+   "name": "Bradbury Landing (Gale crater)",
+   "mission": "Curiosity (MSL)",
+   "lat": -4.5895,
+   "lon": 137.4417,
+   "year": 2012,
+   "status": "landed",
+   "agency": "NASA",
+   "ou": true,
+   "source": "NASA/JPL (4.5895°S, 137.4417°E); first MMGIS waypoint 4.58947°S, 137.44163°E",
+   "date": "2012-08-06"
+  },
+  {
+   "name": "Homestead hollow (Elysium Planitia)",
+   "mission": "InSight",
+   "lat": 4.5024,
+   "lon": 135.6234,
+   "year": 2018,
+   "status": "landed",
+   "agency": "NASA",
+   "ou": false,
+   "source": "NASA/JPL InSight team (4.5024°N, 135.6234°E)",
+   "date": "2018-11-26"
+  },
+  {
+   "name": "Octavia E. Butler Landing (Jezero crater)",
+   "mission": "Perseverance (Mars 2020)",
+   "lat": 18.4446,
+   "lon": 77.4509,
+   "year": 2021,
+   "status": "landed",
+   "agency": "NASA",
+   "ou": true,
+   "source": "NASA/JPL (18.4447°N, 77.4508°E); first MMGIS waypoint 18.44463°N, 77.45089°E",
+   "date": "2021-02-18",
+   "note": "OU researchers sat on the NASA/ESA Mars Sample Return Campaign Science Group (planetary protection, sample return planning)."
+  },
+  {
+   "name": "Zhurong / Tianwen-1 lander (Utopia Planitia)",
+   "mission": "Tianwen-1 (Zhurong)",
+   "lat": 25.066,
+   "lon": 109.925,
+   "year": 2021,
+   "status": "landed",
+   "agency": "CNSA",
+   "ou": false,
+   "source": "Liu et al. (2022) Nature Astronomy, doi:10.1038/s41550-021-01519-5 (109.925°E, 25.066°N, from Tianwen-1 HiRIC images)",
+   "date": "2021-05-14"
+  },
+  {
+   "name": "Beagle 2 (Isidis Planitia)",
+   "mission": "Beagle 2 (Mars Express)",
+   "lat": 11.5265,
+   "lon": 90.4295,
+   "year": 2003,
+   "status": "landed",
+   "agency": "ESA / UK (OU-led)",
+   "ou": true,
+   "source": "Position from HiRISE images in which the lander was found in January 2015 (11.5265°N, 90.4295°E), as listed in Wikipedia \"List of artificial objects on Mars\"; see Bridges et al. (2017)",
+   "date": "2003-12-25",
+   "note": "Landed safely but not all its solar panels opened, so it never called home; found by HiRISE in 2015. Conceived and led by the OU's Colin Pillinger; OU built its Gas Analysis Package."
+  },
+  {
+   "name": "Schiaparelli crash site (Meridiani Planum)",
+   "mission": "ExoMars Schiaparelli EDM",
+   "lat": -2.052,
+   "lon": -6.208,
+   "year": 2016,
+   "status": "crashed",
+   "agency": "ESA",
+   "ou": true,
+   "source": "ESA, from MRO HiRISE/CTX images of the impact site (2.05°S, 353.79°E)",
+   "date": "2016-10-19",
+   "note": "The OU co-led AMELIA, which reconstructed the atmosphere from Schiaparelli's entry and descent data."
+  },
+  {
+   "name": "Mars 3 (Terra Sirenum)",
+   "mission": "Mars 3",
+   "lat": -45.0,
+   "lon": -158.0,
+   "year": 1971,
+   "status": "landed",
+   "agency": "USSR",
+   "ou": false,
+   "source": "Estimated position (45°S, 158°W); a candidate lander, parachute and heat shield were spotted in MRO images in 2013 but not confirmed",
+   "approximate": true,
+   "date": "1971-12-02",
+   "note": "First soft landing on Mars; contact was lost within seconds to minutes of landing (sources differ)."
+  },
+  {
+   "name": "Oxia Planum (planned landing-ellipse centre)",
+   "mission": "ExoMars Rosalind Franklin rover",
+   "lat": 18.275,
+   "lon": -24.632,
+   "year": 2030,
+   "status": "planned",
+   "agency": "ESA (with NASA)",
+   "ou": true,
+   "source": "Quantin-Nataf et al. (2021) Astrobiology 21(3), \"Oxia Planum: The Landing Site for the ExoMars Rosalind Franklin Rover Mission\" (18.275°N, 335.368°E)",
+   "approximate": true,
+   "note": "Launch planned for 2028, landing 2030; the ellipse is fixed only once the launch date is. OU: deputy PI of PanCam and science-team members."
+  },
+  {
+   "name": "Three Forks sample depot (Jezero crater)",
+   "mission": "Perseverance (Mars 2020) / Mars Sample Return",
+   "lat": 18.45283,
+   "lon": 77.40821,
+   "year": 2023,
+   "status": "depot",
+   "agency": "NASA",
+   "ou": true,
+   "source": "Mean of the rover positions at the ten tube drops, PDS Mars 2020 Three Forks depot bundle: https://pds-geosciences.wustl.edu/m2020/urn-nasa-pds-mars2020_sample_depot_three_forks/miscellaneous/sample_metadata/sample_tube_locations.csv",
+   "date": "2022-12-21 to 2023-01-28",
+   "tubes": [
+    {
+     "sample": "Malay",
+     "designation": "M2020-00337-08",
+     "sol": 653,
+     "lat": 18.45262651,
+     "lon": 77.40775601
+    },
+    {
+     "sample": "Mageik",
+     "designation": "M2020-00579-17",
+     "sol": 655,
+     "lat": 18.4525234,
+     "lon": 77.40784692
+    },
+    {
+     "sample": "Crosswind Lake",
+     "designation": "M2020-00639-21",
+     "sol": 661,
+     "lat": 18.45267034,
+     "lon": 77.408056
+    },
+    {
+     "sample": "Roubion",
+     "designation": "M2020-00164-02",
+     "sol": 666,
+     "lat": 18.45276569,
+     "lon": 77.40807823
+    },
+    {
+     "sample": "Coulettes",
+     "designation": "M2020-00271-06",
+     "sol": 668,
+     "lat": 18.45272365,
+     "lon": 77.4082
+    },
+    {
+     "sample": "Montdenier",
+     "designation": "M2020-00190-03",
+     "sol": 672,
+     "lat": 18.45281322,
+     "lon": 77.40824352
+    },
+    {
+     "sample": "Bearwallow",
+     "designation": "M2020-00516-15",
+     "sol": 675,
+     "lat": 18.45272753,
+     "lon": 77.40833585
+    },
+    {
+     "sample": "Skyland",
+     "designation": "M2020-00495-12",
+     "sol": 680,
+     "lat": 18.45300487,
+     "lon": 77.4085047
+    },
+    {
+     "sample": "Atsah",
+     "designation": "M2020-00374-10",
+     "sol": 682,
+     "lat": 18.45306554,
+     "lon": 77.40860064
+    },
+    {
+     "sample": "Amalik Witness",
+     "designation": "M2020-00586-18",
+     "sol": 690,
+     "lat": 18.45337179,
+     "lon": 77.40844668
+    }
+   ],
+   "note": "Ten sealed tubes (nine samples and one witness tube) laid out on the ground as a backup cache for Mars Sample Return."
+  }
+ ],
+ "features": [
+  {
+   "name": "Olympus Mons",
+   "type": "volcano",
+   "lat": 18.6528,
+   "lon": -133.8025,
+   "diameter_km": 610.1,
+   "mola_elevation_m_at_centre": 20046,
+   "source": "USGS/IAU Gazetteer of Planetary Nomenclature (MARS_nomenclature_center_pts, planetocentric, downloaded 2026-12-24); http://planetarynames.wr.usgs.gov/Feature/4453"
+  },
+  {
+   "name": "Gale crater (centre)",
+   "type": "crater",
+   "lat": -5.3672,
+   "lon": 137.811,
+   "diameter_km": 154.1,
+   "mola_elevation_m_at_centre": -449,
+   "source": "USGS/IAU Gazetteer of Planetary Nomenclature (MARS_nomenclature_center_pts, planetocentric, downloaded 2026-12-24); http://planetarynames.wr.usgs.gov/Feature/2071"
+  },
+  {
+   "name": "Aeolis Mons (Mount Sharp)",
+   "type": "mountain",
+   "lat": -5.0834,
+   "lon": 137.8453,
+   "diameter_km": 89.0,
+   "mola_elevation_m_at_centre": -4,
+   "source": "USGS/IAU Gazetteer of Planetary Nomenclature (MARS_nomenclature_center_pts, planetocentric, downloaded 2026-12-24); http://planetarynames.wr.usgs.gov/Feature/15000"
+  },
+  {
+   "name": "Jezero crater",
+   "type": "crater",
+   "lat": 18.4082,
+   "lon": 77.6873,
+   "diameter_km": 47.5,
+   "mola_elevation_m_at_centre": -2650,
+   "source": "USGS/IAU Gazetteer of Planetary Nomenclature (MARS_nomenclature_center_pts, planetocentric, downloaded 2026-12-24); http://planetarynames.wr.usgs.gov/Feature/14300"
+  },
+  {
+   "name": "Valles Marineris",
+   "type": "canyon system",
+   "lat": -14.0059,
+   "lon": -58.5877,
+   "diameter_km": 3761.3,
+   "mola_elevation_m_at_centre": -4742,
+   "source": "USGS/IAU Gazetteer of Planetary Nomenclature (MARS_nomenclature_center_pts, planetocentric, downloaded 2026-12-24); http://planetarynames.wr.usgs.gov/Feature/6288"
+  },
+  {
+   "name": "Hellas Planitia",
+   "type": "impact basin",
+   "lat": -42.4301,
+   "lon": 70.5025,
+   "diameter_km": 2299.2,
+   "mola_elevation_m_at_centre": -6072,
+   "source": "USGS/IAU Gazetteer of Planetary Nomenclature (MARS_nomenclature_center_pts, planetocentric, downloaded 2026-12-24); http://planetarynames.wr.usgs.gov/Feature/2432"
+  },
+  {
+   "name": "Tharsis Montes",
+   "type": "volcano chain",
+   "lat": 1.5703,
+   "lon": -112.5835,
+   "diameter_km": 2058.9,
+   "mola_elevation_m_at_centre": 12668,
+   "source": "USGS/IAU Gazetteer of Planetary Nomenclature (MARS_nomenclature_center_pts, planetocentric, downloaded 2026-12-24); http://planetarynames.wr.usgs.gov/Feature/5948"
+  },
+  {
+   "name": "Arsia Mons",
+   "type": "volcano",
+   "lat": -8.2571,
+   "lon": -120.0925,
+   "diameter_km": 470.0,
+   "mola_elevation_m_at_centre": 16324,
+   "source": "USGS/IAU Gazetteer of Planetary Nomenclature (MARS_nomenclature_center_pts, planetocentric, downloaded 2026-12-24); http://planetarynames.wr.usgs.gov/Feature/394"
+  },
+  {
+   "name": "Pavonis Mons",
+   "type": "volcano",
+   "lat": 1.4801,
+   "lon": -112.9624,
+   "diameter_km": 366.5,
+   "mola_elevation_m_at_centre": 12845,
+   "source": "USGS/IAU Gazetteer of Planetary Nomenclature (MARS_nomenclature_center_pts, planetocentric, downloaded 2026-12-24); http://planetarynames.wr.usgs.gov/Feature/4620"
+  },
+  {
+   "name": "Ascraeus Mons",
+   "type": "volcano",
+   "lat": 11.9216,
+   "lon": -104.0808,
+   "diameter_km": 456.4,
+   "mola_elevation_m_at_centre": 17988,
+   "source": "USGS/IAU Gazetteer of Planetary Nomenclature (MARS_nomenclature_center_pts, planetocentric, downloaded 2026-12-24); http://planetarynames.wr.usgs.gov/Feature/417"
+  },
+  {
+   "name": "Isidis Planitia",
+   "type": "impact basin",
+   "lat": 13.9357,
+   "lon": 88.3772,
+   "diameter_km": 1224.6,
+   "mola_elevation_m_at_centre": -3794,
+   "source": "USGS/IAU Gazetteer of Planetary Nomenclature (MARS_nomenclature_center_pts, planetocentric, downloaded 2026-12-24); http://planetarynames.wr.usgs.gov/Feature/2735"
+  },
+  {
+   "name": "Utopia Planitia",
+   "type": "impact basin / plain",
+   "lat": 46.7363,
+   "lon": 117.5168,
+   "diameter_km": 3560.4,
+   "mola_elevation_m_at_centre": -4937,
+   "source": "USGS/IAU Gazetteer of Planetary Nomenclature (MARS_nomenclature_center_pts, planetocentric, downloaded 2026-12-24); http://planetarynames.wr.usgs.gov/Feature/6260"
+  },
+  {
+   "name": "Argyre Planitia",
+   "type": "impact basin",
+   "lat": -49.8406,
+   "lon": -43.3098,
+   "diameter_km": 892.9,
+   "mola_elevation_m_at_centre": -2701,
+   "source": "USGS/IAU Gazetteer of Planetary Nomenclature (MARS_nomenclature_center_pts, planetocentric, downloaded 2026-12-24); http://planetarynames.wr.usgs.gov/Feature/371"
+  },
+  {
+   "name": "Elysium Mons",
+   "type": "volcano",
+   "lat": 25.0232,
+   "lon": 147.2138,
+   "diameter_km": 401.0,
+   "mola_elevation_m_at_centre": 10317,
+   "source": "USGS/IAU Gazetteer of Planetary Nomenclature (MARS_nomenclature_center_pts, planetocentric, downloaded 2026-12-24); http://planetarynames.wr.usgs.gov/Feature/1783"
+  },
+  {
+   "name": "Gusev crater",
+   "type": "crater",
+   "lat": -14.5308,
+   "lon": 175.5244,
+   "diameter_km": 158.1,
+   "mola_elevation_m_at_centre": -1941,
+   "source": "USGS/IAU Gazetteer of Planetary Nomenclature (MARS_nomenclature_center_pts, planetocentric, downloaded 2026-12-24); http://planetarynames.wr.usgs.gov/Feature/2289"
+  },
+  {
+   "name": "Meridiani Planum",
+   "type": "plain",
+   "lat": -0.04,
+   "lon": -3.14,
+   "diameter_km": 1058.5,
+   "mola_elevation_m_at_centre": -1445,
+   "source": "USGS/IAU Gazetteer of Planetary Nomenclature (MARS_nomenclature_center_pts, planetocentric, downloaded 2026-12-24); http://planetarynames.wr.usgs.gov/Feature/3854"
+  },
+  {
+   "name": "Oxia Planum",
+   "type": "plain",
+   "lat": 17.28,
+   "lon": -25.71,
+   "diameter_km": 231.0,
+   "mola_elevation_m_at_centre": -2968,
+   "source": "USGS/IAU Gazetteer of Planetary Nomenclature (MARS_nomenclature_center_pts, planetocentric, downloaded 2026-12-24); http://planetarynames.wr.usgs.gov/Feature/15821"
+  },
+  {
+   "name": "Chryse Planitia",
+   "type": "plain",
+   "lat": 28.4333,
+   "lon": -40.3073,
+   "diameter_km": 1542.4,
+   "mola_elevation_m_at_centre": -3705,
+   "source": "USGS/IAU Gazetteer of Planetary Nomenclature (MARS_nomenclature_center_pts, planetocentric, downloaded 2026-12-24); http://planetarynames.wr.usgs.gov/Feature/1203"
+  },
+  {
+   "name": "Highest point (Olympus Mons summit area)",
+   "type": "extreme",
+   "lat": 17.344,
+   "lon": -133.031,
+   "mola_elevation_m_at_centre": 21171,
+   "source": "Maximum of the MOLA MEGDR (16 px/deg) used for mars-topo.webp"
+  },
+  {
+   "name": "Lowest point (Hellas basin floor)",
+   "type": "extreme",
+   "lat": -32.844,
+   "lon": 62.219,
+   "mola_elevation_m_at_centre": -8177,
+   "source": "Minimum of the MOLA MEGDR (16 px/deg) used for mars-topo.webp"
+  }
+ ],
+ "traverses": {
+  "Curiosity": {
+   "start": "Bradbury Landing",
+   "points": [
+    [
+     -4.58947,
+     137.44163
+    ],
+    [
+     -4.59032,
+     137.44359
+    ],
+    [
+     -4.58985,
+     137.44458
+    ],
+    [
+     -4.59048,
+     137.44531
+    ],
+    [
+     -4.58991,
+     137.44862
+    ],
+    [
+     -4.59045,
+     137.44883
+    ],
+    [
+     -4.58914,
+     137.44939
+    ],
+    [
+     -4.58978,
+     137.44896
+    ],
+    [
+     -4.59021,
+     137.44929
+    ],
+    [
+     -4.5902,
+     137.44753
+    ],
+    [
+     -4.59286,
+     137.44503
+    ],
+    [
+     -4.59518,
+     137.44016
+    ],
+    [
+     -4.59656,
+     137.43955
+    ],
+    [
+     -4.59695,
+     137.43701
+    ],
+    [
+     -4.59856,
+     137.4364
+    ],
+    [
+     -4.59695,
+     137.43701
+    ],
+    [
+     -4.59856,
+     137.4364
+    ],
+    [
+     -4.60022,
+     137.43335
+    ],
+    [
+     -4.59989,
+     137.43117
+    ],
+    [
+     -4.60199,
+     137.43007
+    ],
+    [
+     -4.60397,
+     137.42786
+    ],
+    [
+     -4.60626,
+     137.42722
+    ],
+    [
+     -4.60859,
+     137.42436
+    ],
+    [
+     -4.61109,
+     137.42374
+    ],
+    [
+     -4.61185,
+     137.42235
+    ],
+    [
+     -4.61277,
+     137.42253
+    ],
+    [
+     -4.61364,
+     137.42133
+    ],
+    [
+     -4.61762,
+     137.42033
+    ],
+    [
+     -4.62052,
+     137.41647
+    ],
+    [
+     -4.62248,
+     137.41509
+    ],
+    [
+     -4.62243,
+     137.41313
+    ],
+    [
+     -4.62317,
+     137.41197
+    ],
+    [
+     -4.62653,
+     137.40923
+    ],
+    [
+     -4.62706,
+     137.40811
+    ],
+    [
+     -4.62654,
+     137.40728
+    ],
+    [
+     -4.62719,
+     137.40342
+    ],
+    [
+     -4.6284,
+     137.40258
+    ],
+    [
+     -4.62973,
+     137.40043
+    ],
+    [
+     -4.6323,
+     137.40052
+    ],
+    [
+     -4.63227,
+     137.39973
+    ],
+    [
+     -4.63361,
+     137.39901
+    ],
+    [
+     -4.63645,
+     137.40281
+    ],
+    [
+     -4.63779,
+     137.40289
+    ],
+    [
+     -4.63823,
+     137.40225
+    ],
+    [
+     -4.63998,
+     137.40187
+    ],
+    [
+     -4.64058,
+     137.40073
+    ],
+    [
+     -4.63991,
+     137.3981
+    ],
+    [
+     -4.64088,
+     137.39538
+    ],
+    [
+     -4.64029,
+     137.39485
+    ],
+    [
+     -4.64196,
+     137.39224
+    ],
+    [
+     -4.64245,
+     137.38925
+    ],
+    [
+     -4.64665,
+     137.38657
+    ],
+    [
+     -4.64706,
+     137.38514
+    ],
+    [
+     -4.64937,
+     137.38468
+    ],
+    [
+     -4.6495,
+     137.38405
+    ],
+    [
+     -4.6502,
+     137.38403
+    ],
+    [
+     -4.65087,
+     137.38486
+    ],
+    [
+     -4.65237,
+     137.38381
+    ],
+    [
+     -4.65492,
+     137.38405
+    ],
+    [
+     -4.65543,
+     137.38466
+    ],
+    [
+     -4.65742,
+     137.38345
+    ],
+    [
+     -4.65819,
+     137.38365
+    ],
+    [
+     -4.65848,
+     137.38305
+    ],
+    [
+     -4.66027,
+     137.3827
+    ],
+    [
+     -4.65912,
+     137.382
+    ],
+    [
+     -4.65961,
+     137.37731
+    ],
+    [
+     -4.66159,
+     137.37638
+    ],
+    [
+     -4.66338,
+     137.37778
+    ],
+    [
+     -4.66356,
+     137.37747
+    ],
+    [
+     -4.66284,
+     137.37739
+    ],
+    [
+     -4.66382,
+     137.37734
+    ],
+    [
+     -4.6661,
+     137.37488
+    ],
+    [
+     -4.66588,
+     137.37367
+    ],
+    [
+     -4.66689,
+     137.3717
+    ],
+    [
+     -4.66659,
+     137.37079
+    ],
+    [
+     -4.66729,
+     137.3702
+    ],
+    [
+     -4.66795,
+     137.3714
+    ],
+    [
+     -4.66757,
+     137.37032
+    ],
+    [
+     -4.66884,
+     137.36942
+    ],
+    [
+     -4.67092,
+     137.36915
+    ],
+    [
+     -4.67205,
+     137.36977
+    ],
+    [
+     -4.67631,
+     137.36605
+    ],
+    [
+     -4.67829,
+     137.36624
+    ],
+    [
+     -4.67936,
+     137.36563
+    ],
+    [
+     -4.67927,
+     137.36687
+    ],
+    [
+     -4.68017,
+     137.3674
+    ],
+    [
+     -4.68005,
+     137.36802
+    ],
+    [
+     -4.68004,
+     137.3673
+    ],
+    [
+     -4.67898,
+     137.36709
+    ],
+    [
+     -4.67923,
+     137.36583
+    ],
+    [
+     -4.67757,
+     137.36402
+    ],
+    [
+     -4.67869,
+     137.36241
+    ],
+    [
+     -4.67812,
+     137.35972
+    ],
+    [
+     -4.67867,
+     137.3577
+    ],
+    [
+     -4.68067,
+     137.35823
+    ],
+    [
+     -4.6824,
+     137.35734
+    ],
+    [
+     -4.68387,
+     137.35747
+    ],
+    [
+     -4.68571,
+     137.35511
+    ],
+    [
+     -4.69107,
+     137.35283
+    ],
+    [
+     -4.69257,
+     137.35318
+    ],
+    [
+     -4.69341,
+     137.35273
+    ],
+    [
+     -4.69477,
+     137.35342
+    ],
+    [
+     -4.69569,
+     137.3531
+    ],
+    [
+     -4.6968,
+     137.35451
+    ],
+    [
+     -4.69952,
+     137.35517
+    ],
+    [
+     -4.69989,
+     137.35482
+    ],
+    [
+     -4.70156,
+     137.35605
+    ],
+    [
+     -4.70349,
+     137.35547
+    ],
+    [
+     -4.70477,
+     137.35575
+    ],
+    [
+     -4.70616,
+     137.35639
+    ],
+    [
+     -4.70848,
+     137.35866
+    ],
+    [
+     -4.7104,
+     137.35863
+    ],
+    [
+     -4.71119,
+     137.35719
+    ],
+    [
+     -4.71031,
+     137.35781
+    ],
+    [
+     -4.71196,
+     137.35924
+    ],
+    [
+     -4.71293,
+     137.35882
+    ],
+    [
+     -4.7138,
+     137.35938
+    ],
+    [
+     -4.71328,
+     137.36079
+    ],
+    [
+     -4.71383,
+     137.36021
+    ],
+    [
+     -4.71516,
+     137.36045
+    ],
+    [
+     -4.71829,
+     137.36221
+    ],
+    [
+     -4.71895,
+     137.36419
+    ],
+    [
+     -4.72069,
+     137.36463
+    ],
+    [
+     -4.72118,
+     137.36575
+    ],
+    [
+     -4.72057,
+     137.36823
+    ],
+    [
+     -4.72088,
+     137.36972
+    ],
+    [
+     -4.72182,
+     137.37024
+    ],
+    [
+     -4.72132,
+     137.37112
+    ],
+    [
+     -4.72212,
+     137.37273
+    ],
+    [
+     -4.72474,
+     137.37249
+    ],
+    [
+     -4.72549,
+     137.37405
+    ],
+    [
+     -4.72646,
+     137.37367
+    ],
+    [
+     -4.72695,
+     137.37447
+    ],
+    [
+     -4.72813,
+     137.37444
+    ],
+    [
+     -4.7287,
+     137.37584
+    ],
+    [
+     -4.72982,
+     137.37628
+    ],
+    [
+     -4.72851,
+     137.37761
+    ],
+    [
+     -4.72747,
+     137.37768
+    ],
+    [
+     -4.72671,
+     137.37913
+    ],
+    [
+     -4.72477,
+     137.38036
+    ],
+    [
+     -4.7249,
+     137.38155
+    ],
+    [
+     -4.72546,
+     137.38174
+    ],
+    [
+     -4.72469,
+     137.37972
+    ],
+    [
+     -4.72392,
+     137.37913
+    ],
+    [
+     -4.72477,
+     137.37809
+    ],
+    [
+     -4.72482,
+     137.3772
+    ],
+    [
+     -4.72417,
+     137.37718
+    ],
+    [
+     -4.72482,
+     137.3772
+    ],
+    [
+     -4.72579,
+     137.37862
+    ],
+    [
+     -4.72482,
+     137.38034
+    ],
+    [
+     -4.72576,
+     137.38003
+    ],
+    [
+     -4.72559,
+     137.37806
+    ],
+    [
+     -4.72714,
+     137.37848
+    ],
+    [
+     -4.72849,
+     137.37754
+    ],
+    [
+     -4.7285,
+     137.37875
+    ],
+    [
+     -4.72939,
+     137.37947
+    ],
+    [
+     -4.72913,
+     137.38108
+    ],
+    [
+     -4.72791,
+     137.38132
+    ],
+    [
+     -4.72794,
+     137.38189
+    ],
+    [
+     -4.72572,
+     137.38417
+    ],
+    [
+     -4.72696,
+     137.38271
+    ],
+    [
+     -4.72748,
+     137.38431
+    ],
+    [
+     -4.7301,
+     137.38306
+    ],
+    [
+     -4.73032,
+     137.3837
+    ],
+    [
+     -4.73164,
+     137.38316
+    ],
+    [
+     -4.73222,
+     137.38351
+    ],
+    [
+     -4.73281,
+     137.38178
+    ],
+    [
+     -4.73413,
+     137.38155
+    ],
+    [
+     -4.7347,
+     137.38024
+    ],
+    [
+     -4.73442,
+     137.3809
+    ],
+    [
+     -4.73612,
+     137.38036
+    ],
+    [
+     -4.73702,
+     137.3807
+    ],
+    [
+     -4.73563,
+     137.38053
+    ],
+    [
+     -4.73407,
+     137.38555
+    ],
+    [
+     -4.73262,
+     137.38613
+    ],
+    [
+     -4.73244,
+     137.38691
+    ],
+    [
+     -4.73366,
+     137.38819
+    ],
+    [
+     -4.73266,
+     137.38958
+    ],
+    [
+     -4.73125,
+     137.39119
+    ],
+    [
+     -4.72922,
+     137.39113
+    ],
+    [
+     -4.73081,
+     137.39235
+    ],
+    [
+     -4.72985,
+     137.3938
+    ],
+    [
+     -4.73103,
+     137.39341
+    ],
+    [
+     -4.73267,
+     137.39552
+    ],
+    [
+     -4.73327,
+     137.398
+    ],
+    [
+     -4.73444,
+     137.39863
+    ],
+    [
+     -4.73322,
+     137.39843
+    ],
+    [
+     -4.73285,
+     137.39889
+    ],
+    [
+     -4.73391,
+     137.40241
+    ],
+    [
+     -4.7335,
+     137.40618
+    ],
+    [
+     -4.73408,
+     137.41158
+    ],
+    [
+     -4.73537,
+     137.41281
+    ],
+    [
+     -4.73552,
+     137.41197
+    ],
+    [
+     -4.73598,
+     137.41196
+    ],
+    [
+     -4.73579,
+     137.41241
+    ],
+    [
+     -4.73594,
+     137.41185
+    ],
+    [
+     -4.73727,
+     137.41178
+    ],
+    [
+     -4.73889,
+     137.40877
+    ],
+    [
+     -4.7402,
+     137.4081
+    ],
+    [
+     -4.74023,
+     137.40678
+    ],
+    [
+     -4.74151,
+     137.40497
+    ],
+    [
+     -4.74245,
+     137.40211
+    ],
+    [
+     -4.74239,
+     137.40102
+    ],
+    [
+     -4.74467,
+     137.39758
+    ],
+    [
+     -4.74399,
+     137.39643
+    ],
+    [
+     -4.74641,
+     137.39538
+    ],
+    [
+     -4.74642,
+     137.3945
+    ],
+    [
+     -4.74859,
+     137.39474
+    ],
+    [
+     -4.7512,
+     137.39358
+    ],
+    [
+     -4.75142,
+     137.39391
+    ],
+    [
+     -4.75113,
+     137.39345
+    ],
+    [
+     -4.75101,
+     137.3942
+    ],
+    [
+     -4.75045,
+     137.3941
+    ],
+    [
+     -4.74954,
+     137.39342
+    ],
+    [
+     -4.74864,
+     137.39093
+    ],
+    [
+     -4.74935,
+     137.393
+    ],
+    [
+     -4.75056,
+     137.39433
+    ],
+    [
+     -4.75256,
+     137.39555
+    ],
+    [
+     -4.75345,
+     137.39526
+    ],
+    [
+     -4.75562,
+     137.39682
+    ],
+    [
+     -4.75725,
+     137.39676
+    ],
+    [
+     -4.75736,
+     137.39768
+    ],
+    [
+     -4.75982,
+     137.39969
+    ],
+    [
+     -4.76044,
+     137.39976
+    ],
+    [
+     -4.76142,
+     137.39788
+    ],
+    [
+     -4.76067,
+     137.39467
+    ],
+    [
+     -4.76111,
+     137.39657
+    ],
+    [
+     -4.76215,
+     137.39752
+    ],
+    [
+     -4.76845,
+     137.39834
+    ],
+    [
+     -4.76841,
+     137.40041
+    ],
+    [
+     -4.76926,
+     137.40154
+    ],
+    [
+     -4.76974,
+     137.39948
+    ],
+    [
+     -4.7704,
+     137.39911
+    ],
+    [
+     -4.77187,
+     137.40083
+    ],
+    [
+     -4.77266,
+     137.40112
+    ],
+    [
+     -4.77333,
+     137.40063
+    ],
+    [
+     -4.77396,
+     137.40216
+    ],
+    [
+     -4.77611,
+     137.40459
+    ],
+    [
+     -4.77749,
+     137.40525
+    ],
+    [
+     -4.77762,
+     137.40596
+    ],
+    [
+     -4.77925,
+     137.40584
+    ],
+    [
+     -4.7802,
+     137.40741
+    ],
+    [
+     -4.7831,
+     137.40734
+    ],
+    [
+     -4.78395,
+     137.40879
+    ],
+    [
+     -4.78466,
+     137.40911
+    ],
+    [
+     -4.78486,
+     137.40844
+    ],
+    [
+     -4.78576,
+     137.40943
+    ],
+    [
+     -4.7859,
+     137.40875
+    ],
+    [
+     -4.78727,
+     137.4092
+    ],
+    [
+     -4.78658,
+     137.40849
+    ],
+    [
+     -4.78763,
+     137.40854
+    ],
+    [
+     -4.78681,
+     137.40753
+    ],
+    [
+     -4.78681,
+     137.40818
+    ],
+    [
+     -4.78681,
+     137.4072
+    ],
+    [
+     -4.78517,
+     137.40676
+    ],
+    [
+     -4.78213,
+     137.40443
+    ],
+    [
+     -4.78338,
+     137.40175
+    ],
+    [
+     -4.78359,
+     137.39688
+    ],
+    [
+     -4.78463,
+     137.39659
+    ],
+    [
+     -4.78449,
+     137.39583
+    ],
+    [
+     -4.78818,
+     137.3918
+    ],
+    [
+     -4.79053,
+     137.39148
+    ],
+    [
+     -4.7913,
+     137.39065
+    ],
+    [
+     -4.79283,
+     137.39089
+    ],
+    [
+     -4.7936,
+     137.39003
+    ],
+    [
+     -4.79317,
+     137.38898
+    ],
+    [
+     -4.79385,
+     137.38828
+    ],
+    [
+     -4.79712,
+     137.38769
+    ],
+    [
+     -4.7984,
+     137.3844
+    ],
+    [
+     -4.80185,
+     137.3822
+    ],
+    [
+     -4.80251,
+     137.38045
+    ],
+    [
+     -4.80476,
+     137.3793
+    ],
+    [
+     -4.80559,
+     137.37993
+    ],
+    [
+     -4.80647,
+     137.37967
+    ],
+    [
+     -4.80636,
+     137.37912
+    ],
+    [
+     -4.80697,
+     137.37997
+    ],
+    [
+     -4.80793,
+     137.38006
+    ],
+    [
+     -4.80875,
+     137.38167
+    ],
+    [
+     -4.80799,
+     137.38097
+    ],
+    [
+     -4.80735,
+     137.38167
+    ],
+    [
+     -4.80813,
+     137.38285
+    ],
+    [
+     -4.80954,
+     137.3827
+    ],
+    [
+     -4.81068,
+     137.38161
+    ],
+    [
+     -4.81287,
+     137.38214
+    ],
+    [
+     -4.81379,
+     137.381
+    ],
+    [
+     -4.81416,
+     137.38168
+    ],
+    [
+     -4.81686,
+     137.38296
+    ],
+    [
+     -4.82053,
+     137.38333
+    ],
+    [
+     -4.8216,
+     137.38465
+    ],
+    [
+     -4.82004,
+     137.38532
+    ],
+    [
+     -4.82208,
+     137.38662
+    ],
+    [
+     -4.8234,
+     137.38649
+    ],
+    [
+     -4.82449,
+     137.38707
+    ],
+    [
+     -4.8248,
+     137.38882
+    ],
+    [
+     -4.82464,
+     137.38761
+    ],
+    [
+     -4.82485,
+     137.38877
+    ],
+    [
+     -4.82569,
+     137.38916
+    ],
+    [
+     -4.8277,
+     137.3884
+    ],
+    [
+     -4.82785,
+     137.38911
+    ],
+    [
+     -4.82915,
+     137.38969
+    ]
+   ],
+   "n_points": 300,
+   "simplification_tolerance_m": 21.2,
+   "length_km": 38.9,
+   "length_note": "NASA's odometry (dist_total_m) at the last MMGIS waypoint. path_length_km is the length of the full-resolution MMGIS traverse lines measured on the 3396.19 km sphere (horizontal only, short gaps between drives bridged); it runs longer for Perseverance, probably from localisation jitter and bridged gaps.",
+   "path_length_km": 38.89,
+   "last_sol": 5109,
+   "last_date": "2026-12-20",
+   "last_date_note": "Earth date of the last waypoint's sol, from the landing time and a sol of 88,775.244 s (good to about a day).",
+   "last_point": [
+    -4.82915,
+    137.38969
+   ],
+   "source": "NASA/JPL-Caltech MMGIS layer MSL_traverse.json (SELECT), https://mars.nasa.gov/mmgis-maps/MSL/Layers/json/MSL_traverse.json"
+  },
+  "Perseverance": {
+   "start": "Octavia E. Butler Landing",
+   "points": [
+    [
+     18.44463,
+     77.45089
+    ],
+    [
+     18.44528,
+     77.45169
+    ],
+    [
+     18.4447,
+     77.45102
+    ],
+    [
+     18.44483,
+     77.45213
+    ],
+    [
+     18.44413,
+     77.45259
+    ],
+    [
+     18.44112,
+     77.44973
+    ],
+    [
+     18.43906,
+     77.4494
+    ],
+    [
+     18.43738,
+     77.44996
+    ],
+    [
+     18.43632,
+     77.45165
+    ],
+    [
+     18.4315,
+     77.45273
+    ],
+    [
+     18.431,
+     77.45205
+    ],
+    [
+     18.42894,
+     77.45225
+    ],
+    [
+     18.42725,
+     77.45161
+    ],
+    [
+     18.43255,
+     77.44069
+    ],
+    [
+     18.43396,
+     77.44302
+    ],
+    [
+     18.43242,
+     77.44072
+    ],
+    [
+     18.43104,
+     77.44173
+    ],
+    [
+     18.43082,
+     77.44487
+    ],
+    [
+     18.42748,
+     77.45063
+    ],
+    [
+     18.42862,
+     77.45208
+    ],
+    [
+     18.42921,
+     77.45236
+    ],
+    [
+     18.42946,
+     77.44704
+    ],
+    [
+     18.42748,
+     77.45073
+    ],
+    [
+     18.42921,
+     77.45236
+    ],
+    [
+     18.43029,
+     77.45201
+    ],
+    [
+     18.43248,
+     77.4525
+    ],
+    [
+     18.43852,
+     77.45086
+    ],
+    [
+     18.44101,
+     77.45219
+    ],
+    [
+     18.44235,
+     77.45174
+    ],
+    [
+     18.44397,
+     77.45246
+    ],
+    [
+     18.44468,
+     77.45119
+    ],
+    [
+     18.44758,
+     77.45207
+    ],
+    [
+     18.44899,
+     77.45433
+    ],
+    [
+     18.44623,
+     77.45147
+    ],
+    [
+     18.44864,
+     77.45335
+    ],
+    [
+     18.45189,
+     77.46041
+    ],
+    [
+     18.45333,
+     77.46181
+    ],
+    [
+     18.45612,
+     77.46213
+    ],
+    [
+     18.45817,
+     77.4617
+    ],
+    [
+     18.46053,
+     77.46311
+    ],
+    [
+     18.46352,
+     77.46283
+    ],
+    [
+     18.46638,
+     77.46013
+    ],
+    [
+     18.46833,
+     77.45514
+    ],
+    [
+     18.46735,
+     77.44566
+    ],
+    [
+     18.46703,
+     77.44513
+    ],
+    [
+     18.46591,
+     77.44527
+    ],
+    [
+     18.4659,
+     77.44312
+    ],
+    [
+     18.46406,
+     77.43907
+    ],
+    [
+     18.46194,
+     77.43611
+    ],
+    [
+     18.4616,
+     77.43298
+    ],
+    [
+     18.45921,
+     77.42501
+    ],
+    [
+     18.45463,
+     77.41687
+    ],
+    [
+     18.45362,
+     77.41223
+    ],
+    [
+     18.45428,
+     77.40913
+    ],
+    [
+     18.45303,
+     77.40848
+    ],
+    [
+     18.45184,
+     77.40572
+    ],
+    [
+     18.44831,
+     77.40484
+    ],
+    [
+     18.44873,
+     77.40163
+    ],
+    [
+     18.45057,
+     77.40142
+    ],
+    [
+     18.44993,
+     77.4046
+    ],
+    [
+     18.45153,
+     77.40529
+    ],
+    [
+     18.45283,
+     77.4071
+    ],
+    [
+     18.45287,
+     77.40814
+    ],
+    [
+     18.45764,
+     77.40891
+    ],
+    [
+     18.45744,
+     77.40634
+    ],
+    [
+     18.45864,
+     77.40592
+    ],
+    [
+     18.45821,
+     77.40885
+    ],
+    [
+     18.45602,
+     77.4083
+    ],
+    [
+     18.44991,
+     77.40459
+    ],
+    [
+     18.45036,
+     77.4044
+    ],
+    [
+     18.45037,
+     77.40165
+    ],
+    [
+     18.45163,
+     77.40138
+    ],
+    [
+     18.45272,
+     77.39933
+    ],
+    [
+     18.45366,
+     77.39921
+    ],
+    [
+     18.45265,
+     77.3993
+    ],
+    [
+     18.45166,
+     77.40142
+    ],
+    [
+     18.45042,
+     77.40117
+    ],
+    [
+     18.45014,
+     77.40159
+    ],
+    [
+     18.45002,
+     77.40468
+    ],
+    [
+     18.45206,
+     77.40587
+    ],
+    [
+     18.45298,
+     77.40862
+    ],
+    [
+     18.45544,
+     77.40836
+    ],
+    [
+     18.45764,
+     77.40889
+    ],
+    [
+     18.45861,
+     77.40861
+    ],
+    [
+     18.46028,
+     77.40534
+    ],
+    [
+     18.46126,
+     77.40457
+    ],
+    [
+     18.46167,
+     77.40294
+    ],
+    [
+     18.46249,
+     77.40323
+    ],
+    [
+     18.46506,
+     77.402
+    ],
+    [
+     18.46493,
+     77.40097
+    ],
+    [
+     18.46593,
+     77.40043
+    ],
+    [
+     18.47364,
+     77.39863
+    ],
+    [
+     18.47575,
+     77.39325
+    ],
+    [
+     18.47563,
+     77.39025
+    ],
+    [
+     18.47602,
+     77.3901
+    ],
+    [
+     18.47444,
+     77.38982
+    ],
+    [
+     18.47483,
+     77.38774
+    ],
+    [
+     18.47448,
+     77.38675
+    ],
+    [
+     18.47118,
+     77.38714
+    ],
+    [
+     18.47058,
+     77.38643
+    ],
+    [
+     18.4702,
+     77.38407
+    ],
+    [
+     18.47101,
+     77.38366
+    ],
+    [
+     18.47124,
+     77.38113
+    ],
+    [
+     18.47039,
+     77.37931
+    ],
+    [
+     18.47135,
+     77.37737
+    ],
+    [
+     18.47164,
+     77.37842
+    ],
+    [
+     18.47364,
+     77.37994
+    ],
+    [
+     18.47278,
+     77.37925
+    ],
+    [
+     18.4743,
+     77.37566
+    ],
+    [
+     18.47759,
+     77.37049
+    ],
+    [
+     18.48017,
+     77.36893
+    ],
+    [
+     18.48293,
+     77.36901
+    ],
+    [
+     18.48255,
+     77.36867
+    ],
+    [
+     18.48344,
+     77.36855
+    ],
+    [
+     18.48298,
+     77.36815
+    ],
+    [
+     18.48353,
+     77.36754
+    ],
+    [
+     18.48326,
+     77.36689
+    ],
+    [
+     18.48127,
+     77.36581
+    ],
+    [
+     18.48084,
+     77.36347
+    ],
+    [
+     18.48149,
+     77.36083
+    ],
+    [
+     18.48381,
+     77.36051
+    ],
+    [
+     18.48379,
+     77.36114
+    ],
+    [
+     18.48309,
+     77.3602
+    ],
+    [
+     18.48079,
+     77.36009
+    ],
+    [
+     18.48148,
+     77.36005
+    ],
+    [
+     18.48265,
+     77.35846
+    ],
+    [
+     18.48208,
+     77.35547
+    ],
+    [
+     18.4834,
+     77.35408
+    ],
+    [
+     18.48292,
+     77.35183
+    ],
+    [
+     18.48325,
+     77.35073
+    ],
+    [
+     18.48599,
+     77.35063
+    ],
+    [
+     18.48792,
+     77.34981
+    ],
+    [
+     18.48697,
+     77.34921
+    ],
+    [
+     18.48712,
+     77.34711
+    ],
+    [
+     18.48846,
+     77.34652
+    ],
+    [
+     18.49073,
+     77.34772
+    ],
+    [
+     18.4906,
+     77.34822
+    ],
+    [
+     18.49121,
+     77.34854
+    ],
+    [
+     18.49416,
+     77.34766
+    ],
+    [
+     18.49448,
+     77.34806
+    ],
+    [
+     18.4957,
+     77.34719
+    ],
+    [
+     18.49649,
+     77.34914
+    ],
+    [
+     18.49651,
+     77.35234
+    ],
+    [
+     18.49736,
+     77.35144
+    ],
+    [
+     18.49966,
+     77.35131
+    ],
+    [
+     18.49828,
+     77.35044
+    ],
+    [
+     18.49818,
+     77.34873
+    ],
+    [
+     18.49791,
+     77.34917
+    ],
+    [
+     18.49577,
+     77.34752
+    ],
+    [
+     18.49498,
+     77.34628
+    ],
+    [
+     18.49542,
+     77.34614
+    ],
+    [
+     18.49517,
+     77.34647
+    ],
+    [
+     18.49408,
+     77.34517
+    ],
+    [
+     18.49486,
+     77.34434
+    ],
+    [
+     18.4928,
+     77.34257
+    ],
+    [
+     18.49295,
+     77.34014
+    ],
+    [
+     18.49236,
+     77.33959
+    ],
+    [
+     18.49363,
+     77.33842
+    ],
+    [
+     18.49258,
+     77.33729
+    ],
+    [
+     18.49252,
+     77.33633
+    ],
+    [
+     18.49295,
+     77.33635
+    ],
+    [
+     18.49267,
+     77.33482
+    ],
+    [
+     18.49332,
+     77.33346
+    ],
+    [
+     18.49138,
+     77.33175
+    ],
+    [
+     18.4909,
+     77.33002
+    ],
+    [
+     18.49151,
+     77.32699
+    ],
+    [
+     18.49165,
+     77.32736
+    ],
+    [
+     18.49212,
+     77.32653
+    ],
+    [
+     18.49069,
+     77.3256
+    ],
+    [
+     18.49113,
+     77.32279
+    ],
+    [
+     18.49049,
+     77.32232
+    ],
+    [
+     18.49049,
+     77.3214
+    ],
+    [
+     18.4892,
+     77.32162
+    ],
+    [
+     18.48854,
+     77.32059
+    ],
+    [
+     18.48929,
+     77.3206
+    ],
+    [
+     18.48948,
+     77.31966
+    ],
+    [
+     18.48999,
+     77.31961
+    ],
+    [
+     18.4898,
+     77.31551
+    ],
+    [
+     18.49144,
+     77.31264
+    ],
+    [
+     18.49307,
+     77.31257
+    ],
+    [
+     18.49409,
+     77.31403
+    ],
+    [
+     18.49607,
+     77.31381
+    ],
+    [
+     18.49488,
+     77.30498
+    ],
+    [
+     18.49568,
+     77.30381
+    ],
+    [
+     18.49643,
+     77.30393
+    ],
+    [
+     18.49718,
+     77.30538
+    ],
+    [
+     18.4976,
+     77.30513
+    ],
+    [
+     18.49634,
+     77.30381
+    ],
+    [
+     18.49334,
+     77.30358
+    ],
+    [
+     18.4934,
+     77.30109
+    ],
+    [
+     18.49112,
+     77.30101
+    ],
+    [
+     18.49075,
+     77.29996
+    ],
+    [
+     18.48725,
+     77.29827
+    ],
+    [
+     18.48647,
+     77.30019
+    ],
+    [
+     18.48462,
+     77.30057
+    ],
+    [
+     18.47888,
+     77.30057
+    ],
+    [
+     18.47653,
+     77.29919
+    ],
+    [
+     18.47592,
+     77.29984
+    ],
+    [
+     18.47388,
+     77.29961
+    ],
+    [
+     18.47342,
+     77.29901
+    ],
+    [
+     18.47319,
+     77.29986
+    ],
+    [
+     18.47188,
+     77.30032
+    ],
+    [
+     18.47204,
+     77.29852
+    ],
+    [
+     18.47067,
+     77.29488
+    ],
+    [
+     18.4692,
+     77.29373
+    ],
+    [
+     18.469,
+     77.29301
+    ],
+    [
+     18.46948,
+     77.29305
+    ],
+    [
+     18.46831,
+     77.29297
+    ],
+    [
+     18.46777,
+     77.29216
+    ],
+    [
+     18.46786,
+     77.2911
+    ],
+    [
+     18.46885,
+     77.29172
+    ],
+    [
+     18.46737,
+     77.29109
+    ],
+    [
+     18.46791,
+     77.29094
+    ],
+    [
+     18.46534,
+     77.29038
+    ],
+    [
+     18.46445,
+     77.28702
+    ],
+    [
+     18.46514,
+     77.28668
+    ],
+    [
+     18.46372,
+     77.28582
+    ],
+    [
+     18.46214,
+     77.2827
+    ],
+    [
+     18.46206,
+     77.27886
+    ],
+    [
+     18.4605,
+     77.27661
+    ],
+    [
+     18.45931,
+     77.27204
+    ],
+    [
+     18.45754,
+     77.26889
+    ],
+    [
+     18.45924,
+     77.26697
+    ],
+    [
+     18.45875,
+     77.26491
+    ],
+    [
+     18.46055,
+     77.26474
+    ],
+    [
+     18.45988,
+     77.26239
+    ],
+    [
+     18.46055,
+     77.26475
+    ],
+    [
+     18.45871,
+     77.26493
+    ],
+    [
+     18.46067,
+     77.26463
+    ],
+    [
+     18.4602,
+     77.26155
+    ],
+    [
+     18.46235,
+     77.25774
+    ],
+    [
+     18.4612,
+     77.25837
+    ],
+    [
+     18.46089,
+     77.25727
+    ],
+    [
+     18.46223,
+     77.25793
+    ],
+    [
+     18.46129,
+     77.2573
+    ],
+    [
+     18.4605,
+     77.25398
+    ],
+    [
+     18.45929,
+     77.2553
+    ],
+    [
+     18.45391,
+     77.25587
+    ],
+    [
+     18.45268,
+     77.25465
+    ],
+    [
+     18.45248,
+     77.25296
+    ],
+    [
+     18.45301,
+     77.25696
+    ],
+    [
+     18.4545,
+     77.25715
+    ],
+    [
+     18.4539,
+     77.25591
+    ],
+    [
+     18.45702,
+     77.25542
+    ],
+    [
+     18.46075,
+     77.25563
+    ],
+    [
+     18.46108,
+     77.25705
+    ],
+    [
+     18.46011,
+     77.25458
+    ],
+    [
+     18.45927,
+     77.25424
+    ],
+    [
+     18.4586,
+     77.25549
+    ],
+    [
+     18.45378,
+     77.25557
+    ],
+    [
+     18.45272,
+     77.25812
+    ],
+    [
+     18.45076,
+     77.25562
+    ],
+    [
+     18.45092,
+     77.2563
+    ],
+    [
+     18.45013,
+     77.25745
+    ],
+    [
+     18.44839,
+     77.25838
+    ],
+    [
+     18.44652,
+     77.26098
+    ],
+    [
+     18.44742,
+     77.26456
+    ],
+    [
+     18.449,
+     77.26486
+    ],
+    [
+     18.44229,
+     77.26082
+    ],
+    [
+     18.44084,
+     77.25865
+    ],
+    [
+     18.43783,
+     77.25725
+    ],
+    [
+     18.43528,
+     77.25726
+    ],
+    [
+     18.43083,
+     77.25322
+    ],
+    [
+     18.42953,
+     77.25288
+    ],
+    [
+     18.4275,
+     77.24245
+    ],
+    [
+     18.43013,
+     77.23829
+    ],
+    [
+     18.42809,
+     77.23701
+    ],
+    [
+     18.42747,
+     77.23598
+    ],
+    [
+     18.42846,
+     77.2337
+    ],
+    [
+     18.42973,
+     77.23247
+    ],
+    [
+     18.42991,
+     77.22969
+    ],
+    [
+     18.42703,
+     77.2277
+    ],
+    [
+     18.42777,
+     77.22692
+    ],
+    [
+     18.42696,
+     77.2252
+    ],
+    [
+     18.42799,
+     77.22213
+    ],
+    [
+     18.43159,
+     77.21838
+    ],
+    [
+     18.43281,
+     77.21978
+    ],
+    [
+     18.43246,
+     77.22027
+    ],
+    [
+     18.43329,
+     77.22004
+    ],
+    [
+     18.43117,
+     77.22027
+    ],
+    [
+     18.43047,
+     77.22117
+    ],
+    [
+     18.42743,
+     77.21679
+    ],
+    [
+     18.42185,
+     77.22078
+    ],
+    [
+     18.42058,
+     77.21903
+    ],
+    [
+     18.42018,
+     77.21922
+    ],
+    [
+     18.42001,
+     77.22017
+    ],
+    [
+     18.42275,
+     77.22074
+    ],
+    [
+     18.42471,
+     77.2186
+    ],
+    [
+     18.42621,
+     77.21798
+    ],
+    [
+     18.42474,
+     77.21877
+    ],
+    [
+     18.42437,
+     77.22137
+    ],
+    [
+     18.42703,
+     77.22543
+    ],
+    [
+     18.42749,
+     77.2276
+    ],
+    [
+     18.42949,
+     77.22874
+    ],
+    [
+     18.43062,
+     77.23199
+    ],
+    [
+     18.43296,
+     77.23188
+    ],
+    [
+     18.43565,
+     77.23292
+    ],
+    [
+     18.43715,
+     77.23187
+    ],
+    [
+     18.43559,
+     77.23323
+    ],
+    [
+     18.43556,
+     77.23274
+    ]
+   ],
+   "n_points": 300,
+   "simplification_tolerance_m": 21.3,
+   "length_km": 45.28,
+   "length_note": "NASA's odometry (dist_total_m) at the last MMGIS waypoint. path_length_km is the length of the full-resolution MMGIS traverse lines measured on the 3396.19 km sphere (horizontal only, short gaps between drives bridged); it runs longer for Perseverance, probably from localisation jitter and bridged gaps.",
+   "path_length_km": 46.88,
+   "last_sol": 2072,
+   "last_date": "2026-12-18",
+   "last_date_note": "Earth date of the last waypoint's sol, from the landing time and a sol of 88,775.244 s (good to about a day).",
+   "last_point": [
+    18.43556,
+    77.23274
+   ],
+   "source": "NASA/JPL-Caltech MMGIS layer M20_traverse.json (M20_traverse_sol2072), https://mars.nasa.gov/mmgis-maps/M20/Layers/json/M20_traverse.json"
+  }
+ },
+ "traverse_format": "[lat, lon] pairs in driving order, Douglas-Peucker simplified (tolerance in metres given per rover)",
+ "credits": {
+  "traverses": "NASA/JPL-Caltech (MMGIS)",
+  "depot": "NASA/JPL-Caltech (PDS Mars 2020 Three Forks depot bundle)",
+  "names": "IAU WGPSN / USGS Astrogeology Gazetteer of Planetary Nomenclature",
+  "relief": "NASA/JPL/GSFC (MOLA)"
+ },
+ "generated_by": "tools/s818-data/mars_sites.py"
+}

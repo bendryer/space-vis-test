@@ -33,7 +33,7 @@
     "texture_detail": "/textures/mercury_8k.webp",
     "relief_shadows": { "height_map": "/textures/mercury_height.webp", "range_km": 19.68, "exaggeration": 3, "reach_km": 400, "steps": 16 },
     "normal_map": "/textures/mercury_normal.webp",
-    "photometry": {"lunar": 1, "night_ambient": 0.3},
+    "photometry": {"backlight": 1.5, "lunar": 1, "night_ambient": 0.3},
     "color": "#aaaaaa",
     "orbit_color": "#a1a1a1",
     "pole": {"ra": 281.0103, "dec": 61.4155},
@@ -92,7 +92,7 @@
     "gm": 324858.59,
     "texture": "/textures/venus.webp",
     "scattering": {"rayleigh": [0.8, 1.9, 4.6], "rayleigh_scale_km": 5, "mie": 30, "mie_scale_km": 4, "mie_g": 0.75, "absorption": [0.5, 1.5, 5], "exaggeration": 4, "brightness": 1.2},
-    "photometry": {"minnaert": 1.1, "night_ambient": 0.25},
+    "photometry": {"backlight": 0.6, "minnaert": 1.1, "night_ambient": 0.25},
     "color": "#e6c229",
     "orbit_color": "#e3bb76",
     "pole": {"ra": 272.76, "dec": 67.16},
@@ -121,6 +121,8 @@
     "gm": 398600.4355,
     "texture": "/textures/earth_06.webp",
     "map_width": 4096,
+    "surface_patches": "/textures/patches/earth.json",
+    "surface_micro": { "metres": 6, "mottle": 0.12, "craters": 0, "grain": 0.05 },
     "surface": {
       "monthly": "/textures/earth_{MM}.webp",
       "monthly_detail": "/textures/earth_8k_{MM}.webp",
@@ -151,7 +153,7 @@
     "pole": {"ra": 0.0, "dec": 90.0},
     "rot_period": 0.997,
     "rotation_mode": "utc",
-    "magnetosphere": {"pole": {"lat": 80.8, "lon": -72.6}, "standoff_re": 10, "belts": [[1.2, 2.5], [3, 6]], "aurora_lat": 67},
+    "magnetosphere": {"pole": {"lat": 80.8, "lon": -72.6}, "offset": {"km": 560, "lat": 22, "lon": 142}, "standoff_re": 10, "belts": [[1.2, 2.5], [3, 7]], "belt_peaks": [1.5, 4.5], "aurora_lat": 67, "saa": {"lat": -26, "lon": -55}},
     "atmosphere": {
       "layers": [
         {"name": "Troposphere", "top_km": 12},
@@ -451,8 +453,10 @@
     "diagram_clearance": 2.5,
     "gm": 4902.8,
     "texture": "/textures/moon.webp",
-    "photometry": {"lunar": 1, "night_ambient": 0.25, "shine": {"from": "Earth", "strength": 0.3}},
+    "photometry": {"backlight": 2, "lunar": 1, "night_ambient": 0.25, "shine": {"from": "Earth", "strength": 0.3}},
     "texture_detail": "/textures/moon_8k.webp",
+    "surface_patches": "/textures/patches/moon.json",
+    "surface_micro": { "metres": 4, "mottle": 0.1, "craters": 0.3, "grain": 0.08 },
     "relief_shadows": { "height_map": "/textures/moon_height.webp", "range_km": 19.6, "exaggeration": 3, "reach_km": 400, "steps": 16 },
     "normal_map": "/textures/moon_normal.webp",
     "color": "#aaaaaa",
@@ -651,6 +655,105 @@
     "size_m": 2,
     "size_estimated": true,
     "color": "#aaddcc"
+  },
+  {
+    "name": "Apollo 11",
+    "editions": ["talks"],
+    "parent": "Moon",
+    "type": "mission",
+    "icon": "lander",
+    "status": "Complete",
+    "launch_year": "1969",
+    "orbit_type": "landed",
+    "landed_coords": {
+      "lat": 0.674,
+      "lon": 23.473
+    },
+    "image_url": "/images/apollo_science.jpg",
+    "image_alt": "Buzz Aldrin standing on the grey lunar surface in his spacesuit, the photographer reflected in his gold visor",
+    "description": "On 20 July 1969 the Lunar Module Eagle landed at Tranquility Base in the Sea of Tranquility, and Neil Armstrong and Buzz Aldrin became the first people to walk on the Moon, while Michael Collins orbited above in Columbia. They spent about two and a half hours outside, set up experiments including a laser retroreflector that is still used today, and brought home 21.5 kg of rock and soil.",
+    "ou_involvement": "Our scientists have spent decades analysing the rocks and soil Apollo brought home. In 2016 an OU-led study of the water in lunar samples showed that most of the Moon’s water came from asteroid-like material, with comets supplying less than a fifth of it.",
+    "model": "/models/apollo.glb",
+    "model_scale": 0.4,
+    "radius": 0.2,
+    "size_m": 9.4,
+    "color": "#e8d8a0"
+  },
+  {
+    "name": "Apollo 17",
+    "editions": ["talks"],
+    "parent": "Moon",
+    "type": "mission",
+    "icon": "lander",
+    "status": "Complete",
+    "launch_year": "1972",
+    "orbit_type": "landed",
+    "landed_coords": {
+      "lat": 20.191,
+      "lon": 30.772
+    },
+    "image_url": "/presentations/s818/apollo17-orange-soil.jpg",
+    "image_alt": "Orange soil exposed in a trench at Shorty crater, beside a gnomon and sampling tools, on the grey lunar surface",
+    "description": "The last crewed Moon landing, in December 1972, in the Taurus-Littrow valley. Gene Cernan and Harrison Schmitt, the only geologist to walk on the Moon, spent three days there and over 22 hours outside, drove 35.7 km in their Lunar Roving Vehicle and brought home 110.5 kg of samples, among them the orange soil from Shorty crater: tiny beads of volcanic glass in which water was found in 2008.",
+    "model": "/models/apollo.glb",
+    "model_scale": 0.4,
+    "radius": 0.2,
+    "size_m": 9.4,
+    "color": "#e8c070"
+  },
+  {
+    "name": "Chandrayaan-3",
+    "editions": ["talks"],
+    "parent": "Moon",
+    "type": "mission",
+    "icon": "rover",
+    "status": "Complete",
+    "launch_year": "2023",
+    "orbit_type": "landed",
+    "landed_coords": {
+      "lat": -69.373,
+      "lon": 32.319
+    },
+    "diagram_coords": {
+      "lat": -62,
+      "lon": 60
+    },
+    "description": "India’s Vikram lander touched down on 23 August 2023 at Shiv Shakti point, about 600 km from the south pole, making India the fourth country to land softly on the Moon and the first to land so close to its south pole. Its rover, Pragyan, drove about 100 m in one lunar day, and its laser spectrometer confirmed sulphur in the soil, while the lander’s probe measured how fast the temperature falls a few centimetres down.",
+    "model": "/models/peregrine.glb",
+    "model_scale": 0.2,
+    "radius": 0.1,
+    "size_m": 2,
+    "size_estimated": true,
+    "color": "#ffaa55"
+  },
+  {
+    "name": "VIPER",
+    "editions": ["talks"],
+    "parent": "Moon",
+    "type": "mission",
+    "icon": "rover",
+    "status": "Planned",
+    "launch_year": "2027",
+    "orbit_type": "landed",
+    "landed_coords": {
+      "lat": -85.4,
+      "lon": 34,
+      "illustrative": true
+    },
+    "diagram_coords": {
+      "lat": -74,
+      "lon": 90
+    },
+    "image_url": "/presentations/s818/viper.jpg",
+    "image_alt": "Artist's impression of NASA's VIPER rover, headlights on, at the edge of a dark crater at the Moon's south pole",
+    "description": "NASA’s Volatiles Investigating Polar Exploration Rover was built and tested, then cancelled in July 2024 over cost and launch delays. It was revived in September 2025, when NASA chose Blue Origin to land it near the south pole on its Blue Moon Mark 1 lander, targeted for late 2027. With a neutron spectrometer, a near-infrared spectrometer, a mass spectrometer and a 1 m drill, it would map where the ice is and how deep, driving in and out of permanent shadow on headlights.",
+    "model": "/models/lupex.glb",
+    "model_hologram": "/models/holo/lupex.glb",
+    "model_scale": 0.3,
+    "radius": 0.2,
+    "size_m": 2.5,
+    "size_estimated": true,
+    "color": "#dddddd"
   },
   {
     "name": "Earth-Sun L2",
@@ -867,8 +970,10 @@
     "texture": "/textures/mars.webp",
     "seasonal_caps": {"ls_perihelion": 251, "colour": [0.62, 0.6, 0.58], "north": [[0, 58], [30, 64], [60, 72], [90, 80], [180, 80], [210, 72], [270, 62], [330, 57], [360, 58]], "south": [[0, 85], [30, 76], [60, 66], [90, 58], [150, 53], [180, 55], [210, 62], [240, 72], [270, 82], [300, 86], [360, 85]]},
     "scattering": {"rayleigh": [0.23, 0.54, 1.3], "rayleigh_scale_km": 11, "mie": 14, "mie_scale_km": 11, "mie_g": 0.7, "absorption": [0.5, 2, 4], "exaggeration": 1.5, "brightness": 1},
-    "photometry": {"lunar": 0.4, "night_ambient": 0.3},
+    "photometry": {"backlight": 2, "lunar": 0.4, "night_ambient": 0.3},
     "texture_detail": "/textures/mars_8k.webp",
+    "surface_patches": "/textures/patches/mars.json",
+    "surface_micro": { "metres": 8, "mottle": 0.15, "craters": 0.1, "grain": 0.06 },
     "relief_shadows": { "height_map": "/textures/mars_height.webp", "range_km": 29.33, "exaggeration": 2, "reach_km": 400, "steps": 16, "skylight": 0.2 },
     "normal_map": "/textures/mars_normal.webp",
     "color": "#cc3300",
@@ -1058,7 +1163,7 @@
     "status": "Natural",
     "model": "/models/phobos.glb",
     "eclipse": "ellipsoid",
-    "photometry": {"lunar": 1, "night_ambient": 0.3, "shine": {"from": "Mars", "strength": 0.4, "colour": [1, 0.72, 0.52]}},
+    "photometry": {"backlight": 2, "lunar": 1, "night_ambient": 0.3, "shine": {"from": "Mars", "strength": 0.4, "colour": [1, 0.72, 0.52]}},
     "radius_km": 13.08,
     "gm": 0.0007087,
     "color": "#6e655c",
@@ -1089,7 +1194,7 @@
     "status": "Natural",
     "model": "/models/deimos.glb",
     "eclipse": "ellipsoid",
-    "photometry": {"lunar": 1, "night_ambient": 0.3, "shine": {"from": "Mars", "strength": 0.2, "colour": [1, 0.72, 0.52]}},
+    "photometry": {"backlight": 2, "lunar": 1, "night_ambient": 0.3, "shine": {"from": "Mars", "strength": 0.2, "colour": [1, 0.72, 0.52]}},
     "radius_km": 8.01,
     "gm": 0.0000962,
     "color": "#8a8075",
@@ -1212,7 +1317,7 @@
     "gm": 9887.83,
     "texture": "/textures/ganymede.webp",
     "normal_map": "/textures/ganymede_normal.webp",
-    "photometry": {"lunar": 0.8, "night_ambient": 0.3, "shine": {"from": "Jupiter", "strength": 0.2, "colour": [1, 0.88, 0.72]}},
+    "photometry": {"backlight": 3, "lunar": 0.8, "night_ambient": 0.3, "shine": {"from": "Jupiter", "strength": 0.2, "colour": [1, 0.88, 0.72]}},
     "color": "#aaaaaa",
     "orbit": {
       "a_km": 1070400.0,
@@ -1241,7 +1346,7 @@
     "gm": 7179.29,
     "texture": "/textures/callisto.webp",
     "normal_map": "/textures/callisto_normal.webp",
-    "photometry": {"lunar": 1},
+    "photometry": {"backlight": 12, "lunar": 1},
     "texture_detail": "/textures/callisto_8k.webp",
     "color": "#888888",
     "orbit": {
@@ -1353,7 +1458,7 @@
     "gm": 37931206.2,
     "texture": "/textures/saturn.webp",
     "scattering": {"rayleigh": [0.3, 0.7, 1.6], "rayleigh_scale_km": 60, "mie": 2, "mie_scale_km": 60, "mie_g": 0.7, "absorption": [0, 0.4, 1.2], "exaggeration": 1.5, "brightness": 1},
-    "photometry": {"minnaert": 1.15, "night_ambient": 0.25},
+    "photometry": {"backlight": 0.6, "minnaert": 1.15, "night_ambient": 0.25},
     "color": "#ead6b8",
     "orbit_color": "#f4d06f",
     "pole": {"ra": 40.589, "dec": 83.537},
@@ -1389,7 +1494,7 @@
     "gm": 8978.14,
     "texture": "/textures/titan.webp",
     "scattering": {"rayleigh": [0.3, 0.5, 0.8], "rayleigh_scale_km": 30, "mie": [45, 38, 30], "mie_scale_km": 45, "mie_g": 0.35, "absorption": [0.3, 50, 230], "exaggeration": 1, "brightness": 3},
-    "photometry": {"minnaert": 1.1, "night_ambient": 0.3},
+    "photometry": {"backlight": 0.45, "minnaert": 1.1, "night_ambient": 0.3},
     "color": "#ff9900",
     "orbit": {
       "a_km": 1221900.0,
@@ -1416,7 +1521,7 @@
     "status": "Natural",
     "radius_km": 252.1,
     "texture": "/textures/enceladus.webp",
-    "photometry": {"lunar": 0.5, "night_ambient": 0.3, "shine": {"from": "Saturn", "strength": 0.25, "colour": [1, 0.93, 0.76]}},
+    "photometry": {"backlight": 1.7, "lunar": 0.5, "night_ambient": 0.3, "shine": {"from": "Saturn", "strength": 0.25, "colour": [1, 0.93, 0.76]}},
     "texture_detail": "/textures/enceladus_8k.webp",
     "normal_map": "/textures/enceladus_normal.webp",
     "plumes": {"sources": [[-87, 0], [-84, 60], [-82, 130], [-85, 200], [-83, 260], [-86, 310]], "height_radii": 3, "spread": 13, "points": 12000, "point_size": 0.12, "brightness": 0.35, "forward": 0.75, "illustrative": true},
@@ -3292,6 +3397,7 @@
       "lon": -1.0
     },
     "land_lift": 0.01,
+    "night_lights": 3,
     "description": "The OU's campus at Walton Hall, Milton Keynes, is home to its planetary and space science laboratories and to the teams who write its distance-learning courses. The OU’s mission is to be open to people, places, methods and ideas.",
     "ou_involvement": "Research in this visualisation feeds into our teaching. On our BSc Natural Sciences (Astronomy and Planetary Science), students take modules such as Astronomy (S284) and Planetary science and the search for life (S283, becoming Planetary science, S287, from October 2027), and on Remote experiments in physics and space (SXPS288) they run their own projects with our radio telescope in Milton Keynes or our PIRATE telescope in Tenerife. Postgraduates on our S818 Space Science module work with real mission data, such as Gaia’s.",
     "radius": 0.2,
@@ -3723,6 +3829,27 @@
             "licence": "Public domain",
             "url": "https://svs.gsfc.nasa.gov/4720",
             "confirmed": true
+          },
+          {
+            "subject": "Earth close up, round the OU's sites",
+            "credit": "Sentinel-2 cloudless 2020 by EOX IT Services GmbH (contains modified Copernicus Sentinel data 2020)",
+            "licence": "CC BY-NC-SA 4.0 (the detail made from it likewise)",
+            "url": "https://s2maps.eu",
+            "confirmed": true
+          },
+          {
+            "subject": "Mars close up, round its landers",
+            "credit": "MRO CTX (NASA/JPL-Caltech/MSSS), global mosaic by the Caltech Murray Lab (Dickson et al.), via Esri's OnMars",
+            "licence": "Free to use with credit",
+            "url": "https://murray-lab.caltech.edu/CTX/",
+            "confirmed": false
+          },
+          {
+            "subject": "The Moon close up, round its landers",
+            "credit": "SELENE (Kaguya) Terrain Camera ortho mosaic (JAXA/SELENE), via NASA's Moon Trek",
+            "licence": "Non-commercial use with credit",
+            "url": "https://trek.nasa.gov/moon/",
+            "confirmed": false
           },
           {
             "subject": "Europa",

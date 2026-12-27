@@ -5,10 +5,12 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Presenter view · Open Orbits</title>
     <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23060645'/%3E%3Crect x='7' y='9' width='18' height='3' rx='1.5' fill='%2366EEFA'/%3E%3Crect x='7' y='15' width='18' height='3' rx='1.5' fill='%23fff'/%3E%3Crect x='7' y='21' width='12' height='3' rx='1.5' fill='%23fff'/%3E%3C/svg%3E" />
-    <script type="module" crossorigin src="/space-vis-test/assets/presenter-C1ScGEOg.js"></script>
+    <script type="module" crossorigin src="/space-vis-test/assets/presenter-C8-z4dIL.js"></script>
     <link rel="modulepreload" crossorigin href="/space-vis-test/assets/base-DXIg1LsL.js">
+    <link rel="modulepreload" crossorigin href="/space-vis-test/assets/panel-Df6DZM0n.js">
     <link rel="stylesheet" crossorigin href="/space-vis-test/assets/base-BEi-0xxC.css">
-    <link rel="stylesheet" crossorigin href="/space-vis-test/assets/presenter-BdJjaSHu.css">
+    <link rel="stylesheet" crossorigin href="/space-vis-test/assets/panel-CI43vvsl.css">
+    <link rel="stylesheet" crossorigin href="/space-vis-test/assets/presenter-BFHNKYoA.css">
   </head>
   <body>
     <!-- The presenter view: the speaker's notes for the presentation on present.html (same ?p=),
@@ -20,6 +22,7 @@
         <span id="pv-builds" class="pv-builds" aria-hidden="true"></span>
         <span id="pv-flying" class="pv-chip" hidden>Flying</span>
       </p>
+      <button id="pv-gfx-toggle" class="pv-gfx-toggle" type="button" aria-expanded="false" aria-controls="pv-gfx" title="The presentation window’s graphics settings, for the LED walls (G)">Graphics</button>
       <button id="pv-timer" class="pv-timer" type="button" title="Time since the presentation began. Click to reset.">0:00</button>
       <p id="pv-clock" class="pv-clock" aria-label="Time now"></p>
     </header>
@@ -51,6 +54,10 @@
         </nav>
       </aside>
     </div>
+
+    <!-- The presentation window's graphics settings (wall mode, the corner warp), edited from here
+         so nothing need show on the walls while setting up. -->
+    <aside id="pv-gfx" class="pv-gfx" aria-label="Graphics settings" hidden></aside>
 
   </body>
 </html>

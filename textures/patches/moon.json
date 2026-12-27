@@ -1,0 +1,393 @@
+{
+ "body": "Moon",
+ "radius_km": 1737.4,
+ "px": 1024,
+ "mid": 128,
+ "per_octave": 48.0,
+ "colour": false,
+ "sigma_km": 3.465,
+ "smooth_texel_km": 5.3303,
+ "about": "log2 of each picture over itself blurred, on the plane touching the body at the site (x east, y north, km): tools/surface-patches.py",
+ "sites": [
+  {
+   "id": "chang-e-5",
+   "lat": 43.06,
+   "lon": -51.92,
+   "file": "/textures/patches/moon/chang-e-5.webp",
+   "shift_km": [
+    0.0,
+    0.0
+   ],
+   "levels": [
+    {
+     "x_km": 0.0,
+     "y_km": 0.0,
+     "size_km": 340.0,
+     "source": "Kaguya_TCortho_Mosaic_Global_4096ppd",
+     "zoom": 8,
+     "source_m": 83.29,
+     "landers": [
+      "Chang'e-5"
+     ]
+    },
+    {
+     "x_km": 0.0,
+     "y_km": 0.0,
+     "size_km": 85.0,
+     "source": "Kaguya_TCortho_Mosaic_Global_4096ppd",
+     "zoom": 10,
+     "source_m": 20.82,
+     "landers": [
+      "Chang'e-5"
+     ]
+    },
+    {
+     "x_km": 0.0,
+     "y_km": 0.0,
+     "size_km": 21.25,
+     "source": "Kaguya_TCortho_Mosaic_Global_4096ppd",
+     "zoom": 10,
+     "source_m": 20.82,
+     "landers": [
+      "Chang'e-5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "prospect",
+   "lat": -84.95119,
+   "lon": 32.63888,
+   "file": "/textures/patches/moon/prospect.webp",
+   "flat": true,
+   "shift_km": [
+    0.0,
+    0.0
+   ],
+   "levels": [
+    {
+     "x_km": -3.3099,
+     "y_km": 13.649,
+     "size_km": 5.3125,
+     "source": null,
+     "zoom": null,
+     "source_m": null,
+     "landers": [
+      "PROSPECT"
+     ]
+    },
+    {
+     "x_km": 3.3099,
+     "y_km": -13.649,
+     "size_km": 5.3125,
+     "source": null,
+     "zoom": null,
+     "source_m": null,
+     "landers": [
+      "VIPER"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lupex",
+   "lat": -75.5,
+   "lon": -148.5,
+   "file": "/textures/patches/moon/lupex.webp",
+   "flat": true,
+   "shift_km": [
+    0.0,
+    0.0
+   ],
+   "levels": [
+    {
+     "x_km": 0.0,
+     "y_km": -45.4954,
+     "size_km": 5.3125,
+     "source": null,
+     "zoom": null,
+     "source_m": null,
+     "landers": [
+      "LUPEX"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "magpie",
+   "lat": -85.5,
+   "lon": -30.0,
+   "file": "/textures/patches/moon/magpie.webp",
+   "flat": true,
+   "shift_km": [
+    0.0,
+    0.0
+   ],
+   "levels": [
+    {
+     "x_km": -0.0,
+     "y_km": -0.0,
+     "size_km": 5.3125,
+     "source": null,
+     "zoom": null,
+     "source_m": null,
+     "landers": [
+      "MAGPIE"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "shackleton-rover",
+   "lat": -89.2,
+   "lon": 130.0,
+   "file": "/textures/patches/moon/shackleton-rover.webp",
+   "flat": true,
+   "shift_km": [
+    0.0,
+    0.0
+   ],
+   "levels": [
+    {
+     "x_km": -0.0,
+     "y_km": 0.0,
+     "size_km": 5.3125,
+     "source": null,
+     "zoom": null,
+     "source_m": null,
+     "landers": [
+      "Shackleton Rover"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "apollo-11",
+   "lat": 0.674,
+   "lon": 23.473,
+   "file": "/textures/patches/moon/apollo-11.webp",
+   "shift_km": [
+    0.0,
+    0.0
+   ],
+   "levels": [
+    {
+     "x_km": 0.0,
+     "y_km": 0.0,
+     "size_km": 340.0,
+     "source": "Kaguya_TCortho_Mosaic_Global_4096ppd",
+     "zoom": 8,
+     "source_m": 83.29,
+     "landers": [
+      "Apollo 11"
+     ]
+    },
+    {
+     "x_km": -0.0,
+     "y_km": -0.0,
+     "size_km": 85.0,
+     "source": "Kaguya_TCortho_Mosaic_Global_4096ppd",
+     "zoom": 10,
+     "source_m": 20.82,
+     "landers": [
+      "Apollo 11"
+     ]
+    },
+    {
+     "x_km": -0.0,
+     "y_km": -0.0,
+     "size_km": 21.25,
+     "source": "Kaguya_TCortho_Mosaic_Global_4096ppd",
+     "zoom": 10,
+     "source_m": 20.82,
+     "landers": [
+      "Apollo 11"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "apollo-17",
+   "lat": 20.191,
+   "lon": 30.772,
+   "file": "/textures/patches/moon/apollo-17.webp",
+   "shift_km": [
+    0.0,
+    0.0
+   ],
+   "levels": [
+    {
+     "x_km": 0.0,
+     "y_km": 0.0,
+     "size_km": 340.0,
+     "source": "Kaguya_TCortho_Mosaic_Global_4096ppd",
+     "zoom": 8,
+     "source_m": 83.29,
+     "landers": [
+      "Apollo 17"
+     ]
+    },
+    {
+     "x_km": 0.0,
+     "y_km": 0.0,
+     "size_km": 85.0,
+     "source": "Kaguya_TCortho_Mosaic_Global_4096ppd",
+     "zoom": 10,
+     "source_m": 20.82,
+     "landers": [
+      "Apollo 17"
+     ]
+    },
+    {
+     "x_km": 0.0,
+     "y_km": 0.0,
+     "size_km": 21.25,
+     "source": "Kaguya_TCortho_Mosaic_Global_4096ppd",
+     "zoom": 10,
+     "source_m": 20.82,
+     "landers": [
+      "Apollo 17"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chandrayaan-3",
+   "lat": -69.373,
+   "lon": 32.319,
+   "file": "/textures/patches/moon/chandrayaan-3.webp",
+   "shift_km": [
+    0.0,
+    0.0
+   ],
+   "levels": [
+    {
+     "x_km": 0.0,
+     "y_km": 0.0,
+     "size_km": 340.0,
+     "source": "Kaguya_TCortho_Mosaic_Global_4096ppd",
+     "zoom": 7,
+     "source_m": 166.57,
+     "landers": [
+      "Chandrayaan-3"
+     ]
+    },
+    {
+     "x_km": 0.0,
+     "y_km": 0.0,
+     "size_km": 85.0,
+     "source": "Kaguya_TCortho_Mosaic_Global_4096ppd",
+     "zoom": 10,
+     "source_m": 20.82,
+     "landers": [
+      "Chandrayaan-3"
+     ]
+    },
+    {
+     "x_km": 0.0,
+     "y_km": 0.0,
+     "size_km": 21.25,
+     "source": "Kaguya_TCortho_Mosaic_Global_4096ppd",
+     "zoom": 10,
+     "source_m": 20.82,
+     "landers": [
+      "Chandrayaan-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "peregrine",
+   "lat": 33.0,
+   "lon": -34.0,
+   "file": "/textures/patches/moon/peregrine.webp",
+   "shift_km": [
+    0.0,
+    0.0
+   ],
+   "levels": [
+    {
+     "x_km": 0.0,
+     "y_km": 0.0,
+     "size_km": 340.0,
+     "source": "Kaguya_TCortho_Mosaic_Global_4096ppd",
+     "zoom": 8,
+     "source_m": 83.29,
+     "landers": [
+      "Peregrine"
+     ]
+    },
+    {
+     "x_km": 0.0,
+     "y_km": 0.0,
+     "size_km": 85.0,
+     "source": "Kaguya_TCortho_Mosaic_Global_4096ppd",
+     "zoom": 10,
+     "source_m": 20.82,
+     "landers": [
+      "Peregrine"
+     ]
+    },
+    {
+     "x_km": 0.0,
+     "y_km": 0.0,
+     "size_km": 21.25,
+     "source": "Kaguya_TCortho_Mosaic_Global_4096ppd",
+     "zoom": 10,
+     "source_m": 20.82,
+     "landers": [
+      "Peregrine"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chandrayaan-3-compressed",
+   "lat": -62.0,
+   "lon": 60.0,
+   "file": "/textures/patches/moon/chandrayaan-3-compressed.webp",
+   "shift_km": [
+    0.0,
+    0.0
+   ],
+   "levels": [
+    {
+     "x_km": 0.0,
+     "y_km": 0.0,
+     "size_km": 340.0,
+     "source": "Kaguya_TCortho_Mosaic_Global_4096ppd",
+     "zoom": 8,
+     "source_m": 83.29,
+     "landers": [
+      "Chandrayaan-3"
+     ]
+    },
+    {
+     "x_km": 0.0,
+     "y_km": 0.0,
+     "size_km": 85.0,
+     "source": "Kaguya_TCortho_Mosaic_Global_4096ppd",
+     "zoom": 10,
+     "source_m": 20.82,
+     "landers": [
+      "Chandrayaan-3"
+     ]
+    },
+    {
+     "x_km": 0.0,
+     "y_km": 0.0,
+     "size_km": 21.25,
+     "source": "Kaguya_TCortho_Mosaic_Global_4096ppd",
+     "zoom": 10,
+     "source_m": 20.82,
+     "landers": [
+      "Chandrayaan-3"
+     ]
+    }
+   ]
+  }
+ ],
+ "credits": [
+  "Kaguya (SELENE) TC ortho mosaic, JAXA, via NASA Moon Trek"
+ ]
+}
